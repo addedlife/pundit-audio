@@ -1,0 +1,223 @@
+{
+  "brand": "SBR News",
+  "date": "2026-11-28",
+  "date_display": "Saturday, November 28, 2026",
+  "slot": "motzei",
+  "label": "Motzei Shabbos Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 677.75,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Motzei Shabbos Brief)",
+      "file": "01-intro.mp3",
+      "duration": 6.58,
+      "text": "This ... is SBR News. Your Motzei Shabbos Brief for 2026-11-28.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Netanyahu Offers Eisenkot First Turn as Prime Minister; the Two Meet Sunday",
+      "file": "02-story-01.mp3",
+      "duration": 69.26,
+      "text": "Netanyahu offered Saturday to let Gadi Ayzenkot serve first as prime minister in a power-sharing government, with Netanyahu as alternate prime minister at the start of the term, The Washington Post and BBC reported. Leekood said the two spoke and agreed to meet Sunday at ten o'clock in the morning at the Dan Accadia hotel in Herzliya. Ayzenkot, who holds the mandate to form a government until December sixth, invited Netanyahu to “genuine and accelerated” negotiations and said he was prepared to see how serious Leekood is over the next twenty-four hours. Netanyahu said he was setting aside the principle that the largest party should lead because of what he called an existential threat. Ayzenkot’s Yahshar and three other Jewish opposition parties won forty-eight seats in October’s election to fifty-three for Netanyahu’s bloc, both short of a majority in the one hundred twenty seat Kuh-nesset, the BBC reported. Channel thirteen said, in an unsourced report, that before Netanyahu spoke, Ayzenkot had been preparing to announce that he had assembled a coalition."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Iran Vows to Keep Hormuz Shut and Break the U.S. Blockade",
+      "file": "03-story-02.mp3",
+      "duration": 39.74,
+      "text": "An adviser to Iran’s supreme leader said Friday that Tehran would keep the Strait of Hormuz shut and vowed to break the U S blockade of Iranian ports, Reuters reported, citing Iranian state media. Mohammad Mokhber said neither would the strait be reopened nor would Iran allow the blockade to remain in place, without saying how. U S Central Command said military aircraft struck the stern of the Palau-flagged M/V Pacific Archer in the Gulf of Oman on Thursday after it left the Iranian port of Bandar Abbas, disabling its propulsion. The civilian crew was unharmed."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Drone That Killed Two Italians in Kuwait Was Iranian-Made, Tajani Says; Iran Calls It a ‘False Flag’",
+      "file": "04-story-03.mp3",
+      "duration": 38.33,
+      "text": "Italian Foreign Minister Antonio Tajani said Kuwaiti investigations confirmed that the drone that killed two Italian technicians in Kuwait on Thursday was made in Iran, Italian and Iranian outlets reported. The two worked for Rheinmetall Italia on Kuwaiti air-defense equipment. Iran denies launching the drone from its territory. Its embassy in Rome called the incident a “false flag,” and Tehran offered to join a joint commission of inquiry with Italy and Kuwait, Euronews and ANSA reported. Kuwait has summoned Iran’s ambassador."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "U.S. Repelled Drone Swarm at RAF Lakenheath, FT Reports; Iran Suspected",
+      "file": "05-story-04.mp3",
+      "duration": 26.57,
+      "text": "The U S military repelled about half a dozen drones that swarmed Britain’s RAF Lakenheath base earlier this month, the Financial Times reported Saturday, saying Iran was suspected of being linked to the incident, Reuters reported. Citing people familiar with the matter, the FT said the U S used counter-drone technology to repel the aircraft and that the drones were not retrieved by British or American personnel."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Top Stories",
+      "title": "Stocks Cap a Roller-Coaster Week With a Rebound",
+      "file": "06-story-05.mp3",
+      "duration": 25.39,
+      "text": "Stock indexes finished a roller-coaster week on a high note by staging a rebound. The Nasdaq rose six point seven percent for the week, its best one in seven months, while the Dow gained five point five percent and the S and P added five point six percent. Oil prices were mixed as traders weighed renewed threats to Middle Eastern supplies ahead of a meeting of OPEC and its allies during the weekend."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Top Stories",
+      "title": "Floodwaters Recede on the East Coast as Power Slowly Returns",
+      "file": "07-story-06.mp3",
+      "duration": 36.77,
+      "text": "Heavy rain over flooded East Coast communities was winding down Friday and power was slowly being restored to customers. By Saturday, PSE&G said it had restored power to all of the roughly one hundred twenty-seven thousand New Jersey customers it lost in the storm, while NJ.com counted more than fifteen thousand customers still out Saturday morning, mostly JCP&L and Atlantic City Electric. In Pennsylvania, about seven thousand PECO customers were still without power, mostly in Chester and Delaware counties, The Philadelphia Inquirer reported."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Israel",
+      "title": "Ra’am’s Abbas Calls Hamas a Terror Group, Says He Meets Eisenkot’s Conditions",
+      "file": "08-story-07.mp3",
+      "duration": 44.76,
+      "text": "Ra’am chairman Mansour Abbas declared Hamas a terrorist organization Saturday evening in an interview with Channel twelve News, saying “the matter is closed,” The Jerusalem Post and Ynet reported. He had not used the label before the election. Abbas said Ra’am now publicly meets all four of Gadi Ayzenkot’s conditions for joining a coalition, and that he wants his party in the government, not just supporting it from outside. “We have an ambition to be part of the government,” he said. “We will get there. The question is when.” He said any government must cut crime and violence in Arab communities from day one, and acknowledged the step may have damaged his ability to serve as a bridge and could put his family at risk, Ynet reported."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Israel",
+      "title": "IDF Says Gaza Strike Killed Two Hamas Operatives; MSF Says They Were Its Watchmen",
+      "file": "09-story-08.mp3",
+      "duration": 48.6,
+      "text": "The Israeli military said an airstrike in Gaza City on Friday night killed two Hamas operatives who worked as security guards for a Doctors Without Borders (MSF) clinic, naming one as a commander of an artillery squad in Hamas’s military wing, The Times of Israel reported. The I D F said it did not target a hospital and no medical infrastructure was damaged. MSF said it was “devastated and outraged” by the killing of two watchmen at a clearly marked clinic whose location it said the Israeli military knew, and called for accountability. Hamas said separately that Izzeldeen al-Hayya, the son of Hamas chief Khalil al-Hayya, survived an Israeli airstrike on Friday at dawn; several people were wounded and none killed, Reuters reported."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Chareidi World",
+      "title": "UTJ Split on Netanyahu’s Rotation Offer; Asher Says Yeshiva Students’ Status Is Key",
+      "file": "10-story-09.mp3",
+      "duration": 62.21,
+      "text": "U T J chairman Yahahkov Asher welcomed Sunday’s planned Netanyahu–Ayzenkot meeting, saying unity is something Israel needs but that the question before U T J is “regulating the status of yesheeva students and Toerah learners,” JFeed reported. “The coming days will show” whether the latest developments can bring a solution, he said. Meir Pohroosh called Netanyahu’s offer “the preferred option at this time,” while an anonymous senior U T J official told Ynet it was a maneuver to keep Leekood in power and accused Netanyahu of working against those who stood by him, The Times of Israel reported. Yahted Ne’eman had asked the public to wait until Motzaei Shah-biss for guidance from the Gedolei Yisrael. Reports differ on whether Rahv Duv Lando and Rahv Moshe Hillel Hirsch approved formal talks with Yahshar; the yesheeva World reported no decision at their Thursday-night meeting. A Kan-reported draft framework would scrap enlistment quotas."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Region",
+      "title": "Jersey Shore Outages Linger as JCP&L Crews Work 16-Hour Shifts",
+      "file": "11-story-10.mp3",
+      "duration": 36.62,
+      "text": "About one hundred thousand customers were still without power Friday morning after the Thanksgiving storm, and JCP&L was handing out free water and ice, Lakewood Journal reported. Lakewood got two.seventy-seven inches of rain. By Saturday morning more than fifteen thousand New Jersey customers were still out, JCP&L accounting for the majority, NJ.com reported. A JCP&L spokesperson said early assessments showed extensive tree damage and that crews were working around the clock in staggered sixteen hour shifts."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Tech",
+      "title": "Starshield Speed Cap Is Hobbling Ukraine’s Drones, WSJ Reports",
+      "file": "12-story-11.mp3",
+      "duration": 61.61,
+      "text": "Ukraine relies heavily on Musk’s Starshield satellite service for drone operations against Russia, but a one hundred miles per hour (one hundred sixty-one kph) speed limit reintroduced over Russian-occupied areas since November tenth forces drones to fly slowly, making them easier to shoot down and making it nearly impossible for interceptors to catch Russian jet-powered drones, the Wall Street Journal reported Friday. Ukraine used Israel’s HiSKY satellite network for an attack on a bridge between Russia and Crimea this month, the Journal reported. It works inside Russia but needs a specialist operator, so it will likely be used only for high-value operations, sources said, per The Jerusalem Post. Musk defended the limits in October, saying SpaceX “simply enforced our terms of service when they were bypassed.” Zelensky said on November thirteenth that the restrictions remain along the entire front line, Reuters reported."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Tech",
+      "title": "Musk Says Google Wants to Rent More Computing Capacity From SpaceX",
+      "file": "13-story-12.mp3",
+      "duration": 46.99,
+      "text": "Elon Musk said Saturday in a post on X that Google was interested in renting more computing capacity from SpaceX, without giving details, CNBC and Reuters reported. SpaceX already has a multi-year cloud agreement with Google under which Google pays nine hundred twenty million dollars a month from October through June twenty twenty-nine for about one hundred ten thousand Nvidia GPUs plus CPUs and memory. SpaceX disclosed in June compute deals with Anthropic and Google worth more than seventy billion dollars combined. This month it said it would spend more than seventy-four billion dollars on a new supercomputer facility at Starbase in Texas and a second campus in Cochise County, Arizona."
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Tech",
+      "title": "Musk: Build a Company From Grok Bots, Each With a Specialized Role",
+      "file": "14-story-13.mp3",
+      "duration": 37.15,
+      "text": "Elon Musk advised users of Grok Bot to create bots with specialized roles, as a human company would, with a manager bot to oversee and coordinate them, India Today reported, citing his X posts from November twenty-seventh. He said a bot given too many different tasks could start dropping the ball. Musk wrote on November nineteenth that “you can create an entire company made of Grok Bots.” Grok Bot launched in beta in August as an agent product that can use its own cloud computer, browse sites and apps, and remember information across sessions."
+    },
+    {
+      "num": 15,
+      "id": "story-14",
+      "section": "Other Notable",
+      "title": "U.S. Online Spending on Black Friday Hits a Record $13.1 Billion",
+      "file": "15-story-14.mp3",
+      "duration": 40.39,
+      "text": "Elsewhere, U S online spending rose eleven percent to a record thirteen point one billion dollars on Black Friday, topping Adobe Analytics’ forecast of about twelve point nine billion dollars, Reuters reported. Shoppers bought toys and A I-powered gadgets and stocked up on essentials as inflation, running at three point eight percent, weighs on holiday budgets. Foot traffic at U S stores fell two point two percent from a year earlier, to nearly nine hundred thirty million visits, according to PassBy. Adobe expects Cyber Monday online spending to rise six point two percent to fifteen point one billion dollars."
+    },
+    {
+      "num": 16,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "16-weather.mp3",
+      "duration": 54.14,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: A chance of rain after three o'clock in the morning. Mostly cloudy, with a low around thirty-seven. Southwest wind five to ten miles per hour. Chance of precipitation is fifty percent. Sunday: Rain. Cloudy, with a high near forty-six. East wind five to ten miles per hour. Chance of precipitation is ninety percent. New rainfall amounts between a quarter and half of an inch possible. Sunday Night, light rain, low around thirty-three. On Monday, partly sunny, high near forty. Monday Night, partly cloudy, low around twenty-five. On Tuesday, partly sunny, high near forty-four. Tuesday Night, partly cloudy, low around thirty-one. On Wednesday, mostly sunny, high near fifty-two. Wednesday Night, mostly cloudy, low around forty-one. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, a chance of light rain, low around forty-four.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "37F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "46F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "33F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "40F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "25F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "52F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "17-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
