@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-11-29",
+  "date_display": "Sunday, November 29, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 449.51,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.93,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-11-29.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Netanyahu–Eisenkot Unity Talks End Without a Deal; No Further Meetings Planned",
+      "file": "02-story-01.mp3",
+      "duration": 58.06,
+      "text": "Prime Minister Benjamin Netanyahu's bid for a unity government with Gadi Ayzenkot ended Sunday without agreement, a day after Netanyahu offered Ayzenkot the first turn as prime minister (Saturday, November twenty-eighth). The two men met for about two hours in Tel Aviv, and no further meetings are planned between them or their negotiating teams, the Associated Press and the BBC reported. Leekood and Ayzenkot's Yahshar party called the talks businesslike in a joint statement, but Hebrew media reported serious gaps. Ayzenkot said he remains committed to his own bloc and that Leekood could join a government he leads later, on its terms. A source close to Netanyahu told Channel twelve it had become clear Ayzenkot was not interested in unity. Ayzenkot will keep trying to form a government without Netanyahu, which he could announce as early as this week, AP said."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Spain's Right Wins a Majority; Sánchez Concedes",
+      "file": "03-story-02.mp3",
+      "duration": 49.56,
+      "text": "Spain's conservative Popular Party and the far-right Vox party won enough seats in Sunday's snap election to end Prime Minister Pedro Sánchez's eight years in power, the Associated Press reported. With nearly all votes counted, the Popular Party had one hundred thirty-two seats, Vox fifty-two and the Popular Party's Navarre ally two, for one hundred eighty-six of three hundred fifty seats, above the one hundred seventy-six needed for a majority. Sánchez's Socialists won one hundred sixteen. Sánchez called Popular Party leader Alberto Núñez Feijóo to congratulate him and called it a sad night for the country, EFE reported. Turnout was about seventy-nine.five percent, far above the last election. Sánchez stays on as caretaker until a new prime minister is invested."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Iran's Rial Hits a Record Low as the U.S. Blockade Bites",
+      "file": "04-story-03.mp3",
+      "duration": 26.09,
+      "text": "Iran's currency hit another record low Sunday, with the U S dollar trading at three million rials in exchange shops, the Associated Press reported. Iran's official central bank rate has been about one.ninety-six million rials to the dollar, but most Iranians pay the market rate. Tehran continues to feel the economic pain of the American naval blockade of its ports during the war, AP said."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Israel Will Let International Force Into Gaza for a First ‘Pilot’ Deployment",
+      "file": "05-story-04.mp3",
+      "duration": 48.5,
+      "text": "Israel's security cabinet decided Sunday to allow the first deployment of the International Stabilization Force into Gaza, calling it an initial pilot whose sole mission is to disarm Hamas, the Times of Israel and the Associated Press reported. The morning brief said the cabinet would weigh the step; it came after weeks of U S pressure. No start date was given. An Israeli official said no reconstruction in Gaza will begin before Hamas is disarmed and the whole Strip is demilitarized. Board of Peace director-general Nickolay Mladenov welcomed the step on X. He is expected to brief the U N Security Council on Monday, and a board official told the Times of Israel the board will meet President Trump at the White House on Monday."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Netanyahu's Lawyers Accept Herzog's Invitation to Talks on Ending His Trial",
+      "file": "06-story-05.mp3",
+      "duration": 43.42,
+      "text": "Prime Minister Benjamin Netanyahu's defense team on Sunday accepted President Isaac Herzog's renewed invitation to talks at the President's Residence aimed at ending his corruption trial, the Jerusalem Post reported. Herzog said the trial judges should be listened to. The judges said last Wednesday, November twenty-fifth, that prosecutors should consider dropping the bribery count in Case 4000 and questioned whether Case two thousand involved a crime. Attorney General Gali Bahhahrov Meeahrah and State Attorney Amit Aisman said they would talk once they finish reviewing the judges' remarks, and the court approved a one-week pause in hearings for that review."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "UTJ Opens First Formal Coalition Talks With Eisenkot as Gedolim Hold the Final Word",
+      "file": "07-story-06.mp3",
+      "duration": 52.42,
+      "text": "United Toerah Judaism held its first formal coalition meeting with Gadi Ayzenkot's Yahshar party on Sunday, as attorney Boaz Ben Tzur met Yahshar's negotiators in Herzliya, the yesheeva World News and the Times of Israel reported. Bechadrei ha-ray-deem reported that attorney Yisrael Edelstein will join the talks as a direct representative of the Gedolei Yissroel. yesheeva World News reported that Rahv Moshe Hillel Hirsch rejected Ayzenkot's latest proposal on the status of yesheeva bakhureem, presented shortly before Shah-biss. United Toerah Judaism is insisting on protection for those learning Toerah from draft targets and sanctions, and officials stress that any agreement depends on the approval of the Gedolei Yissroel. The party's lawmakers are reported split over joining an Ayzenkot government."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "SpaceX and the Pentagon Reject Post Report That Iran Used Starlink Against U.S. Troops",
+      "file": "08-story-07.mp3",
+      "duration": 40.73,
+      "text": "SpaceX on Sunday called “patently false” a Washington Post report, published Saturday, November twenty-eighth, and noted in the morning brief, that Iran used Starlink to help wage attacks on U S forces. SpaceX said on X it has no evidence, internally or from the Pentagon, to support it, and that the story came the same week Iran threatened Starlink. Pentagon spokesman Sean Parnell said on X that the department has no record of any Central Command report to the Office of the Secretary of War on the subject, and that it told the Post so before publication. Elon Musk reposted both statements."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "White House Downplays Nvidia Chip-Security Risk as Huang Heads to Capitol Hill",
+      "file": "09-story-08.mp3",
+      "duration": 41.86,
+      "text": "White House economic adviser Kevin Hassett on Sunday played down the risk that security lapses at Nvidia let America's most advanced A I chips reach China, but said controls must be “tightened up” if they did, the Associated Press and the Washington Post reported. He said the U S can still win the A I race. Hassett defended President Trump's role in Jensen Huang's return as Nvidia's chief executive, saying the board decided after getting correct information. Huang sits for interviews with three House committees on Tuesday and faces a public Senate Banking Committee hearing on Thursday, the Post reported."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Musk: Colossus 2 Hooked to TVA Grid, Adding Nearly a Gigawatt",
+      "file": "10-story-09.mp3",
+      "duration": 18.79,
+      "text": "Elon Musk said Sunday that SpaceX's Colossus two A I supercomputer is being connected to the Tennessee Valley Authority grid at half a megavolt, posting video of the substation at night. He said the hookup will provide almost a gigawatt of additional power."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 61.51,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Rain before one o'clock in the morning. Cloudy, with a low around thirty-four. North wind ten to fifteen miles per hour, with gusts as high as thirty miles per hour. Chance of precipitation is eighty percent. New rainfall amounts between a quarter and half of an inch possible. Monday: Mostly cloudy, with a high near forty. Northwest wind five to ten miles per hour. Monday Night, partly cloudy, low around twenty-six. On Tuesday, partly sunny, high near forty-four. Tuesday Night, partly cloudy, low around thirty-one. On Wednesday, mostly sunny, high near fifty-three. Wednesday Night, mostly cloudy, low around forty-one. On Thursday, mostly cloudy then a slight chance of light rain, high near fifty-six. Thursday Night, a chance of light rain, low around forty-four. On Friday, light rain, high near fifty-seven. Friday Night, light rain, low around forty.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "34F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "40F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "56F",
+          "short": "Mostly Cloudy then Slight Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "57F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "40F",
+          "short": "Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
