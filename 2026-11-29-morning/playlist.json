@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-11-29",
+  "date_display": "Sunday, November 29, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 538.1,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.95,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-11-29.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Netanyahu and Eisenkot Meet for Two Hours; Rotation Timing Emerges as a Sticking Point",
+      "file": "02-story-01.mp3",
+      "duration": 85.68,
+      "text": "Netanyahu and Ayzenkot met for about two hours Sunday at the Kirya, the military headquarters in Tel Aviv, Ynet and The Washington Post reported. The meeting was moved from the Dan Accadia hotel in Herzliya so it could open with a security briefing, and Ron Dermer joined after the briefing. It was the rivals’ first known formal meeting since the October twenty-seventh election. There was no immediate word on the outcome, The Times of Israel reported. During the meeting, Ynet reported, Netanyahu asked that the rotation take effect only after he deals with a “sensitive security event” in the near future, a condition Ayzenkot’s Yahshar party categorically rejects. Ayzenkot has said policy issues, not the rotation, should be the focus, including a state commission of inquiry into October seventh and the judicial overhaul. The post of alternate prime minister was abolished in the last Kuh-nesset, so Netanyahu’s offer would need new legislation. United Toerah Judaism remains divided: M K Meir Pohroosh welcomed Netanyahu’s concession, while a senior U T J official criticized it, Ynet reported, adding that Netanyahu is trying to split the party’s Lithuanian faction. If Ayzenkot announces this week that he has formed a government, he would have seven days to present coalition agreements."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Iran Says Two Oil Tankers Hit Mines in the Strait of Hormuz",
+      "file": "03-story-02.mp3",
+      "duration": 51.5,
+      "text": "Iran’s Revolutionary Guards Navy said two oil tankers struck naval mines in the Strait of Hormuz on Sunday, Reuters reported, citing the Tasnim news agency. One, a supertanker carrying more than two million barrels of crude, hit a mine north of Oman’s port of Khasab; the second hit a mine in the eastern part of the strait while leaving the waterway. The Guards said both caught fire, Anadolu reported. The claims have not been independently confirmed. Iran’s army chief, Major General Amir Hatami, said restrictions on shipping will continue until the U S accepts Iran’s conditions for a peace deal, ABC News reported. U S Central Command has repeatedly rejected Iran’s claim to have closed the strait, saying shipping continues under American protection while U S forces keep up their blockade of Iranian ports."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Pakistan Sends Troops to Saudi Arabia as Houthi Attacks Mount",
+      "file": "04-story-03.mp3",
+      "duration": 49.94,
+      "text": "Pakistan’s military said Sunday it is sending troops to Saudi Arabia to strengthen the kingdom’s defenses amid “emerging security concerns,” as Yemen’s Houthis keep up attacks on Saudi airports and energy sites. The troops will serve inside Saudi territory under existing defense arrangements; no numbers, mission or length of deployment were given, Al Jazeera and AFP reported. Defense Minister Khawaja Asif and the Saudi ambassador attended a send-off ceremony Saturday. The move comes days after Pakistan, Saudi Arabia and Turkey met in Islamabad under their Makkah defense pact, which treats an attack on one as an attack on all. Shortly after the announcement, Houthi media reported a Saudi-led coalition strike on Yemen’s Ras Isa port."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Russian Strikes Kill Three in Ukraine; Zelensky Says Kyiv Is Ready for a Ceasefire on the Front Line",
+      "file": "05-story-04.mp3",
+      "duration": 49.68,
+      "text": "Russian attacks killed at least three people and wounded more than a dozen across Ukraine overnight, AP and Al Jazeera reported, while Russia’s Defense Ministry said it shot down one thousand seventeen Ukrainian drones over more than a dozen regions, the second straight night above one thousand. In the Odesa region a strike set fire to a fourteen story apartment building, killing one person; guided bombs hit central Zaporizhzhia. Zelensky told Al Jazeera that Ukraine is ready for a ceasefire along the current front line to open the way to diplomacy, calling it a “very big compromise,” but said Kyiv will not recognize Russia’s annexation of occupied land, The Kyiv Independent reported. He said he hopes Trump will end the war without Ukraine alone paying the price."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Security Cabinet to Weigh Gaza Stabilization Force Under Trump Plan",
+      "file": "06-story-05.mp3",
+      "duration": 48.24,
+      "text": "Israel’s security cabinet is expected Sunday evening to discuss advancing President Trump’s Gaza plan, including deployment of the International Stabilization Force and an Emirati-funded neighborhood planned for an Israeli-controlled area of Rafah, The Jerusalem Post reported, citing two Israeli officials. Israel has yet to sign the Status of Forces Agreement needed for the force to enter. Jared Kushner pressed Netanyahu last week to approve the force, the Post said. The Times of Israel reported that the Board of Peace’s Nickolay Mladenov warned Netanyahu in a letter that the board would tell the U N that Israel or the Palestinian Authority should be responsible for Gaza if Israel does not keep to the twenty point plan."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Rav Baruch Abuchatzeira in Critical Condition; Tefillos Across Eretz Yisrael",
+      "file": "07-story-06.mp3",
+      "duration": 42.38,
+      "text": "Rahv Baruch Abuchatzeira, the Baba Baruch of Netivot and son of the Baba Sali, is in critical and unstable condition in intensive care at Soroka Medical Center in Be’er Sheva, sedated and on a ventilator, yesheeva World News reported. The eighty-five year-old was hospitalized several days ago with severe pneumonia, and his condition deteriorated on Mo-tzay Shah-biss, requiring resuscitation. His family asked the public to daven for Baruch ben Miriam. Tefillos are being held in yesheevoes and at the Baba Sali’s tziyun in Netivot. Shahs chairman Aryeh Deri went to Soroka on Mo-tzay Shah-biss."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Iran Used Starlink to Help Wage Attacks on U.S. Forces, Post Reports",
+      "file": "08-story-07.mp3",
+      "duration": 44.28,
+      "text": "Iran used Musk’s Starlink without authorization to command its forces and oversee one-way drone attacks during the war with the U S, a classified Pentagon report this summer said, The Washington Post reported Saturday. Within hours of a March first Iranian drone strike that killed six U S troops in Kuwait, SpaceX imposed identity-verification requirements for aircraft flying faster than one hundred miles per hour, the Post said, according to Fortune. Musk was also angered in March that the Pentagon was running its low-cost LUCAS attack drones on a cheaper ground-use Starshield plan. A Pentagon spokesperson told Fortune the department was not aware of the report the Post described."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Grok Is No. 2 Among AI Shopping Agents Over Cyber Week, Forter Data Show",
+      "file": "09-story-08.mp3",
+      "duration": 41.93,
+      "text": "Grok placed nineteen percent of the orders A I agents completed on Forter’s merchant network November twenty-second–twenty-eight, second to Meta’s Muse at fifty-three percent and just ahead of ChatGPT at eighteen percent, according to Forter’s live data, updated Sunday. Over ninety days, Grok’s average order was two hundred eighty-three dollars, the highest of the agents listed. Agentic orders so far this Cyber Week are one hundred thirteen times a year earlier on Forter’s network, with an average agentic order of two hundred twenty-five dollars against ninety-nine dollars for direct purchases, the fraud-prevention company said."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Spain Votes in Snap Election as Sánchez Trails Narrowly",
+      "file": "10-story-09.mp3",
+      "duration": 46.06,
+      "text": "Elsewhere, Spaniards are voting Sunday in a snap general election that Prime Minister Pedro Sánchez called eight months early after lawmakers rejected his housing-law changes, the BBC reported. Polls show him narrowly trailing Alberto Núñez Feijóo’s Popular Party, which may need the far-right Vox to form a majority. Polls close at eight o'clock in the evening local time (two o'clock in the afternoon Eastern Time), with provisional results about an hour later. Housing costs have dominated the campaign. Sánchez, in power since twenty eighteen, is a vocal critic of Israel’s conduct in Gaza; a PP government with Vox could put the far right in power for the first time since Franco, The Guardian reported."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 69.82,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Rain likely before ten o'clock in the morning, then rain and patchy fog. Cloudy, with a high near forty-six. East wind zero to ten miles per hour. Chance of precipitation is one hundred percent. New rainfall amounts between a quarter and half of an inch possible. Tonight: Rain before eleven o'clock at night. Cloudy, with a low around thirty-three. North wind ten to fifteen miles per hour, with gusts as high as thirty miles per hour. Chance of precipitation is ninety percent. New rainfall amounts between a quarter and half of an inch possible. On Monday, partly sunny, high near forty. Monday Night, partly cloudy, low around twenty-three. On Tuesday, partly sunny, high near forty-five. Tuesday Night, partly cloudy, low around thirty. On Wednesday, mostly sunny, high near fifty-three. Wednesday Night, mostly cloudy, low around thirty-nine. On Thursday, mostly cloudy then a slight chance of light rain, high near fifty-seven. Thursday Night, a chance of light rain, low around forty-three. On Friday, light rain, high near fifty-eight.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "46F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Tonight",
+          "temp": "33F",
+          "short": "Light Rain then Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "40F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "23F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "45F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "30F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "39F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "57F",
+          "short": "Mostly Cloudy then Slight Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "43F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "58F",
+          "short": "Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
