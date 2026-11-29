@@ -83,6 +83,13 @@
    "mode": "afternoon",
    "label": "Afternoon",
    "front": "2026-11-27-afternoon/front.html"
+  },
+  {
+   "slug": "2026-11-28-motzei",
+   "date": "2026-11-28",
+   "mode": "motzei",
+   "label": "Motzei",
+   "front": "2026-11-28-motzei/front.html"
   }
  ]
 }
