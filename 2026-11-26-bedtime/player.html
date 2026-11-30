@@ -100,6 +100,14 @@ const spdEl = document.getElementById('spd');
 
 let idx = 0, rate = 1.0, playing = false;
 let phase = 'track'; // 'track' | 'intro-clock' | 'timecheck' | 'outro-clock'
+function applyAuRate(){
+  const r = (phase === 'sleep' || phase === 'sleep-done') ? 1 : rate;
+  try { au.defaultPlaybackRate = r; } catch (e) {}
+  try { if (Math.abs((au.playbackRate || 0) - r) > 0.001) au.playbackRate = r; } catch (e) {}
+}
+['loadedmetadata','durationchange','canplay','canplaythrough','play','playing','seeked','ratechange'].forEach(function(ev){
+  au.addEventListener(ev, function(){ if (phase === 'sleep' || phase === 'sleep-done') applyAuRate(); });
+});
 let pendingNextIdx = 0;
 let loadSeq = 0;
 let activeBlobUrl = null;
@@ -357,7 +365,7 @@ function setBlobSrc(url){
 function setClockActive(res, pName){
   phase = pName;
   setBlobSrc(res.url);
-  au.playbackRate = rate;
+  applyAuRate();
   if (pName === 'intro-clock') {
     nsec.textContent = `Track ${TRACKS[idx].num} of ${TRACKS.length} · SBR News`;
     ntit.textContent = `This ... is SBR News · ${res.spoken || ("It's " + res.label)}`;
@@ -405,7 +413,7 @@ function startFromGesture(){
       if (mySeq !== loadSeq) return;
       phase = 'track';
       au.src = resolvedTrackSrc(TRACKS[idx]);
-      au.playbackRate = rate;
+      applyAuRate();
       au.play().catch(() => {});
     });
     return;
@@ -489,14 +497,14 @@ function playClockPhase(kind, pName, autoPlay, fallbackTrackIdx){
       } else {
         phase = 'track';
         au.src = TRACKS[fallbackTrackIdx].src;
-        au.playbackRate = rate;
+        applyAuRate();
         if (!userInteracted) tryPlay();
       }
     }).catch(() => {
       if (mySeq !== loadSeq) return;
       phase = 'track';
       au.src = resolvedTrackSrc(TRACKS[fallbackTrackIdx]);
-      au.playbackRate = rate;
+      applyAuRate();
       if (!userInteracted) tryPlay();
     });
     return;
@@ -509,14 +517,14 @@ function playClockPhase(kind, pName, autoPlay, fallbackTrackIdx){
     } else {
       phase = 'track';
       au.src = resolvedTrackSrc(TRACKS[fallbackTrackIdx]);
-      au.playbackRate = rate;
+      applyAuRate();
       if (autoPlay) tryPlay();
     }
   }).catch(() => {
     if (mySeq !== loadSeq) return;
     phase = 'track';
     au.src = resolvedTrackSrc(TRACKS[fallbackTrackIdx]);
-    au.playbackRate = rate;
+    applyAuRate();
     if (autoPlay) tryPlay();
   });
 }
@@ -540,7 +548,7 @@ function load(i, autoPlay){
   nsec.textContent = `Track ${t.num} of ${TRACKS.length} · ${t.section}`;
   ntit.textContent = t.title;
   au.src = resolvedTrackSrc(t);
-  au.playbackRate = rate;
+  applyAuRate();
   durEl.textContent = fmt(t.duration);
   curEl.textContent = '0:00';
   seek.value = 0;
@@ -583,7 +591,7 @@ au.onended = () => {
     if (TRACKS[idx].clock_intro === 'after') {
       phase = 'track';
       au.src = resolvedTrackSrc(TRACKS[idx]);
-      au.playbackRate = rate;
+      applyAuRate();
       preloadTrack(idx + 1);
       tryPlay();
     } else {
@@ -639,7 +647,7 @@ seek.oninput = () => { au.currentTime = Number(seek.value); };
   b.textContent = r + 'x';
   if (r === rate) b.className = 'on';
   b.onclick = () => {
-    rate = r; if (phase !== 'sleep') au.playbackRate = r;
+    rate = r; applyAuRate();
     [...spdEl.children].forEach(c => c.className = c.textContent === (r+'x') ? 'on' : '');
   };
   spdEl.appendChild(b);
@@ -786,7 +794,7 @@ function playSleepAt(pos, part){
       else if (pos + 1 < sleepOrder.length) { const n = tl[sleepOrder[pos + 1]]; sleepPre.src = SLEEP_BASE + ((hostOn && n.intro) ? n.intro : n.file); }
     }
   }
-  au.playbackRate = 1;
+  applyAuRate();
   curEl.textContent = '0:00'; seek.value = 0;
   renderSleepUI();
   tryPlay();
