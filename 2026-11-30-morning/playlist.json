@@ -6,7 +6,7 @@
   "label": "Morning Brief",
   "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 449.27,
+  "total_duration": 770.2,
   "tracks": [
     {
       "num": 1,
@@ -33,8 +33,8 @@
       "section": "Top Stories",
       "title": "Duterte Pleads Not Guilty as His Crimes-Against-Humanity Trial Opens at the ICC",
       "file": "03-story-02.mp3",
-      "duration": 49.82,
-      "text": "Former Philippine President Rodrigo Duterte, eighty-one, pleaded not guilty on Monday at the opening of his trial at the International Criminal Court in The Hague. “I plead not guilty to all the three charges,” he told the judges in English, Reuters reported. The charges, of murder and attempted murder as crimes against humanity, stem from killings during what he called a “war on drugs.” Prosecutors said Duterte was the architect of a deliberate plan to kill suspected criminals, the Associated Press reported. Reuters said the charges cover more than eighty killings, more than five hundred alleged victims are represented in the proceedings, and the trial is likely to run well into twenty twenty-seven, with no verdict before twenty twenty-eight."
+      "duration": 90.07,
+      "text": "Former Philippine President Rodrigo Duterte, eighty-one, pleaded not guilty on Monday at the opening of his trial at the International Criminal Court in The Hague, the first Asian former leader to be tried there. “I plead not guilty, your honour, to all the three charges,” he told presiding judge Joanna Korner, The Guardian reported. The charges, of murder and attempted murder as crimes against humanity, stem from killings during what he called a “war on drugs.” Deputy prosecutor Nazhat Shameem Khan said Duterte created death squads as mayor of Davao and raised the policy to the national level after he was elected in twenty sixteen; he was “clear and unapologetic about his objective to neutralise, including through murder, alleged criminals.” Senior trial lawyer Julian Nicholls said Duterte had promised to take responsibility for the killings “if need be. And that time has come.” The court will examine fifty-six incidents between twenty eleven and twenty nineteen in which eighty-six people were killed, and prosecutors will call about one hundred witnesses. Philippine police reported more than six thousand deaths in anti-drug operations; independent groups put the toll as high as thirty thousand. Defense lawyers argue the killings do not amount to crimes against humanity. Reuters said the trial is likely to run well into twenty twenty-seven. If convicted, Duterte faces up to life in prison."
     },
     {
       "num": 4,
@@ -42,69 +42,105 @@
       "section": "Top Stories",
       "title": "Kim Jong Un Will Make a State Visit to China at Xi's Invitation",
       "file": "04-story-03.mp3",
-      "duration": 23.35,
-      "text": "North Korean leader Kim Jong Un plans a state visit to China, China's Xinhua news agency said on Monday, Reuters reported. The announcement did not say when the trip would take place. North Korean state media also announced the visit, saying Kim would travel at the invitation of Chinese President Xi Jinping, the Associated Press reported."
+      "duration": 46.9,
+      "text": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of President Xi Jinping, Xinhua reported Monday, citing the Communist Party's International Department; North Korea's KCNA also announced the trip. The announcement gave no dates or agenda, Reuters and CNBC reported. Kim is expected to leave Pyongyang by train Monday afternoon and pass through the border city of Dandong early Tuesday, South Korea's JoongAng Ilbo reported, citing the National Intelligence Service. A hotel near the rail bridge was fully booked through December fourth, Yonhap reported. Xi visited Pyongyang in June. Seoul's Unification Ministry said it hoped a summit would contribute to peace on the peninsula."
     },
     {
       "num": 5,
       "id": "story-04",
-      "section": "Israel",
-      "title": "Netanyahu Sought Eisenkot's Backing for an Immediate Iran Strike, Ynet Says; His Office Denies It",
+      "section": "Top Stories",
+      "title": "Houthis Say They Sent Saudi Arabia Ceasefire Terms Through Oman",
       "file": "05-story-04.mp3",
-      "duration": 54.29,
-      "text": "Prime Minister Benjamin Netanyahu sought Gadi Ayzenkot's support for an immediate strike on Iran during their meeting Sunday at the Kirya military headquarters in Tel Aviv, and Ayzenkot rejected it, saying the available intelligence did not justify urgent action, Ynet reported. Netanyahu's office called accounts of the conversation “completely false.” According to Axios, Netanyahu told Ayzenkot he was ready to hand him the premiership in a power-sharing government, but only after he “finishes the job” with Iran. Ayzenkot said he would oppose any military action by the outgoing government that was not part of a wider move led by the Trump administration. Officials told Ynet that, apart from Mossad chief Roman Gofman, security officials generally see no immediate operational urgency."
+      "duration": 60.67,
+      "text": "Yemen's Houthis have passed a “peace” proposal to Oman, which is mediating with Saudi Arabia, Mahdi al-Mashat, chairman of the group's Supreme Political Council, told Al Jazeera on Monday. The proposal calls for a comprehensive ceasefire on land, at sea and in the air, both between Yemen and Saudi Arabia and within Yemen, and for airports and seaports to be opened and kept free of blockade. The terms also include oil exports, with the revenue used to pay public-sector salaries, the release of prisoners and detainees held by both sides, and easier movement for Yemeni and Saudi civilians. Al-Mashat said a violation of any provision would be a violation of all of them. There was no immediate comment from Oman or Saudi Arabia. Saudi-led coalition spokesman Turki al-Maliki told Reuters in an interview published Sunday that the war could end “tomorrow” if the Houthis accepted a U N-backed roadmap with Yemen's government."
     },
     {
       "num": 6,
       "id": "story-05",
       "section": "Israel",
-      "title": "Liberman Rules Out Unity With Netanyahu as Golan Urges Eisenkot to Declare a Government",
+      "title": "Netanyahu Sought Eisenkot's Backing for an Immediate Iran Strike, Ynet Says; His Office Denies It",
       "file": "06-story-05.mp3",
-      "duration": 40.15,
-      "text": "Yisrael Baytehnoo chairman Avigdor Liberman ruled out joining a unity government with Prime Minister Benjamin Netanyahu on Monday. “The main goal is to put an end to the Netanyahu era,” he said at his party's faction meeting, the Times of Israel reported. He said there are no negotiations with the Arab parties, but “we cannot prevent them voting one way or another.” Democrats leader Yair Golan told Yahshar chairman Gadi Ayzenkot he had his full backing and that it was time to tell the president, “I have succeeded.” Joint List chairman Yousef Jabareen said he hoped Netanyahu's government would be brought to an end this week."
+      "duration": 54.29,
+      "text": "Prime Minister Benjamin Netanyahu sought Gadi Ayzenkot's support for an immediate strike on Iran during their meeting Sunday at the Kirya military headquarters in Tel Aviv, and Ayzenkot rejected it, saying the available intelligence did not justify urgent action, Ynet reported. Netanyahu's office called accounts of the conversation “completely false.” According to Axios, Netanyahu told Ayzenkot he was ready to hand him the premiership in a power-sharing government, but only after he “finishes the job” with Iran. Ayzenkot said he would oppose any military action by the outgoing government that was not part of a wider move led by the Trump administration. Officials told Ynet that, apart from Mossad chief Roman Gofman, security officials generally see no immediate operational urgency."
     },
     {
       "num": 7,
       "id": "story-06",
-      "section": "Chareidi World",
-      "title": "UTJ Says the Gedolim Will Decide on Any Eisenkot Offer That Comes With Guarantees",
+      "section": "Israel",
+      "title": "Liberman Rules Out Unity With Netanyahu as Golan Urges Eisenkot to Declare a Government",
       "file": "07-story-06.mp3",
-      "duration": 63.19,
-      "text": "Negotiators for United Toerah Judaism and Gadi Ayzenkot's Yahshar party worked on the wording of a law on the status of yesheeva students in five hours of talks in Herzliya, Ynet reported. U T J set three conditions: a law exempting bnei yesheeva without enlistment targets or sanctions, full autonomy for the ha-ray-dee education system and the existing arrangements on religion and state. Yahshar asked for strict oversight of yesheeva attendance, including electronic registration at yesheeva entrances. People close to U T J chairman Yahahkov Asher said that when a proposal comes with guarantees that it will be carried out, the negotiating team will bring it to the gedoleem for a decision. On Monday, Yahted Ne'eman wrote that contacts are continuing on the instructions of the gedoleem; Hamodeeah said only that the opposition bloc was expected to announce a government in the coming days; and Hamevaser did not mention the talks, Ynet reported."
+      "duration": 67.1,
+      "text": "Yisrael Baytehnoo chairman Avigdor Liberman ruled out joining a unity government with Prime Minister Benjamin Netanyahu on Monday. “The main goal is to put an end to the Netanyahu era,” he said at his party's faction meeting, the Times of Israel reported. He said there are no negotiations with the Arab parties, but “we cannot prevent them voting one way or another.” Democrats leader Yair Golan told Yahshar chairman Gadi Ayzenkot he had his full backing and that it was time to tell the president, “I have succeeded.” Joint List chairman Yousef Jabareen said he hoped Netanyahu's government would be brought to an end this week. Liberman said Israel now has no independent say on another strike on Iran: “If the Americans, with Trump, decide to attack, then we will join, whether we want to or not. And if Trump says ‘don't,’ then we also have no discretion,” he told reporters. He predicted that several Leekood lawmakers could join an Ayzenkot-led government, that it would top sixty seats, and criticized Sunday's security cabinet decision to let international forces into Gaza."
     },
     {
       "num": 8,
       "id": "story-07",
-      "section": "Tech",
-      "title": "Amazon Launches AI-First Office Apps to Take On Microsoft and Google",
+      "section": "Israel",
+      "title": "Eisenkot Bloc Moves to Repeal the Netanyahu Government's Judicial Laws",
       "file": "08-story-07.mp3",
-      "duration": 43.27,
-      "text": "Amazon Web Services on Monday announced Quick Docs, Quick Sheets and Quick Slides, office apps designed for people and A I agents to work together, The Verge reported. The tools join AWS Quick, Amazon's A I workspace for businesses; connected agents can keep projects updated and leave or answer comments inside files, and a visible cursor shows what an agent is working on. Quick Docs will be available in preview starting in December, with Quick Sheets and Quick Slides following in January twenty twenty-seven. AWS said the apps were built with help from A I coding agents and can import and export Microsoft Word, Excel and PowerPoint files."
+      "duration": 47.4,
+      "text": "Gadi Ayzenkot's bloc on Monday advanced bills to repeal the outgoing Kuh-nesset's law curtailing the attorney general's powers and its change to the makeup of the committee that appoints judges, Ynet reported. Both repeal bills were scheduled for a first reading on Monday. A special committee approved the attorney general repeal eight to zero, with members of the outgoing coalition boycotting. Committee chair Efrat Rayten said replacement legislation would be drafted in an orderly process. Simcha Rothman, who led the original legislation, called the repeal “a farce from beginning to end,” saying the law had been examined in more than sixty hearings. Beyachad's Meirav Cohen said reversing the laws was a central campaign promise."
     },
     {
       "num": 9,
       "id": "story-08",
-      "section": "Other Notable",
-      "title": "Paris Appeals Court Upholds Sarkozy's Conviction in the Libya Financing Case",
+      "section": "Chareidi World",
+      "title": "UTJ Says the Gedolim Will Decide on Any Eisenkot Offer That Comes With Guarantees",
       "file": "09-story-08.mp3",
-      "duration": 26.81,
-      "text": "Elsewhere, the Paris Court of Appeal on Monday upheld former French President Nicolas Sarkozy's conviction for criminal conspiracy over attempts to raise campaign funds from Libya, Reuters reported. The court has yet to rule on three further charges. The court said Sarkozy played a “decisive role” in the scheme, the Associated Press reported via the Times of Israel; it must still set a sentence, which could be as much as ten years in prison."
+      "duration": 63.19,
+      "text": "Negotiators for United Toerah Judaism and Gadi Ayzenkot's Yahshar party worked on the wording of a law on the status of yesheeva students in five hours of talks in Herzliya, Ynet reported. U T J set three conditions: a law exempting bnei yesheeva without enlistment targets or sanctions, full autonomy for the ha-ray-dee education system and the existing arrangements on religion and state. Yahshar asked for strict oversight of yesheeva attendance, including electronic registration at yesheeva entrances. People close to U T J chairman Yahahkov Asher said that when a proposal comes with guarantees that it will be carried out, the negotiating team will bring it to the gedoleem for a decision. On Monday, Yahted Ne'eman wrote that contacts are continuing on the instructions of the gedoleem; Hamodeeah said only that the opposition bloc was expected to announce a government in the coming days; and Hamevaser did not mention the talks, Ynet reported."
     },
     {
       "num": 10,
       "id": "story-09",
+      "section": "Tech",
+      "title": "Amazon Launches AI-First Office Apps to Take On Microsoft and Google",
+      "file": "10-story-09.mp3",
+      "duration": 43.27,
+      "text": "Amazon Web Services on Monday announced Quick Docs, Quick Sheets and Quick Slides, office apps designed for people and A I agents to work together, The Verge reported. The tools join AWS Quick, Amazon's A I workspace for businesses; connected agents can keep projects updated and leave or answer comments inside files, and a visible cursor shows what an agent is working on. Quick Docs will be available in preview starting in December, with Quick Sheets and Quick Slides following in January twenty twenty-seven. AWS said the apps were built with help from A I coding agents and can import and export Microsoft Word, Excel and PowerPoint files."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "SpaceX and Tesla Close In on a Merger That Would Consolidate Musk's Empire",
+      "file": "11-story-10.mp3",
+      "duration": 57.36,
+      "text": "SpaceX and Tesla are getting closer to a deal that would consolidate Elon Musk's business empire and rank as the largest corporate tie-up of all time, The Wall Street Journal reported. The two companies have been discussing an all-stock merger and could agree before the end of the year or soon after, though talks could take longer. Neither company has announced a deal. Committees of independent directors are negotiating for each company, and Musk, chief executive of both, is sitting out the talks, the Journal reported. The main open question is how many SpaceX shares Tesla holders would get for each share. A deal would need a majority of all Tesla shares, might need a SpaceX vote, and would likely draw scrutiny in the European Union and China. Tesla holds its annual meeting Thursday in Austin; the published agenda has no merger proposal, Gulf News reported."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "Paris Appeals Court Upholds Sarkozy's Conviction in the Libya Financing Case",
+      "file": "12-story-11.mp3",
+      "duration": 49.25,
+      "text": "Elsewhere, the Paris Court of Appeal on Monday upheld former French President Nicolas Sarkozy's conviction for criminal conspiracy over attempts to raise campaign funds from Libya under Muammar Gaddafi, but found him not guilty of corruption because of the presidential immunity he held at the time, Reuters reported via RTÉ. The court said Sarkozy played a “decisive role” in the scheme, the Times of Israel reported. Presiding judge Olivier Géron ruled out sending Sarkozy and his co-defendants straight to prison, but he could still be jailed later; the sentence has not yet been set. Prosecutors had sought seven years. Sarkozy, seventy-one, who served twenty days in La Santé after his twenty twenty-five conviction, has always denied guilt and can appeal to the Cour de Cassation."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
       "section": "Other Notable",
       "title": "Bus Carrying Students Plunges Into a Myanmar Ravine, Killing 24",
-      "file": "10-story-09.mp3",
+      "file": "13-story-12.mp3",
       "duration": 33.26,
       "text": "A bus carrying high school students and staff veered off a mountain road and plunged into a ravine about eleven miles southeast of Mandalay, Myanmar, on Sunday evening, killing at least twenty-four people, the Associated Press and AFP reported. Fourteen were injured, seven critically, the local fire department said. The group was returning from a Buddhist ceremony in Pyin Oo Lwin. Local media reported at least thirty deaths in five crashes on the route in the past three months."
     },
     {
-      "num": 11,
+      "num": 14,
+      "id": "story-13",
+      "section": "Other Notable",
+      "title": "Swiss Police Arrest Six and Close a Mosque in an Islamic State, Al Qaeda Probe",
+      "file": "14-story-13.mp3",
+      "duration": 42.31,
+      "text": "Swiss police arrested six people and carried out nineteen house searches on Monday in an investigation into suspected support for Islamic State and Al Qaeda, the Swiss Attorney General's Office said, Reuters reported. The searches in the cantons of Schaffhausen, Zurich and Thurgau focused on people linked to a mosque in Neuhausen, which police closed. The suspects, aged twenty-six to thirty-five, are accused of spreading propaganda linked to the mosque. One has been convicted several times of participating in and supporting Islamic State. Several were known from the Salafist-jihadist scene around Winterthur's An'Nur mosque, closed in twenty seventeen."
+    },
+    {
+      "num": 15,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "11-weather.mp3",
+      "file": "15-weather.mp3",
       "duration": 47.76,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Partly sunny, with a high near thirty-nine. West wind five to ten miles per hour. Tonight: Partly cloudy, with a low around twenty-six. South wind around zero miles per hour. On Tuesday, mostly cloudy, high near forty-three. Tuesday Night, partly cloudy, low around thirty. On Wednesday, mostly sunny, high near fifty-three. Wednesday Night, mostly cloudy, low around forty. On Thursday, mostly cloudy, high near fifty-six. Thursday Night, mostly cloudy then a chance of light rain, low around forty-two. On Friday, light rain, high near fifty-six. Friday Night, light rain, low around forty-one. On Saturday, a slight chance of light rain then mostly cloudy, high near forty-nine.",
       "periods": [
@@ -166,11 +202,11 @@
       ]
     },
     {
-      "num": 12,
+      "num": 16,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "12-signoff.mp3",
+      "file": "16-signoff.mp3",
       "duration": 2.64,
       "text": "That's the latest from SBR News."
     }
