@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-11-29",
+  "date_display": "Sunday, November 29, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 445.99,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.69,
+      "text": "This ... is SBR News. Your Night Brief for 2026-11-29.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump Calls Zelensky's Offer of a Front-Line Ceasefire ‘Progress’",
+      "file": "02-story-01.mp3",
+      "duration": 59.3,
+      "text": "President Trump said Sunday that Ukrainian President Volodymyr Zelensky's readiness to halt fighting along the current front line was progress. Asked on the White House South Lawn after returning from Florida whether it was a positive development, Trump replied, “Yeah, I think so. I do believe so,” RFE/RL reported. Asked whether he would invite Zelensky to the Group of twenty summit in Miami, he said, “We'll see what happens.” Zelensky told Al Jazeera on Sunday that Ukraine was ready to stop at its current positions and turn to diplomacy, calling it a major compromise, while saying a deal must not come at Ukraine's expense alone. Diplomatic sources told RFE/RL that talks are expected to intensify in the coming days, with European officials planning to travel to Washington. Russian strikes continued, including a drone hit on an apartment building in Dnipro on Sunday."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Houthis Claim Five Attacks on Saudi Targets, Including the Port of Jeddah",
+      "file": "03-story-02.mp3",
+      "duration": 41.02,
+      "text": "Yemen's Houthis said Sunday they carried out five attacks on Saudi Arabia, including the port of Jeddah and gas facilities in the oil-rich Eastern Province, the BBC and Xinhua reported. There was no Saudi confirmation of the attacks, and it was unclear whether there was any damage. The Saudi-led coalition said it struck five targets at the Yemeni port of Ras Isa and nineteen others tied to Houthi missile and drone launches, and later said it intercepted three Houthi cruise missiles. The exchange follows weeks of escalation after the Houthis seized territory around the Bab al-Mandab strait, the BBC said."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Iran's Revolutionary Guards Claim a Third Tanker Hit a Mine in Hormuz Sunday",
+      "file": "04-story-03.mp3",
+      "duration": 38.45,
+      "text": "Iran's Revolutionary Guards said Sunday that a third oil tanker in a single day struck a naval mine and caught fire about two kilometers off Ghanam Island in the southern Strait of Hormuz, and that its crew abandoned it, Iran International and Anadolu reported. The claim has not been independently verified. The Guards had said earlier Sunday, as noted in the morning brief, that two tankers hit mines after taking a route Iran calls unauthorized, one of them a supertanker near Oman's port of Khasab. Iran has not identified any of the three ships or given crew details."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Some White House Officials Say Netanyahu Is Trying to ‘Manipulate’ Trump Toward an Iran Strike",
+      "file": "05-story-04.mp3",
+      "duration": 41.23,
+      "text": "Some White House officials feel Prime Minister Benjamin Netanyahu is trying to “manipulate” President Trump into approving a joint U S-Israeli strike on Iran, or at least greenlighting an Israeli one, a senior White House source told The Times of Israel on Sunday. The White House has told U S Central Command to stay at heightened readiness for an operation against Iran, but Trump has not decided on a course of action, Channel twelve reported. According to the report, Netanyahu pressed for an attack in his meeting with Gadi Ayzenkot, whose bloc would join a U S-led operation but not a purely Israeli one right now."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Board of Peace Hails Israel's Gaza Force Decision as a ‘Turning Point’; Briefs Trump Monday",
+      "file": "06-story-05.mp3",
+      "duration": 39.6,
+      "text": "A Board of Peace official called the security cabinet's approval of a first International Stabilization Force deployment in Gaza “a turning point” in Israel's relationship with President Trump, and envoy Nickolay Mladenov called the signing of the force's status agreement a “critical and meaningful step,” The Times of Israel reported. The tone marked a change from warnings earlier Sunday that Israel could lose a trusted partner in Trump. The board is set to give Trump a frank assessment of his Gaza plan at the White House on Monday, the Times of Israel and the Jerusalem Post reported."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "UTJ–Yashar Talks End After Five Hours Without Agreement; Rabbanim Want to See the Written Draft Law",
+      "file": "07-story-06.mp3",
+      "duration": 45.36,
+      "text": "Coalition talks between United Toerah Judaism and Gadi Ayzenkot's Yahshar party ended after five hours Sunday without agreement, Hebrew media reported, according to The Times of Israel. U T J chairman Yahahkov Asher joined the talks. His allies said in a statement that the party is making every effort to secure the status of Toerah students “in whatever government forms.” U T J is reported to demand a draft law with no enlistment quotas and no financial or criminal sanctions on full-time yesheeva students. Rahv Duv Lando and Rahv Moshe Hillel Hirsch reportedly want to review the written draft law before approving any deal; Shahs's Council of Toerah Sages would then decide its response."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Trump Likens Huang to Babe Ruth as Nvidia's Chief Heads to Congress",
+      "file": "08-story-07.mp3",
+      "duration": 43.22,
+      "text": "President Trump defended Nvidia CEO Jensen Huang on Sunday, saying that removing him would be “like taking Babe Ruth off the Yankees” and that “we want Babe Ruth on our side,” according to the White House pool report and CBS. Trump said China should not have Nvidia's Blackwell chips and that he had not spoken with Huang before the hearings. Huang faces a closed-door session with three House committees on Tuesday and a public Senate Banking Committee hearing on Thursday, The Verge reported; Nvidia's general counsel, Tim Teter, will be questioned on Wednesday. Lawmakers are expected to press him on his relationship with a suspected Chinese spy and possible chip smuggling."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "OPEC+ Puts Off 2027 Output Decisions After Iraq Disputes Capacity Review",
+      "file": "09-story-08.mp3",
+      "duration": 42.29,
+      "text": "Elsewhere, OPEC+ on Sunday postponed its first review of members' production capacity after Iraq challenged the findings, and said it would set output targets for the period after March at its June twenty twenty-seven meeting or earlier, Reuters and CNBC reported. Delegates said current targets stay in place for the first quarter, though the group's statement listed no twenty twenty-seven quotas. Seven major members warned of attacks on energy infrastructure and disrupted shipping routes, AP said. Russia's Alexander Novak said about four million barrels a day from the Gulf are still not reaching the market because of the Iran war."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Beach Boys Co-Founder Mike Love Died of Cardiac Arrest, Representative Says",
+      "file": "10-story-09.mp3",
+      "duration": 34.58,
+      "text": "Mike Love, the Beach Boys co-founder and longtime frontman, died of cardiac arrest at his Malibu home on Saturday, November twenty-eighth, at eighty-five, his representative confirmed to USA Today on Sunday. No underlying cause was given. Love co-wrote and sang lead on such songs as “Surfin' USA,” and had called off numerous Beach Boys shows this year, the Associated Press reported. Al Jardine is now the band's sole surviving founding member, NBC Los Angeles said."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 52.61,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Rain likely before one o'clock in the morning. Cloudy, with a low around thirty-four. North wind ten to fifteen miles per hour, with gusts as high as thirty miles per hour. Chance of precipitation is sixty percent. Monday: Mostly cloudy, with a high near forty. Northwest wind five to ten miles per hour. Monday Night, partly cloudy, low around twenty-six. On Tuesday, partly sunny, high near forty-four. Tuesday Night, partly cloudy, low around thirty-one. On Wednesday, mostly sunny, high near fifty-three. Wednesday Night, mostly cloudy, low around forty-one. On Thursday, mostly cloudy then a slight chance of light rain, high near fifty-six. Thursday Night, a chance of light rain, low around forty-four. On Friday, light rain, high near fifty-seven. Friday Night, light rain, low around forty.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "34F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Monday",
+          "temp": "40F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "56F",
+          "short": "Mostly Cloudy then Slight Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "57F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "40F",
+          "short": "Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
