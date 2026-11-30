@@ -654,6 +654,7 @@ function lsGet(k, d){ try { const v = localStorage.getItem(k); return v === null
 function lsSet(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
 let sleepOn = lsGet('sbr_sleep_on', '1') !== '0';
 let sleepList = lsGet('sbr_sleep_list', 'calm');
+(function(){ const el = document.querySelector('#sleep .sleep-h .sleep-t'); if (el) el.innerHTML = '&#9834; ' + (sleepList === 'lively' ? 'Energy music' : 'Sleep music') + ' after the news'; })();
 let hostOn = lsGet('sbr_sleep_host', '1') !== '0';
 let sleepPart = 'piece';
 const hostSw = document.getElementById('hostSw');
@@ -662,7 +663,8 @@ const sleepPrevB = document.getElementById('sleepPrev'), sleepNextB = document.g
 const sleepPre = new Audio(); sleepPre.preload = 'auto'; sleepPre.muted = true;
 function inSleep(){ return phase === 'sleep' || phase === 'sleep-done'; }
 function sleepTracks(){ return (sleepMan && sleepMan.lists && sleepMan.lists[sleepList]) ? sleepMan.lists[sleepList].tracks : []; }
-function sleepLabel(){ return (sleepMan && sleepMan.lists[sleepList]) ? sleepMan.lists[sleepList].label : 'Calm'; }
+function sleepLabel(){ return (sleepMan && sleepMan.lists[sleepList] && sleepMan.lists[sleepList].label) ? sleepMan.lists[sleepList].label : (sleepList === 'lively' ? 'Energy music' : 'Sleep music'); }
+function sleepAlbum(){ return sleepList === 'lively' ? 'SBR Energy Music' : 'SBR Sleep Music'; }
 function loadSleepManifest(){
   return fetch(SLEEP_BASE + 'manifest.json').then(r => { if (!r.ok) throw new Error('manifest'); return r.json(); })
     .then(m => { sleepMan = m; if (!m.lists[sleepList]) sleepList = m.default || 'calm'; renderSleepUI(); return m; })
@@ -676,6 +678,8 @@ function renderSleepUI(){
   hostSw.textContent = hostOn ? 'On' : 'Off';
   hostSw.className = 'sw' + (hostOn ? ' on' : '');
   hostSw.setAttribute('aria-pressed', hostOn ? 'true' : 'false');
+  const sleepTitleEl = sleepSw.closest('.sleep-h') && sleepSw.closest('.sleep-h').querySelector('.sleep-t');
+  if (sleepTitleEl) sleepTitleEl.innerHTML = '&#9834; ' + sleepLabel() + ' after the news';
   sleepSeg.innerHTML = '';
   if (sleepMan) {
     Object.keys(sleepMan.lists).forEach(k => {
@@ -700,7 +704,7 @@ function renderSleepUI(){
     sleepNow.innerHTML = t ? ((sleepPart === 'intro' || sleepPart === 'outro') ? 'Host: ' : '') + '<b>' + t.title + '</b><br>' + t.performer + ' · ' + (sleepPos + 1) + ' of ' + sleepOrder.length + ' · shuffled' : 'Settling in…';
     if (t) sleepNow.innerHTML += ' · <a href="#music/' + t.file.replace('/', '-').replace('.mp3', '') + '" style="color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mut)">About this piece</a>';
   } else if (phase === 'sleep-done') {
-    sleepNow.textContent = sleepOn ? 'The music has finished. Good night.' : 'Sleep music is off.';
+    sleepNow.textContent = sleepOn ? 'The music has finished. Good night.' : sleepLabel() + ' is off.';
   } else if (!sleepMan) {
     sleepNow.textContent = '';
   } else {
@@ -717,7 +721,7 @@ function shuffleOrder(n){
 }
 function sleepMedia(title, artist){
   if (!('mediaSession' in navigator)) return;
-  navigator.mediaSession.metadata = new MediaMetadata({ title: title, artist: artist, album: 'SBR Sleep Music · ' + sleepLabel() });
+  navigator.mediaSession.metadata = new MediaMetadata({ title: title, artist: artist, album: sleepAlbum() });
   navigator.mediaSession.setActionHandler('play', () => startFromGesture());
   navigator.mediaSession.setActionHandler('pause', () => au.pause());
   navigator.mediaSession.setActionHandler('previoustrack', () => prevBtn.click());
@@ -743,17 +747,17 @@ function playSleepAt(pos, part){
   if (pos < 0) {
     sleepPart = 'piece';
     au.src = SLEEP_BASE + SLEEP_LEAD;
-    nsec.textContent = 'Sleep music · ' + sleepLabel();
+    nsec.textContent = sleepLabel();
     ntit.textContent = 'Settling in…';
     durEl.textContent = '0:04';
-    sleepMedia('Sleep music', sleepLabel());
+    sleepMedia(sleepLabel(), 'SBR News');
   } else {
     const t = tl[sleepOrder[pos]];
     if (part === 'outro' && !(hostOn && t.outro)) { playSleepAt(pos + 1); return; }  /* SBR_SLEEP_OUTRO_V1 */
     if (part === 'outro') {
       sleepPart = 'outro';
       au.src = SLEEP_BASE + t.outro;
-      nsec.textContent = 'Sleep music · ' + sleepLabel() + ' · ' + (pos + 1) + ' of ' + sleepOrder.length + ' · host';
+      nsec.textContent = sleepLabel() + ' · ' + (pos + 1) + ' of ' + sleepOrder.length + ' · host';
       ntit.textContent = t.title;
       durEl.textContent = fmt(t.outro_duration || 0);
       sleepMedia('That was: ' + t.title, 'SBR Classical');
@@ -761,7 +765,7 @@ function playSleepAt(pos, part){
     } else if (hostOn && t.intro && part !== 'piece') {
       sleepPart = 'intro';
       au.src = SLEEP_BASE + t.intro;
-      nsec.textContent = 'Sleep music · ' + sleepLabel() + ' · ' + (pos + 1) + ' of ' + sleepOrder.length + ' · introduction';
+      nsec.textContent = sleepLabel() + ' · ' + (pos + 1) + ' of ' + sleepOrder.length + ' · introduction';
       ntit.textContent = t.title;
       durEl.textContent = fmt(t.intro_duration || 0);
       sleepMedia('Introducing: ' + t.title, 'SBR Classical');
@@ -769,7 +773,7 @@ function playSleepAt(pos, part){
     } else {
       sleepPart = 'piece';
       au.src = SLEEP_BASE + t.file;
-      nsec.textContent = 'Sleep music · ' + sleepLabel() + ' · ' + (pos + 1) + ' of ' + sleepOrder.length;
+      nsec.textContent = sleepLabel() + ' · ' + (pos + 1) + ' of ' + sleepOrder.length;
       ntit.textContent = t.title;
       durEl.textContent = fmt(t.duration);
       sleepMedia(t.title, t.performer);
@@ -785,7 +789,7 @@ function playSleepAt(pos, part){
 function sleepFinish(){
   phase = 'sleep-done'; playing = false;
   playBtn.innerHTML = '&#9654; Play';
-  nsec.textContent = 'Sleep music · finished';
+  nsec.textContent = sleepLabel() + ' · finished';
   ntit.textContent = 'Good night.';
   sleepMedia('Good night', 'SBR News');
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';

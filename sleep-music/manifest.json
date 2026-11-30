@@ -4,7 +4,7 @@
  "lead_silence": "silence-4s.mp3",
  "lists": {
   "calm": {
-   "label": "Calm",
+   "label": "Sleep music",
    "tracks": [
     {
      "file": "calm/01-pachelbel-canon.mp3",
@@ -262,7 +262,7 @@
    "total_seconds": 5196.8
   },
   "lively": {
-   "label": "Lively Baroque",
+   "label": "Energy music",
    "tracks": [
     {
      "file": "lively/01-brandenburg3-i.mp3",
