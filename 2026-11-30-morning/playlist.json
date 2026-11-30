@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-11-30",
+  "date_display": "Monday, November 30, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 449.27,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.69,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-11-30.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump Says Israel Shouldn't Strike Iran Until It Has a New Government",
+      "file": "02-story-01.mp3",
+      "duration": 59.04,
+      "text": "President Trump told Axios on Sunday evening that Israel should not launch new strikes against Iran until it has a stable government with a clear mandate. “You have to find out who the government is before you go on a strike against Iran,” he said. Asked whether he had given Prime Minister Benjamin Netanyahu a green light for new strikes, Trump said he had not, and he expressed doubt about how imminent the Iranian chemical-weapons threat Netanyahu has cited really is. Axios said Trump is expected to consult his national security team on Iran on Monday, and that Central Command has been told to be ready to rezoom major combat operations at any time, though no order has been given. Two U S officials said they believe the comments reflect Trump's genuine view. Gadi Ayzenkot's Yahshar party said it backed the president's call for the broadest possible national consensus before going to war, the Times of Israel reported."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Duterte Pleads Not Guilty as His Crimes-Against-Humanity Trial Opens at the ICC",
+      "file": "03-story-02.mp3",
+      "duration": 49.82,
+      "text": "Former Philippine President Rodrigo Duterte, eighty-one, pleaded not guilty on Monday at the opening of his trial at the International Criminal Court in The Hague. “I plead not guilty to all the three charges,” he told the judges in English, Reuters reported. The charges, of murder and attempted murder as crimes against humanity, stem from killings during what he called a “war on drugs.” Prosecutors said Duterte was the architect of a deliberate plan to kill suspected criminals, the Associated Press reported. Reuters said the charges cover more than eighty killings, more than five hundred alleged victims are represented in the proceedings, and the trial is likely to run well into twenty twenty-seven, with no verdict before twenty twenty-eight."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Kim Jong Un Will Make a State Visit to China at Xi's Invitation",
+      "file": "04-story-03.mp3",
+      "duration": 23.35,
+      "text": "North Korean leader Kim Jong Un plans a state visit to China, China's Xinhua news agency said on Monday, Reuters reported. The announcement did not say when the trip would take place. North Korean state media also announced the visit, saying Kim would travel at the invitation of Chinese President Xi Jinping, the Associated Press reported."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Netanyahu Sought Eisenkot's Backing for an Immediate Iran Strike, Ynet Says; His Office Denies It",
+      "file": "05-story-04.mp3",
+      "duration": 54.29,
+      "text": "Prime Minister Benjamin Netanyahu sought Gadi Ayzenkot's support for an immediate strike on Iran during their meeting Sunday at the Kirya military headquarters in Tel Aviv, and Ayzenkot rejected it, saying the available intelligence did not justify urgent action, Ynet reported. Netanyahu's office called accounts of the conversation “completely false.” According to Axios, Netanyahu told Ayzenkot he was ready to hand him the premiership in a power-sharing government, but only after he “finishes the job” with Iran. Ayzenkot said he would oppose any military action by the outgoing government that was not part of a wider move led by the Trump administration. Officials told Ynet that, apart from Mossad chief Roman Gofman, security officials generally see no immediate operational urgency."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Liberman Rules Out Unity With Netanyahu as Golan Urges Eisenkot to Declare a Government",
+      "file": "06-story-05.mp3",
+      "duration": 40.15,
+      "text": "Yisrael Baytehnoo chairman Avigdor Liberman ruled out joining a unity government with Prime Minister Benjamin Netanyahu on Monday. “The main goal is to put an end to the Netanyahu era,” he said at his party's faction meeting, the Times of Israel reported. He said there are no negotiations with the Arab parties, but “we cannot prevent them voting one way or another.” Democrats leader Yair Golan told Yahshar chairman Gadi Ayzenkot he had his full backing and that it was time to tell the president, “I have succeeded.” Joint List chairman Yousef Jabareen said he hoped Netanyahu's government would be brought to an end this week."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "UTJ Says the Gedolim Will Decide on Any Eisenkot Offer That Comes With Guarantees",
+      "file": "07-story-06.mp3",
+      "duration": 63.19,
+      "text": "Negotiators for United Toerah Judaism and Gadi Ayzenkot's Yahshar party worked on the wording of a law on the status of yesheeva students in five hours of talks in Herzliya, Ynet reported. U T J set three conditions: a law exempting bnei yesheeva without enlistment targets or sanctions, full autonomy for the ha-ray-dee education system and the existing arrangements on religion and state. Yahshar asked for strict oversight of yesheeva attendance, including electronic registration at yesheeva entrances. People close to U T J chairman Yahahkov Asher said that when a proposal comes with guarantees that it will be carried out, the negotiating team will bring it to the gedoleem for a decision. On Monday, Yahted Ne'eman wrote that contacts are continuing on the instructions of the gedoleem; Hamodeeah said only that the opposition bloc was expected to announce a government in the coming days; and Hamevaser did not mention the talks, Ynet reported."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Amazon Launches AI-First Office Apps to Take On Microsoft and Google",
+      "file": "08-story-07.mp3",
+      "duration": 43.27,
+      "text": "Amazon Web Services on Monday announced Quick Docs, Quick Sheets and Quick Slides, office apps designed for people and A I agents to work together, The Verge reported. The tools join AWS Quick, Amazon's A I workspace for businesses; connected agents can keep projects updated and leave or answer comments inside files, and a visible cursor shows what an agent is working on. Quick Docs will be available in preview starting in December, with Quick Sheets and Quick Slides following in January twenty twenty-seven. AWS said the apps were built with help from A I coding agents and can import and export Microsoft Word, Excel and PowerPoint files."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Paris Appeals Court Upholds Sarkozy's Conviction in the Libya Financing Case",
+      "file": "09-story-08.mp3",
+      "duration": 26.81,
+      "text": "Elsewhere, the Paris Court of Appeal on Monday upheld former French President Nicolas Sarkozy's conviction for criminal conspiracy over attempts to raise campaign funds from Libya, Reuters reported. The court has yet to rule on three further charges. The court said Sarkozy played a “decisive role” in the scheme, the Associated Press reported via the Times of Israel; it must still set a sentence, which could be as much as ten years in prison."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Bus Carrying Students Plunges Into a Myanmar Ravine, Killing 24",
+      "file": "10-story-09.mp3",
+      "duration": 33.26,
+      "text": "A bus carrying high school students and staff veered off a mountain road and plunged into a ravine about eleven miles southeast of Mandalay, Myanmar, on Sunday evening, killing at least twenty-four people, the Associated Press and AFP reported. Fourteen were injured, seven critically, the local fire department said. The group was returning from a Buddhist ceremony in Pyin Oo Lwin. Local media reported at least thirty deaths in five crashes on the route in the past three months."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 47.76,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Partly sunny, with a high near thirty-nine. West wind five to ten miles per hour. Tonight: Partly cloudy, with a low around twenty-six. South wind around zero miles per hour. On Tuesday, mostly cloudy, high near forty-three. Tuesday Night, partly cloudy, low around thirty. On Wednesday, mostly sunny, high near fifty-three. Wednesday Night, mostly cloudy, low around forty. On Thursday, mostly cloudy, high near fifty-six. Thursday Night, mostly cloudy then a chance of light rain, low around forty-two. On Friday, light rain, high near fifty-six. Friday Night, light rain, low around forty-one. On Saturday, a slight chance of light rain then mostly cloudy, high near forty-nine.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "39F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "43F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "30F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "40F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "56F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "42F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "56F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "41F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Saturday",
+          "temp": "49F",
+          "short": "Slight Chance Light Rain then Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
