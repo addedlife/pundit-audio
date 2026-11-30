@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-11-30",
+  "date_display": "Monday, November 30, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 547.82,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.47,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-11-30.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Iran Warns of the ‘Greatest Economic Crisis of the Century’ if the U.S. Resumes the War",
+      "file": "02-story-01.mp3",
+      "duration": 68.69,
+      "text": "The head of Iran's Supreme National Security Council, Mohsen Rezaei, told CNN in an interview published Monday that if the United States launches a new assault, Iran will inflict the “greatest economic crisis of the century,” worse than the crash of nineteen twenty-nine. “There will not be a single family in America whose investments and wealth remain unaffected,” he said, adding that Tehran would target data centers that American artificial-intelligence companies are building in the region, CBS News reported. At home, Tehran's electricity distributor announced two-hour rolling power cuts across the capital, split into four two-hour periods, Reuters reported, citing the Mehr news agency; the government forecasts a gas shortfall of four hundred thirty million cubic meters a day this year. The rial hit another record low, about three million to the dollar in exchange shops. U S Central Command said Sunday it destroyed an Iranian sea drone as it tried to lay mines in the Strait of Hormuz."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Fort Hood Gunman Asks a Federal Judge to Stop the First U.S. Military Execution Since 1961",
+      "file": "03-story-02.mp3",
+      "duration": 50.45,
+      "text": "Nidal Hasan, the former Army psychiatrist sentenced to death for killing thirteen people at Fort Hood, Texas, in two thousand nine, was due Monday in federal court in Kansas City, Kansas, to ask U S District Judge Anthony Mattivi to stay his execution by firing squad, set for Thursday, December third, ABC News and the Associated Press reported. The judge required the Army to bring Hasan, fifty-six, from Fort Leavenworth so he could make his case in person. Hasan asked last Tuesday to halt the execution and to file a habeas corpus petition challenging his detention, which could delay it significantly; in court papers he said his death sentence violates his constitutional rights. His execution would be the first by the U S military since nineteen sixty-one."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Israel",
+      "title": "Eisenkot Says Likud Talks Hit ‘an Impasse’; Bennett Says 90% Is Agreed but Wants the Draft Plan First",
+      "file": "04-story-03.mp3",
+      "duration": 51.26,
+      "text": "Yahshar chairman Gadi Ayzenkot told his Kuh-nesset faction on Monday that talks with Leekood had reached “an impasse,” saying Prime Minister Benjamin Netanyahu's offer after nearly three weeks was to forgo a state commission of inquiry, effectively forgo a conscription law, leave Itamar Ben Gvir “at the centers of power” and complete the judicial overhaul, “all without agreed timelines and without guarantees.” “That is not unity,” he said, the Times of Israel reported. Ayzenkot urged the “parties of change and repair” to “rise to the occasion,” an apparent jab at Naftali Bennett, who favors a unity government with Leekood. Bennett said his Bee Yahkhad party has agreed with Yahshar on ninety percent of the issues but is waiting for an agreed conscription plan from Yahshar's talks with United Toerah Judaism. “We will not abandon the soldiers,” he said."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Israel Signs the Gaza Force Agreement; Mladenov Tells the U.N. Israel Must Curb Strikes and Hamas Must Disarm",
+      "file": "05-story-04.mp3",
+      "duration": 48.98,
+      "text": "Board of Peace envoy Nickolay Mladenov told the U N Security Council on Monday that Israel has signed the Status of Forces Agreement for the international stabilization force in Gaza, calling it “a critical and meaningful step” that “paves the way for the initial deployment.” Morocco, Kosovo and Albania have signed agreements with the force, he said, the Times of Israel reported. Mladenov urged Israel to stop airstrikes unless there is an immediate threat: “A ceasefire under which civilians are still being killed is not one that the people of Gaza can feel.” He told Hamas to stop carrying weapons and digging tunnels, saying its presence near hospitals “is unacceptable and must stop.” “What remains is the distance between what has been agreed and what is happening on the ground,” he said."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Rabbanim Show Some Flexibility on Service for Men Not Learning; UTJ's Lawyer Says a Draft Deal Is ‘Possible’",
+      "file": "06-story-05.mp3",
+      "duration": 74.71,
+      "text": "The ha-ray-dee rahbaneem are prepared to accept that men who are not learning in yesheeva would serve in frameworks suited to the ha-ray-dee way of life, possibly including ZAKA, United Hatzalah and Magen David Adom, Israel Hayom reported Monday. The framework under discussion with Gadi Ayzenkot's Yahshar party would pair a government decision freezing arrests of draft evaders with a commitment to write a new draft law. U T J is demanding a law with no enlistment targets or sanctions on lomdei Toerah, along with the status quo and the independence of ha-ray-dee education. Attorney Yisrael Edelstein took part in Sunday's talks on behalf of Rahv Yechiel Nadel, overseeing the draft issue for the rahbaneem. Both parties said there are no agreements yet and the gaps are large. “It is not a simple task, but I believe it is possible,” U T J's attorney Boaz Ben Tzur told Army Radio on Monday, Ynet reported. At about four o'clock in the morning Monday in Petach Tikvah, military police spent about half an hour trying to break into the home of a bakhoor learning at yesheevas Rina Shel Toerah, then withdrew without an arrest after dozens of residents gathered, the Yesheeva World reported."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "Iran Calls Seized Starlink Terminals ‘Lawful Spoils’ After Trump Says Iranian Access Was ‘Possible’",
+      "file": "07-story-06.mp3",
+      "duration": 53.81,
+      "text": "Equipment Washington sent to Iran to foment unrest has become “lawful spoils,” Iranian Foreign Ministry spokesman Esmaeil Baghaei said Monday, responding to a Washington Post report that Iran used SpaceX's Starlink service to support attacks on U S bases, Reuters reported. He did not confirm or deny military use, saying the decision on how to use seized equipment rests with the authorities who confiscated it. President Trump said Sunday it was “possible” Iran had access. “We have access to everything that everybody has, whether it's China or Russia,” he said, CBS News reported. SpaceX has called the report “patently false,” the Pentagon said it was not aware of such a report reaching Defense Secretary Pete Hegseth's office, and the Post said it stands by its reporting. Baghaei also rejected blame for last week's attack in Kuwait that killed two Italians."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "EU Tells Washington Not to Impose Its China Chip Controls on Europe",
+      "file": "08-story-07.mp3",
+      "duration": 49.87,
+      "text": "European Union trade ministers objected Monday, in a video call with U S Trade Representative Jamieson Greer, to the MATCH Act in Congress, which would restrict access to U S chipmaking equipment for countries that do not match Washington's tougher export controls on China, Euronews reported. The bill could hit A S M L, the Dutch maker of chipmaking lithography machines. “Controls between allies must be agreed not imposed,” E U Trade Commissioner Maros Shefchovich said after the ministers met in Brussels, insisting “there is no leakage.” French Trade Minister Nicolas Forissier warned last week that the E U could retaliate if the bill becomes law. The dispute adds to tensions over the new tariffs on E U goods the White House announced last week, citing industrial overcapacity."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Sweden's Parliament Gives Kristersson a Second Term After the Centre Party Switches Sides",
+      "file": "09-story-08.mp3",
+      "duration": 46.06,
+      "text": "Elsewhere, Sweden's Riksdag on Monday approved Ulf Kristersson as prime minister, two months after he resigned when the right failed to win a majority in September's election, the Guardian reported. He will lead a minority coalition of his Moderates, the Liberals, the Christian Democrats and the Centre Party, which switched sides after coalition talks in the left-leaning bloc collapsed. Kristersson was approved because fewer than the required one hundred seventy-five lawmakers voted against him: one hundred twenty-seven voted yes, one hundred fifty-eight no and sixty-three abstained, the Riksdag said. The new government has no formal agreement with the far-right Sweden Democrats but is likely to need their support to pass legislation."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Congo's Ebola Deaths Pass 6,000 as Vaccine Trials Begin",
+      "file": "10-story-09.mp3",
+      "duration": 47.09,
+      "text": "Ebola has killed six thousand twenty-five people in the Democratic Republic of Congo since its worst-ever outbreak was declared in May, out of twelve thousand two hundred fifty-four recorded cases, Congolese authorities said, Euronews and AFP reported. Trials of two experimental vaccines were due to begin Monday in eastern Congo, the epicenter, for contacts of infected people and others at high risk, the World Health Organization said. Armed violence is slowing the response. The World Health Organization chief Tedros Adhanom Ghebreyesus said Sunday that attacks have become more frequent since late October, after gunmen linked to the Islamic State group killed at least forty-four civilians in Ituri province, Euronews reported."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 48.79,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly cloudy, with a high near thirty-nine. West wind five to ten miles per hour. Tonight: Mostly cloudy, with a low around twenty-six. Southwest wind zero to five miles per hour. On Tuesday, partly sunny, high near forty-three. Tuesday Night, partly cloudy, low around thirty. On Wednesday, mostly sunny, high near fifty-three. Wednesday Night, mostly cloudy, low around forty. On Thursday, mostly cloudy, high near fifty-six. Thursday Night, mostly cloudy then a chance of light rain, low around forty-two. On Friday, light rain, high near fifty-six. Friday Night, light rain, low around forty-one. On Saturday, a slight chance of light rain then mostly cloudy, high near forty-nine.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "39F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "43F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "30F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "40F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "56F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "42F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "56F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "41F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Saturday",
+          "temp": "49F",
+          "short": "Slight Chance Light Rain then Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
