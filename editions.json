@@ -104,6 +104,13 @@
    "mode": "evening",
    "label": "Evening",
    "front": "2026-11-29-evening/front.html"
+  },
+  {
+   "slug": "2026-11-29-night",
+   "date": "2026-11-29",
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-11-29-night/front.html"
   }
  ]
 }
