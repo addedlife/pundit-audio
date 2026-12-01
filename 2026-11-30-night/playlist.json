@@ -1,0 +1,169 @@
+{
+  "brand": "SBR News",
+  "date": "2026-11-30",
+  "date_display": "Monday, November 30, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 341.66,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.47,
+      "text": "This ... is SBR News. Your Night Brief for 2026-11-30.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Iran Threatens ‘Greatest Economic Crisis of the Century’ if U.S. Resumes War; Netanyahu Discouraged From Striking",
+      "file": "02-story-01.mp3",
+      "duration": 39.94,
+      "text": "Iran's security chief, Mohsen Rezaei, warned Monday that a resumption of the U S war would bring the “greatest economic crisis of the century,” including a collapse of U S capital markets and damage to every American household's wealth, CBS News reported, citing Iranian state media. The Associated Press reported that Prime Minister Benjamin Netanyahu sought U S approval to strike Iran this week but was discouraged by the Trump administration, officials said. Trump told Axios that Israel should not attack Iran before a new Israeli government is formed."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Russia Hits Energy Sites in Six Regions as EU and U.S. Commander Meet in Kyiv",
+      "file": "03-story-02.mp3",
+      "duration": 37.42,
+      "text": "Russia struck high-voltage energy facilities in six Ukrainian regions overnight, officials said Monday, causing outages across nine regions, Reuters reported. Ukraine's energy sector was hit in seventy-nine separate attacks over the past week, the AP reported. In Kyiv, an E U delegation and General Alexus Grynkewich, the U S commander in Europe, discussed security guarantees and postwar recovery, the Kyiv Independent reported. Zelensky said teams must prepare a high-level Ukraine–U S meeting in the coming weeks."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Congress Returns With Two Weeks Before Dec. 11 Funding Deadline; Senate Democrats Pick Leader Tuesday",
+      "file": "04-story-03.mp3",
+      "duration": 33.26,
+      "text": "Lawmakers returned from Thanksgiving recess Monday with government funding set to expire after December eleventh and no clear path forward, CBS News reported. Another stopgap measure appears inevitable, but some Democrats say they will withhold support unless it restricts funding for the Iran war. Senate Democrats vote Tuesday on their leader, with Senator Chuck Schumer the front-runner against Senator Chris Van Hollen, who argues any funding deal must restrict use of money for the war."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Hundreds of Moroccan and Ugandan Troops to Deploy Along Gaza Ceasefire Line in January",
+      "file": "05-story-04.mp3",
+      "duration": 33.55,
+      "text": "Hundreds of Moroccan and Ugandan troops are set to deploy along the Gaza ceasefire line in January, with one defined mission of disarming Hamas, the Times of Israel reported, after Israel approved the initial deployment under U S pressure. The announcement did not address a Palestinian committee or police deployment, which Israel has blocked. Board of Peace officials briefed President Trump and the United Nations on Monday on progress implementing the Gaza plan, the AP reported."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot and Bennett Meet as Reports Say Coalition Gaps Bridged; Knesset Advances Attorney General Repeal Bill",
+      "file": "06-story-05.mp3",
+      "duration": 39.91,
+      "text": "Yahshar leader Gadi Ayzenkot and Naftali Bennett of Bee Yahkhad met Monday night, with Ha-ah-retz sources reporting significant progress after about nine hours of talks between their teams and a deal possibly coming within hours. Earlier, Ayzenkot said talks with Leekood had hit an impasse; Bennett said the parties agree on “ninety percent of issues.” Even with Bee Yahkhad, Yahshar would reach only forty-eight seats, the Times of Israel noted. The Kuh-nesset also advanced, fifty-three to thirty-five in a first reading, a bill repealing the law that weakens the attorney general; it must pass two more readings."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "UTJ and Yashar Reach Preliminary Understandings on Arrest Freeze and Ministries; Draft Law Still Open",
+      "file": "07-story-06.mp3",
+      "duration": 40.82,
+      "text": "United Toerah Judaism and Yahshar agreed in principle on an immediate freeze on arrests of yesheeva students who do not enlist and a government decision granting a retroactive exemption to ha-ray-dee men aged twenty-six and over, i24NEWS reported. U T J would receive the expanded Housing Ministry and the Health Ministry. The conscription law, guarantees from bloc parties, the Finance Committee chair and a third ministry remain in dispute. Yahahkov Asher told his faction that U T J had not yet received a written proposal from Yahshar on conscription, JFeed reported."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Region",
+      "title": "Lakewood Mourns Reb Eliyahu David Berman, 44, Rosh Chaburah at Beth Medrash Govoha",
+      "file": "08-story-07.mp3",
+      "duration": 21.65,
+      "text": "Reb Eliyahu David Berman, a Rosh Chaburah at Beth Medrash Govoha in Lakewood and a talmid chochom, was niftar Monday at age forty-four after a short illness, The Lakewood Scoop reported. He leaves a wife. The levaya was held at one thirty-five prime minister Monday at the Yoshon building of Beth Medrash Govoha."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "House Republicans Cut Intelligence Panel From Jensen Huang's Closed-Door Interview",
+      "file": "09-story-08.mp3",
+      "duration": 40.9,
+      "text": "House Republicans excluded the Intelligence Committee from Tuesday's closed-door, transcribed interview with Nvidia CEO Jensen Huang, CNBC reported, after Representative Jim Himes, its top Democrat, said Chairman Rick Crawford made the decision. A GOP spokesperson said it would focus on classified information requests; the House Foreign Affairs and China Select committees will lead. PBS reported Huang's interview begins at nine o'clock in the morning Tuesday, Nvidia's general counsel follows Wednesday, and Huang testifies publicly before the Senate Banking Committee on Thursday."
+    },
+    {
+      "num": 10,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "10-weather.mp3",
+      "duration": 46.1,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Mostly cloudy, with a low around twenty-seven. South wind around zero miles per hour. Tuesday: Partly sunny, with a high near forty-four. South wind zero to ten miles per hour. Tuesday Night, mostly cloudy, low around thirty-two. On Wednesday, partly sunny, high near fifty-two. Wednesday Night, mostly cloudy, low around forty-two. On Thursday, mostly cloudy, high near fifty-six. Thursday Night, a chance of light rain, low around forty-four. On Friday, light rain, high near fifty-six. Friday Night, light rain, low around forty-one. On Saturday, partly sunny, high near fifty. Saturday Night, mostly cloudy, low around thirty-five.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "27F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "32F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "52F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "42F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "56F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "56F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "41F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Saturday",
+          "temp": "50F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "35F",
+          "short": "Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "11-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
