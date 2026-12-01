@@ -125,6 +125,13 @@
    "mode": "noon",
    "label": "Noon",
    "front": "2026-11-30-noon/front.html"
+  },
+  {
+   "slug": "2026-11-30-night",
+   "date": "2026-11-30",
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-11-30-night/front.html"
   }
  ]
 }
