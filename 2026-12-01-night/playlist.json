@@ -6,7 +6,7 @@
   "label": "Night Brief",
   "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 634.78,
+  "total_duration": 693.67,
   "tracks": [
     {
       "num": 1,
@@ -22,10 +22,10 @@
       "num": 2,
       "id": "story-01",
       "section": "Top Stories",
-      "title": "Warren Buffett, the ‘Oracle of Omaha’ Who Built Berkshire Hathaway, Dies at 96",
+      "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
       "file": "02-story-01.mp3",
-      "duration": 49.32,
-      "text": "Warren E. Buffett, Berkshire Hathaway's chairman emeritus, died peacefully Tuesday at ninety-six, the company announced from Omaha. Berkshire said it and the Buffett family will honor his life at the next Berkshire annual meeting; Chief Executive Greg Abel wrote that history will record him as the greatest investor of all time. Buffett built Berkshire by buying stocks and businesses selling for less than they were worth, and stayed based in his Nebraska hometown. He gave away more than sixty billion dollars worth of stock, mostly to the Gates Foundation, and directed that his remaining Berkshire stock go to charity, the AP reported. His son Howard Buffett, Berkshire's board chairman, recalled that his father said in September twenty twenty-six, when he retired as chairman, that the company is in excellent hands."
+      "duration": 67.63,
+      "text": "To refashion American finance, Warren Buffett first had to refashion himself. Buffett, who became the world’s most widely admired investor and a beacon of moral rectitude in business, died Tuesday at age ninety-six, according to a Berkshire Hathaway statement. “Today, our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments,” said Howard Buffett, his son and the chairman of Berkshire’s board. Over his career of more than seventy years, he turned Berkshire Hathaway, a tattered New England textile manufacturer, into one of the biggest companies in the U S by market value. He single-handedly bailed out much of Wall Street during the two thousand eight-nine financial crisis. He also helped persuade more than two hundred of the world’s richest people to join him in pledging to give most of their wealth to charity. Buffett ceded the chief executive position at Berkshire to Greg Abel at year-end twenty twenty-five and stepped down as chairman in September twenty twenty-six."
     },
     {
       "num": 3,
@@ -40,10 +40,10 @@
       "num": 4,
       "id": "story-03",
       "section": "Top Stories",
-      "title": "Senate Democrats Keep Schumer as Leader of Their New Majority, Turning Back Van Hollen",
+      "title": "Chuck Schumer Defeats Chris Van Hollen for Senate Majority Leader",
       "file": "04-story-03.mp3",
-      "duration": 43.54,
-      "text": "Senate Democrats on Tuesday chose Chuck Schumer to lead their fifty-six seat majority in the next Congress, rejecting a challenge from Senator Chris Van Hollen of Maryland in a secret ballot. Schumer won thirty-eight of the fifty-four votes cast, Roll Call reported; Van Hollen noted it was the caucus's first leadership election since nineteen ninety-four. Van Hollen, backed by progressive groups, had argued the party needed a new face and a more aggressive approach to Trump. Standing beside him afterward, Schumer said “maintaining unity is key.” Democrats also chose Senator Brian Schatz as majority whip. Trump told reporters Schumer “did a good job” and “deserves” the win."
+      "duration": 66.46,
+      "text": "WASHINGTON—Senate Democrats re-elected Senator Chuck Schumer as their leader, sticking with the longtime head of the caucus over a left-leaning challenger who said the party needed to act more forcefully to address economic strains and stand up to President Trump. In the secret-ballot contest, Schumer got thirty-eight votes for majority leader, while Senator Chris Van Hollen (D., Maryland) received twelve, according to people familiar with the matter. Schumer clinched the win despite opposition from some high-profile progressives in the caucus, including Senator Bernie Sanders (I., Vt.) and Senator-elect Abdul El-Sayed (D., Michigan). Democrats will have a fifty-six to forty-four majority as of January. The new Senate leader will set the agenda in the next Congress, with Democrats eager to reverse looming cuts to Medicaid spending and restore expired healthcare subsidies. They also are aligned on expanding a cap on insulin costs and rolling back Trump’s tariffs. But the party is split over how ambitious to be in strengthening the social-safety net or raising more taxes."
     },
     {
       "num": 5,
@@ -130,10 +130,10 @@
       "num": 14,
       "id": "story-13",
       "section": "Other Notable",
-      "title": "Michael Caine, Oscar-Winning Star of ‘Alfie’ and ‘The Italian Job,’ Dies at 93",
+      "title": "Michael Caine, Cockney Striver Turned Oscar-Winning Actor, Dies at 93",
       "file": "14-story-13.mp3",
-      "duration": 24.22,
-      "text": "Elsewhere, Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor in a career spanning nearly eight decades, died Tuesday morning at his London home at ninety-three, his family said, the AP and BBC reported. No cause of death was given. His memorable roles included “Alfie,” “The Italian Job,” “Educating Rita” and the Batman films."
+      "duration": 41.88,
+      "text": "Elsewhere, They didn’t make movies with guys like Michael Caine. Certainly not with that voice. That’s what everyone told him. A working-class kid from South London with a cockney accent—not one of the smooth, refined English gentlemen you saw in movies—he banged it out in the theater and hung around a casting agency on the off-chance someone was looking for a cop and he fit the costume. He also washed dishes, packed laundry and crossed the street to avoid creditors. He was in good company: Peter O’Toole, Albert Finney and Richard Harris were all trying to make it in London in the nineteen fifties. At least once, Caine stood behind his friend Sean Connery on the unemployment line."
     },
     {
       "num": 15,
