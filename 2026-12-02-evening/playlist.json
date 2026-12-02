@@ -1,0 +1,142 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-02",
+  "date_display": "Wednesday, December 2, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 336.46,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.14,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-12-02.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Most of Wall Street Rises, but Nvidia's Drop Keeps the Market in Check",
+      "file": "02-story-01.mp3",
+      "duration": 68.28,
+      "text": "Most of the U S stock market rose Wednesday, but Nvidia's three percent drop kept Wall Street in check, as the Dow gained zero point six percent and the Nasdaq slipped zero point four percent. The S and P five hundred edged down two.ninety-four points, or less than zero point one percent, to seven,four hundred one.twenty-six, enough to keep the index from its first four-day winning streak since it began falling from its all-time high nearly two months ago, the Associated Press reported. The Dow Jones industrial average added three hundred twenty-one.ninety-nine points to fifty-one,two hundred fifty-seven.thirty-two, and the Nasdaq composite slipped one hundred eleven.four points to twenty-four,six hundred eighty-nine.one, breaking a three-day rally. Nvidia sank three percent and was the day's heaviest weight on the S and P five hundred after lawmakers criticized chief executive Jensen Huang over his closed-door testimony on Tuesday. Berkshire Hathaway rose zero point four percent in its first session after announcing the death of Warren Buffett. Brent crude added zero point six percent to ninety-five point three three dollars, and the yield on the ten year Treasury climbed to five point zero eight percent from five point zero six percent late Tuesday."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Huang Faces Widening Inquiry After Brief Return to Capitol Hill",
+      "file": "03-story-02.mp3",
+      "duration": 55.25,
+      "text": "Nvidia chief executive Jensen Huang faced a widening congressional inquiry Wednesday after a brief return to Capitol Hill, and was expected back Thursday for a public Senate Banking Committee hearing. The Associated Press reported that Huang made an unannounced stop at Nvidia's GTC conference in Washington after the Hill visit and spoke about partnering with the government, without addressing his twelve hour closed-door interview on Tuesday. Representative Gregory Meeks, the top Democrat in line to chair the House Foreign Affairs Committee, said, \"This is only the beginning,\" as Congress examines the administration's intervention to keep Huang at Nvidia and Commerce Department approvals of chip sales to China. The House committees also held a transcribed interview Wednesday with Nvidia general counsel Tim Teter and were expected to release Huang's interview transcript soon. Secretary of State Marco Rubio, speaking in Brussels, again called for a full investigation if restricted chips ended up in places they should not have been."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Supreme Court Appears Divided on AR-15-Style Rifle Bans",
+      "file": "04-story-03.mp3",
+      "duration": 50.47,
+      "text": "The Supreme Court appeared divided Wednesday over whether bans on AR-fifteen style semiautomatic rifles in Cook County, Illinois, and Connecticut violate the Second Amendment. SCOTUSblog reported that the cases, including Khaya v. Cook County, test whether those rifles are in \"common use\" and therefore protected under District of Columbia v. Heller, as the challengers and U S Solicitor General D. John Sauer, arguing for the Trump administration, contended, or whether governments may ban \"unusually dangerous\" weapons, as former Solicitor General Elizabeth Prelogar argued for the local governments. The outcome could hinge on Justice Amy Coney Barrett, who voiced skepticism about both sides' arguments and suggested that even if governments cannot ban AR-15s, they may be able to regulate them heavily. Federal appeals courts had upheld both bans before the Supreme Court took the cases."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Bennett Rules Out a Joint List-Backed Minority Government; Lapid Says an Eisenkot Cabinet Is Still Within Reach",
+      "file": "05-story-04.mp3",
+      "duration": 66.26,
+      "text": "Naftali Bennett said he would not support a minority government reliant on the Joint List, complicating Gadi Ayzenkot's path, while Yair Lapid said a change government was still within reach. In a Wednesday statement at the Kuh-nesset, the Bee Yahkhad leader said he favored a government, \"just not one that relies on those who hate Israel,\" and would not support a \"forty-eight government\" backed by the Arab Joint List. He reiterated his support for Ayzenkot as prime minister and said a cabinet dependent on the Joint List would be short-lived and could pave the way for a return of Benjamin Netanyahu and Itamar Ben-Gvir, the Jerusalem Post reported. Lapid, whose Yesh Atid faction sits inside Bee Yahkhad, said he would not serve with Netanyahu \"under any circumstances or in any configuration,\" added that no one intended to form a government with the Joint List, and said he believed the parties would soon be able to form a government of change led by Ayzenkot, i24NEWS reported. Yair Golan urged Bee Yahkhad lawmakers to join his party or another bloc partner. Netanyahu renewed a unity-government offer Wednesday evening; Ayzenkot said a meeting the previous evening had not moved beyond \"superficial slogans about unity.\""
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "YWN: Change Bloc Will Not Commit to Halting Arrests or Passing a Draft Law Before the Budget",
+      "file": "06-story-05.mp3",
+      "duration": 48.43,
+      "text": "The yesheeva World reported that askanim briefed the rabbonim Tuesday night that the change bloc would not commit to stopping yesheeva-student arrests or passing a draft law before the budget. The report, published Wednesday afternoon, said the briefing followed an all-night round of talks of some twelve hours between attorney Boaz Ben Tzur, representing United Toerah Judaism, and attorney Raz Nizri, representing Ayzenkot's Yahshar party, and that disputes erupted over several of U T J's core demands, with Yahshar's representatives calling some of them not legally workable. The yesheeva World said pessimism was spreading in the homes of the ha-ray-dee gedoleem, and that no framework had yet emerged that would allow the ha-ray-dee parties to support the emerging government, because general promises not anchored in binding commitments were not seen as a sufficient basis for such a step."
+    },
+    {
+      "num": 7,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "07-weather.mp3",
+      "duration": 39.94,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near fifty-five. South wind around five miles per hour. Tonight: Mostly cloudy, with a low around forty-one. South wind around five miles per hour. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, a chance of light rain, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, cloudy, low around forty-four. On Sunday, light rain, high near fifty-four. Sunday Night, light rain, low around thirty-eight. On Monday, a chance of light rain, high near forty-five.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "55F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "61F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "48F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Saturday",
+          "temp": "56F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "44F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "54F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "38F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "08-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
