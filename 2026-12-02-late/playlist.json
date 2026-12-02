@@ -1,0 +1,151 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-02",
+  "date_display": "Wednesday, December 2, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 274.35,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.45,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-02.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "House Passes Permitting Overhaul in Final Weeks of GOP Control",
+      "file": "02-story-01.mp3",
+      "duration": 34.46,
+      "text": "The House passed a permitting overhaul bill designed to ease the process of building energy and other infrastructure projects, as the bipartisan push to lower costs for American households overcame widespread Democratic concerns about environmental protections. The vote was two hundred forty-nine to one hundred seventy-six, with most Republicans joined by about four dozen Democrats in support of the measure. The Associated Press reported that the bill now goes to President Trump for his signature."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "House Passes Bill Promising More Access to Epstein Files",
+      "file": "03-story-02.mp3",
+      "duration": 25.99,
+      "text": "The House overwhelmingly voted to pass a bill Tuesday that would allow state prosecutors and survivors of Jeffrey Epstein to sue the Justice Department over records related to the convicted sex offender that it has withheld or redacted. The legislation would also let members of Congress request full, unredacted access to the files. The vote was four hundred nineteen to four. The measure advances to the Senate."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Houthi Missile Strike on Saudi Base Kills Dozens of Yemeni Government Troops; Tolls Differ",
+      "file": "04-story-03.mp3",
+      "duration": 45.02,
+      "text": "A Houthi missile attack overnight on a military base in al-Thuwaylah, in southern Saudi Arabia near the Yemeni border, killed Yemeni government soldiers, with the toll still disputed. Three Yemeni military sources told AFP that sixty soldiers were killed and more than one hundred fifty wounded, the Guardian reported; neither Saudi Arabia nor the Yemeni government had confirmed the figure. A Yemeni military source told Xinhua the toll had risen to thirty-one dead and more than one hundred wounded and was expected to rise, and said the unit was Task Force twenty-two of the Nation's Shield Forces. A Houthi military source confirmed to Xinhua that its forces carried out the strike."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Bloc Leaders Meet to Coordinate Swearing-In of New Government, Await Rabbis' Decision",
+      "file": "05-story-04.mp3",
+      "duration": 35.64,
+      "text": "The leaders of the change bloc met Tuesday evening in Herzliya, and a joint statement said they discussed preparing and coordinating steps toward swearing in a new government as soon as possible, the Times of Israel reported. Ynet reported that Gadi Ayzenkot wants to notify President Isaac Herzog within twenty-four hours, but Naftali Bennett insists on reviewing the agreements with United Toerah Judaism, so the leaders decided to await the decision of Rahv Duv Lando and Rahv Moshe Hillel Hirsch."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "IDF, Shin Bet and Police Raid Six Extremist Outposts in New Crackdown on Settler Violence",
+      "file": "06-story-05.mp3",
+      "duration": 34.99,
+      "text": "The I D F announced that it, the Sheen Bet and police operated overnight against six wildcat outposts in the Shiloh area of the northern West Bank, as part of a newly launched joint enforcement mission against extremist settler violence. The military said troops, led by the Border Police, confiscated unspecified equipment and arrested an unspecified number of suspects. The operation came a day after extremists torched three Christian places of worship, though the army said it had been planned for several weeks."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "UTJ Will Not Abstain, Netanyahu Meets Asher as Rav Lando and Rav Hirsch Weigh Yashar Draft Framework",
+      "file": "07-story-06.mp3",
+      "duration": 42.62,
+      "text": "Ynet reported that United Toerah Judaism made clear Monday it would not abstain to facilitate the government's swearing-in, and would instead either vote in favor after securing legislation granting military service exemptions, or vote against. Caretaker Prime Minister Benjamin Netanyahu met U T J chairman Yahahkov Asher Tuesday evening as part of his effort to keep the party from joining the change bloc, according to ynet. Rahv Duv Lando and Rahv Moshe Hillel Hirsch were reviewing Yahshar's draft framework; the Times of Israel reported significant gaps remain, including the demand to revoke the criminal status of some one hundred thousand draft dodgers."
+    },
+    {
+      "num": 8,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "08-weather.mp3",
+      "duration": 47.54,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Mostly clear, with a low around thirty. Southeast wind around zero miles per hour. Wednesday: Mostly sunny, with a high near fifty-four. South wind zero to five miles per hour. Wednesday Night, mostly cloudy, low around forty-one. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, mostly cloudy then light rain likely, low around forty-five. On Friday, light rain, high near sixty. Friday Night, light rain likely, low around forty-six. On Saturday, mostly cloudy, high near fifty-four. Saturday Night, mostly cloudy, low around forty-two. On Sunday, light rain likely, high near fifty-three. Sunday Night, light rain likely, low around thirty-seven.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "30F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "54F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "45F",
+          "short": "Mostly Cloudy then Light Rain Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "60F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "46F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Saturday",
+          "temp": "54F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "42F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "53F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "37F",
+          "short": "Light Rain Likely"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "09-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
