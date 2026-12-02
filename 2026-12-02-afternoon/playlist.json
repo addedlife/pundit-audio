@@ -1,0 +1,151 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-02",
+  "date_display": "Wednesday, December 2, 2026",
+  "slot": "afternoon",
+  "label": "Afternoon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 274.44,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Afternoon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.28,
+      "text": "This ... is SBR News. Your Afternoon Brief for 2026-12-02.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Congress Passes Bill Promising More Access to Epstein Files",
+      "file": "02-story-01.mp3",
+      "duration": 39.91,
+      "text": "Congress passed a bill that would allow state prosecutors and survivors of Jeffrey Epstein to sue the Justice Department over records related to the convicted sex offender that it has withheld or redacted. The legislation would also let members of Congress request full, unredacted access to the files. On Tuesday, the vote passed four hundred nineteen to four in the House. The measure passed the Senate on Wednesday morning through unanimous consent, after Senator Jeff Merkley (D., Oregon) brought it to the floor. The bill now heads to President Trump’s desk. The White House did not directly say whether Trump will sign it, noting he signed earlier Epstein legislation, and the Justice Department has called the new bill deeply flawed, the Associated Press reported."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+      "file": "03-story-02.mp3",
+      "duration": 50.16,
+      "text": "Secretary of State Marco Rubio endorsed a Polish bid to intercept Russian missiles or drones over Ukraine—before they reach alliance territory. BRUSSELS—As President Trump’s Ukraine peace push bogs down, Western allies are grappling with growing risks of the conflict spilling into NATO territory. Senior U S and North Atlantic Treaty Organization officials say the alliance is struggling to find a formula to confront and deter what they have dubbed “hybrid warfare”—a term for the growing wave of Russian attacks inside Europe ranging from aggressive espionage campaigns and assassination attempts to industrial sabotage and cyberattacks. Poland sought aircraft and military equipment from allies after three Russian missiles struck Polish territory last month, the Associated Press reported, and Rubio warned against letting the war spread; NATO has no consensus on intercepting missiles over Ukraine."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Saudi Arabia and Qatar Sign Defense Cooperation Agreement",
+      "file": "04-story-03.mp3",
+      "duration": 36.41,
+      "text": "Saudi Arabia and Qatar signed a defense cooperation agreement in Riyadh after a meeting of their defense ministers, which Qatar’s Sheikh Saoud bin Abdulrahman said would consolidate the two countries’ defense partnership and enhance joint coordination. Saudi Defense Minister Prince Khalid bin Salman said the meeting reviewed prospects for military and defense cooperation. No specific provisions were disclosed. The pact comes amid regional turmoil set off by the war on Iran, with the Houthis staging daily attacks on Saudi ports, airports and oil facilities, Al Jazeera reported. No WSJ article on the agreement was found."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Yashar Says Any MK Who Won’t Back an Eisenkot Government Must Resign, Amid Reports Bennett Opposes a Minority Cabinet",
+      "file": "05-story-04.mp3",
+      "duration": 43.58,
+      "text": "Yahshar officials said all twenty-one of the party’s lawmakers will vote for any government Gadi Ayzenkot presents and that any unwilling must resign well before the confidence vote, amid reports of reservations over a minority government that would rely on Ra’am and the Joint List. Channel twelve reported that Bee Yahkhad chairman Naftali Bennett opposes forming a minority government without United Toerah Judaism, putting him at odds with Ayzenkot, Yair Golan, Avigdor Liberman and Yair Lapid, and that Ayzenkot may announce as soon as Thursday that he has formed a government. Ha-ah-retz reported Bennett lobbied bloc lawmakers against it; Bee Yahkhad called the report “an outright lie.” These are reports, not confirmed decisions. Ayzenkot’s mandate expires Sunday."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Rift: Leaders Clash Over Whether to Keep Negotiating With Eisenkot as Gedolim’s Final Decision Remains Pending",
+      "file": "06-story-05.mp3",
+      "duration": 27.65,
+      "text": "A rift opened at the top of United Toerah Judaism, including inside Degel Ha Toerah, over whether to keep negotiating with Gadi Ayzenkot or cut off the talks immediately, The yesheeva World reported Wednesday afternoon. Senior figures pushing to walk away warn that the party would be leaving the right-wing bloc with no draft law, no detention law and no guarantees, while the gedoleem, Rahv Duv Landau and Rahv Moshe Hillel Hirsch, have not yet made a final decision."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "Tesla Discusses Having Intel Make Its AI Chips if SpaceX Venture Falls Behind, Report Says",
+      "file": "07-story-06.mp3",
+      "duration": 28.87,
+      "text": "Tesla has held talks with Intel about making its A I chips if Terafab, Tesla’s joint chipmaking project with SpaceX, falls behind schedule, The Information reported, as cited by Yahoo Finance. A chipmaking machine from ASML that was due by year-end has slipped to early twenty twenty-seven because the test line won’t be ready. SpaceX’s Musk has said Terafab aims for a first test chip in Austin in May or June twenty twenty-seven. Tesla’s annual meeting is Thursday. No deal has been announced."
+    },
+    {
+      "num": 8,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "08-weather.mp3",
+      "duration": 39.89,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near fifty-three. South wind around five miles per hour. Tonight: Mostly cloudy, with a low around forty-one. South wind around five miles per hour. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, a chance of light rain, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, cloudy, low around forty-four. On Sunday, light rain, high near fifty-four. Sunday Night, light rain, low around thirty-eight. On Monday, a chance of light rain, high near forty-five.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "61F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "48F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Saturday",
+          "temp": "56F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "44F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "54F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "38F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "09-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
