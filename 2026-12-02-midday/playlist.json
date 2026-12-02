@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-02",
+  "date_display": "Wednesday, December 2, 2026",
+  "slot": "midday",
+  "label": "Midday Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 261.91,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Midday Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.11,
+      "text": "This ... is SBR News. Your Midday Brief for 2026-12-02.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Russian Missile Experts Are Helping Iran Toward Intercontinental Missiles, Officials Say",
+      "file": "02-story-01.mp3",
+      "duration": 29.5,
+      "text": "Engineers from Russia's state space company, its rocket-making units and its arms-export agency are working with Iranian officials on technology that could let Tehran build engines for longer-range missiles, Western officials told the Wall Street Journal. U S officials said President Trump has been briefed on the help. The report said the work centers on an engine design used in some Russian and North Korean ICBMs, but that Moscow is not helping with guidance or re-entry shielding, so a working Iranian ICBM is still years away."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Russian Missile Strike on Kharkiv Bus Station Kills Six",
+      "file": "03-story-02.mp3",
+      "duration": 21.6,
+      "text": "A Russian missile hit a bus station in Kharkiv on Wednesday, killing at least six people and wounding thirteen, Ukrainian officials said. Attacks on Kyiv and Kharkiv killed fourteen people in all, the AP reported. Ukraine's air force said Russia launched seventy-seven drones overnight and that fifty-seven were shot down. The strike damaged the station, thirteen buses and twenty-three other vehicles, prosecutors said."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "UAE Quits Four-Nation Group Seeking to End Sudan's War",
+      "file": "04-story-03.mp3",
+      "duration": 21.65,
+      "text": "The UAE withdrew with immediate effect from the Quad of the U S, Saudi Arabia, Egypt and the UAE set up to broker an end to Sudan's civil war. Presidential adviser Anwar Gargash cited differing views on the priorities and pathways to a resolution. Abu Dhabi said it will stop taking part in political talks on Sudan's future but will keep sending humanitarian aid, Reuters reported."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Suspicious Package at U.S.-Used RAF Molesworth Posed No Threat, U.K. Says",
+      "file": "05-story-04.mp3",
+      "duration": 22.1,
+      "text": "A package found in the post room at RAF Molesworth, a British base used by U S forces, first tested positive for a chemical substance, officials told the Wall Street Journal. Britain's Defense Ministry later said further testing found no explosive, chemical or biological threat. U S Air Forces in Europe said the situation was contained and posed no risk to the base or the local community."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "IDF Dismantles Eight West Bank Outposts, Suspends Five Soldiers Over Attacks on Palestinians",
+      "file": "06-story-05.mp3",
+      "duration": 29.14,
+      "text": "The I D F said eight illegal outposts in the Shiloh Valley area have been dismantled so far in its crackdown on settler violence. At least five soldiers have been suspended from combat duty, with weapons taken, over recent attacks on Palestinians, after Chief of Staff Lieutenant General Eyal Zamir ordered such suspensions last week. One off-duty soldier was arrested over an attack on electrical workers near al-Mughayyir, and two were arrested over a shooting in at-Tuwani, the army said."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Israel Reveals First Successful Flight Test of Arrow 4 Interceptor",
+      "file": "07-story-06.mp3",
+      "duration": 20.66,
+      "text": "The Defense Ministry and Israel Aerospace Industries said the first flight test of the Arrow four interceptor was carried out with great success, calling it a major technological leap. The system is expected to replace the older Arrow generation in the coming decades. Officials did not give the date, place or target of the test, which was announced at a defense-technology conference."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Gerrer Rebbe Rejects Backing Eisenkot Government Without Binding Draft Commitments",
+      "file": "08-story-07.mp3",
+      "duration": 36.89,
+      "text": "The Gerrer Rehbeh turned down a proposal for Agudas Yisrael to vote for or abstain on an Ayzenkot government in return for promises on future legislation, insisting on concrete, binding commitments on the draft law, yesheeva World News reported after a twelve hour overnight negotiating session. Ayzenkot's side will not commit to a law halting arrests of bnei yesheevoes or to passing a draft law before the budget, reports said. A senior U T J official told Keekar Hashabbat the gedoleem do not work on Ayzenkot's timetable and that he should seek an extension from President Herzog; Rahv Moshe Hillel Hirsch earlier asked to see the actual wording."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Playtika Cuts 15% of Staff as It Shifts to AI-Driven Teams",
+      "file": "09-story-08.mp3",
+      "duration": 23.69,
+      "text": "Game developer Playtika is laying off about three hundred seventy-five employees, fifteen percent of its workforce, as it moves to smaller teams that rely on A I and automation, the Times of Israel reported. More than a third of its roughly two thousand five hundred workers are in Israel. Co-founder and CEO Robert Antokol told staff that A I tools and agents have matured and are reshaping how the company operates. It is Playtika's second round of cuts this year."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Heavy Rain Turns the Sea Red off Iran's Hormuz Island",
+      "file": "10-story-09.mp3",
+      "duration": 9.02,
+      "text": "Elsewhere, Rainfall washed Hormuz Island's iron-rich, colorful soil toward the coast, turning nearby waters deep red, Euronews reported."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 39.86,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near fifty-three. South wind around five miles per hour. Tonight: Mostly cloudy, with a low around forty-one. South wind around five miles per hour. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, light rain likely, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, mostly cloudy, low around forty-one. On Sunday, light rain, high near fifty-three. Sunday Night, light rain, low around thirty-seven. On Monday, light rain likely, high near forty-six.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "61F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "48F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Saturday",
+          "temp": "56F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "53F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "37F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "46F",
+          "short": "Light Rain Likely"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
