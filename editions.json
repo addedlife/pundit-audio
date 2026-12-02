@@ -160,6 +160,13 @@
    "mode": "noon",
    "label": "Noon",
    "front": "2026-12-02-noon/front.html"
+  },
+  {
+   "slug": "2026-12-02-midday",
+   "date": "2026-12-02",
+   "mode": "midday",
+   "label": "Midday",
+   "front": "2026-12-02-midday/front.html"
   }
  ]
 }
