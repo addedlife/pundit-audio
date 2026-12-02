@@ -83,7 +83,7 @@ button.ctrl:active{opacity:.75;transform:scale(.98)}
 const TRACKS = [{"num": 1, "id": "intro", "section": "SBR News", "title": "This ... is SBR News (Noon Brief)", "file": "01-intro.mp3", "duration": 5.5, "clock_intro": "after", "src": "01-intro.mp3"}, {"num": 2, "id": "story-01", "section": "Top Stories", "title": "Tech Rebound Stalls After Jensen Huang's Testimony", "file": "02-story-01.mp3", "duration": 51.19, "src": "02-story-01.mp3"}, {"num": 3, "id": "story-02", "section": "Top Stories", "title": "ADP Says Private-Sector Hiring Climbed Again in November", "file": "03-story-02.mp3", "duration": 64.87, "src": "03-story-02.mp3"}, {"num": 4, "id": "story-03", "section": "Top Stories", "title": "LNG Tanker Struck by Projectile in Strait of Hormuz; Iran's Army Chief Threatens Regional Oil Terminals", "file": "04-story-03.mp3", "duration": 48.96, "src": "04-story-03.mp3"}, {"num": 5, "id": "story-04", "section": "Top Stories", "title": "Treasury Says Iran Sanctions Campaign Has Halted the Regime's Oil Trade After 100 Days", "file": "05-story-04.mp3", "duration": 51.55, "src": "05-story-04.mp3"}, {"num": 6, "id": "story-05", "section": "Israel", "title": "Eisenkot Says Draft Question Can't Be Settled Before Government Forms; Talks Now on Principles", "file": "06-story-05.mp3", "duration": 33.19, "src": "06-story-05.mp3"}, {"num": 7, "id": "story-06", "section": "Israel", "title": "Gaza Technocratic Committee Hopes Israel's Signing of ISF Agreement Lets It Begin Work Inside Gaza", "file": "07-story-06.mp3", "duration": 44.45, "src": "07-story-06.mp3"}, {"num": 8, "id": "story-07", "section": "Chareidi World", "title": "UTJ Figure: Gaps Are Large, but Too Many Senior Members Are Committed for Talks to Fail", "file": "08-story-07.mp3", "duration": 38.33, "src": "08-story-07.mp3"}, {"num": 9, "id": "story-08", "section": "Region", "title": "Bomb Threat Reported at Seasons Kosher Supermarket in Lakewood; Store Evacuated", "file": "09-story-08.mp3", "duration": 33.14, "src": "09-story-08.mp3"}, {"num": 10, "id": "story-09", "section": "Tech", "title": "White House, NSA and CISA Say Super Intelligence Advances Pose No Immediate Widespread Threat to Current Cryptography", "file": "10-story-09.mp3", "duration": 60.55, "src": "10-story-09.mp3"}, {"num": 11, "id": "weather", "section": "Weather", "title": "South Bend, IN Forecast & 5-Day Outlook", "file": "11-weather.mp3", "duration": 46.75, "src": "11-weather.mp3"}, {"num": 12, "id": "signoff", "section": "SBR News", "title": "That's the latest from SBR News", "file": "12-signoff.mp3", "duration": 2.64, "src": "12-signoff.mp3"}];
 const CLOCK_ABS = "https://addedlife.github.io/pundit-audio/clock/";
 const CLOCK_BASE = false ? CLOCK_ABS : (location.protocol === 'file:' ? CLOCK_ABS : '../clock/');
-const CLOCK_VER = '2026-11-26-intro';
+const CLOCK_VER = '2026-12-02-pacing';
 const TIME_CHECK_EVERY = 3;
 const SILENT_WAV = 'data:audio/wav;base64,UklGRmQBAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==';
 
@@ -102,7 +102,8 @@ const spdEl = document.getElementById('spd');
 let idx = 0, rate = 1.0, playing = false;
 let phase = 'track'; // 'track' | 'intro-clock' | 'timecheck' | 'outro-clock'
 function applyAuRate(){
-  const r = (phase === 'sleep' || phase === 'sleep-done') ? 1 : rate;
+  const _t1x = phase === 'intro-clock' || phase === 'outro-clock' || phase === 'timecheck' || (phase === 'track' && TRACKS[idx] && (TRACKS[idx].id === 'intro' || TRACKS[idx].id === 'signoff'));
+  const r = (phase === 'sleep' || phase === 'sleep-done' || _t1x) ? 1 : rate; // intros/outros/clock always true 1x
   try { au.defaultPlaybackRate = r; } catch (e) {}
   try { if (Math.abs((au.playbackRate || 0) - r) > 0.001) au.playbackRate = r; } catch (e) {}
 }
@@ -255,14 +256,14 @@ async function buildClockBlob(kind, d){
   const tk = timeKeys(d || new Date());
   let seq, gaps;
   if (kind === 'intro') {
-    seq = ['sbr-intro', 'its', tk.hKey, tk.mKey, tk.periodKey];
-    gaps = [0.38, 0.035, 0.025, 0.045];
+    seq = ['sbr-intro', 'its-' + tk.hKey, tk.mKey, tk.periodKey];
+    gaps = [0.22, 0.02, 0.03];
   } else if (kind === 'outro') {
-    seq = ['its', tk.hKey, tk.mKey, tk.periodKey, 'sbr-intro'];
-    gaps = [0.035, 0.025, 0.045, 1.00];
+    seq = ['its-' + tk.hKey, tk.mKey, tk.periodKey, 'sbr-intro'];
+    gaps = [0.02, 0.03, 0.45];
   } else {
-    seq = ['its', tk.hKey, tk.mKey, tk.periodKey];
-    gaps = [0.035, 0.025, 0.045, 1.00];
+    seq = ['its-' + tk.hKey, tk.mKey, tk.periodKey];
+    gaps = [0.02, 0.03];
   }
   const bufs = await Promise.all(seq.map(fetchClipBuffer));
   const sr = bufs[0].sampleRate;
@@ -274,7 +275,7 @@ async function buildClockBlob(kind, d){
 function prewarmMinute(){
   if (!liveClock || !AC) return;
   const tk = timeKeys(new Date());
-  ['sbr-intro', 'its', 'morning', 'afternoon', 'evening', 'night', 'noon', 'midnight', tk.hKey, tk.mKey, tk.nextMKey, tk.periodKey].forEach(k => {
+  ['sbr-intro', 'its-' + tk.hKey, 'morning', 'afternoon', 'evening', 'night', 'noon', 'midnight', tk.hKey, tk.mKey, tk.nextMKey, tk.periodKey].forEach(k => {
     fetchClipBuffer(k).catch(() => {});
   });
 }
