@@ -6,7 +6,7 @@
   "label": "Noon Brief",
   "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 259.7,
+  "total_duration": 481.12,
   "tracks": [
     {
       "num": 1,
@@ -31,44 +31,80 @@
       "num": 3,
       "id": "story-02",
       "section": "Top Stories",
-      "title": "LNG Tanker Struck by Projectile in Strait of Hormuz; Iran's Army Chief Threatens Regional Oil Terminals",
+      "title": "ADP Says Private-Sector Hiring Climbed Again in November",
       "file": "03-story-02.mp3",
-      "duration": 48.96,
-      "text": "Britain's UKMTO maritime agency said a liquefied natural gas carrier was struck by \"an unknown projectile\" while exiting the Gulf through the Strait of Hormuz on Wednesday, and that the crew were reported safe; the extent of the damage was unknown. India's ports minister said the Liberia-flagged tanker was the MT Glasgow, according to AFP. Separately, Iran's Revolutionary Guards claimed four tankers had struck sea mines over the previous twenty-four hours, claims not independently corroborated. CBS News reported that Iran's armed forces chief of staff, Ali Abdollahi, said, according to Fars, that if Iran's refineries are attacked, Iran will destroy the region's oil terminals. Brent crude traded above ninety-six dollars a barrel early Wednesday."
+      "duration": 64.87,
+      "text": "Hiring by private-sector employers increased as expected in November, human-resources company ADP said. Private companies added a net seventy-six thousand jobs in November, compared with a revised sixty-seven thousand jobs in October, ADP said Wednesday morning. Economists polled by The Wall Street Journal expected seventy-five thousand new private-sector jobs. The education and health services sector was a standout, adding forty thousand jobs, while leisure and hospitality jobs rose by eighteen thousand. Meanwhile, the manufacturing sector and professional and business services sector were laggards, shedding five thousand jobs each. \"The job market is following a familiar script, and in the short run that's a good thing,\" said Nela Richardson, ADP's chief economist. CNBC reported that economists expect Friday's Labor Department report to show eighty-six thousand jobs added in November, with the unemployment rate holding at four point one percent."
     },
     {
       "num": 4,
       "id": "story-03",
-      "section": "Israel",
-      "title": "Eisenkot Says Draft Question Can't Be Settled Before Government Forms; Talks Now on Principles",
+      "section": "Top Stories",
+      "title": "LNG Tanker Struck by Projectile in Strait of Hormuz; Iran's Army Chief Threatens Regional Oil Terminals",
       "file": "04-story-03.mp3",
-      "duration": 33.19,
-      "text": "Gadi Ayzenkot told reporters at the Kuh-nesset on Wednesday that the conscription question cannot be resolved within the current timeframe and that his team is working on agreements and principles instead, N twelve correspondent Eli Hirschman reported, as relayed by Israel.com. Reports differ on whether he said it could not be solved in one week or in two. Ynetnews reported that four days remain on Ayzenkot's mandate, and that President Isaac Herzog can extend it by up to fourteen days."
+      "duration": 48.96,
+      "text": "Britain's UKMTO maritime agency said a liquefied natural gas carrier was struck by \"an unknown projectile\" while exiting the Gulf through the Strait of Hormuz on Wednesday, and that the crew were reported safe; the extent of the damage was unknown. India's ports minister said the Liberia-flagged tanker was the MT Glasgow, according to AFP. Separately, Iran's Revolutionary Guards claimed four tankers had struck sea mines over the previous twenty-four hours, claims not independently corroborated. CBS News reported that Iran's armed forces chief of staff, Ali Abdollahi, said, according to Fars, that if Iran's refineries are attacked, Iran will destroy the region's oil terminals. Brent crude traded above ninety-six dollars a barrel early Wednesday."
     },
     {
       "num": 5,
       "id": "story-04",
-      "section": "Chareidi World",
-      "title": "UTJ Figure: Gaps Are Large, but Too Many Senior Members Are Committed for Talks to Fail",
+      "section": "Top Stories",
+      "title": "Treasury Says Iran Sanctions Campaign Has Halted the Regime's Oil Trade After 100 Days",
       "file": "05-story-04.mp3",
-      "duration": 38.33,
-      "text": "A senior United Toerah Judaism figure told Kan News that the gaps in the negotiations are large, but that too many senior party members are committed to the process for it to fail. Kan reported that the legal teams of both sides negotiated through the night and were still exchanging proposed amendments. The broadcaster identified the decisive hurdle as final approval by the ha-ray-dee rahbaneem and Admorim. Israel.com noted that the rahbaneem's positions had not been reported and that the sources are unnamed participants with an interest in the outcome."
+      "duration": 51.55,
+      "text": "Treasury marked one hundred days of Operation Economic Outcast, its sanctions campaign against Iran announced August twenty-fourth, saying it has sanctioned more than two hundred eighty targets, including over two hundred fifty persons and thirty vessels, and that the Iranian economy is \"decimated.\" \"In just one hundred days, Operation Economic Outcast has halted the regime's oil trade, tanked its currency to an all-time low, and severed Iran's access to the networks on which it relies to move money,\" Treasury Secretary Scott Bessent said in the statement. Treasury said the rial fell to about three million to the dollar in late November and that Iran has not loaded oil onto vessels since August twenty-fifth. These are Treasury's own claims; CBS News carried the statement Wednesday alongside Iran's vows to break the U S naval blockade."
     },
     {
       "num": 6,
       "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Says Draft Question Can't Be Settled Before Government Forms; Talks Now on Principles",
+      "file": "06-story-05.mp3",
+      "duration": 33.19,
+      "text": "Gadi Ayzenkot told reporters at the Kuh-nesset on Wednesday that the conscription question cannot be resolved within the current timeframe and that his team is working on agreements and principles instead, N twelve correspondent Eli Hirschman reported, as relayed by Israel.com. Reports differ on whether he said it could not be solved in one week or in two. Ynetnews reported that four days remain on Ayzenkot's mandate, and that President Isaac Herzog can extend it by up to fourteen days."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Gaza Technocratic Committee Hopes Israel's Signing of ISF Agreement Lets It Begin Work Inside Gaza",
+      "file": "07-story-06.mp3",
+      "duration": 44.45,
+      "text": "The technocratic Palestinian government waiting to move into Gaza from Egypt said it welcomes the efforts of President Trump and the Board of Peace to move the Gaza peace plan forward, including agreements for deploying the International Stabilization Force, the Times of Israel reported Wednesday. Ali Shaath, head of the National Committee for the Administration of Gaza, said on X that the committee hopes the recent developments, including Israel signing the Status of Forces Agreement for the ISF, \"pave the way for NCAG to begin its work inside Gaza.\" The Times of Israel noted that Israel is under pressure from the White House to allow progress on Trump's Gaza plan."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "UTJ Figure: Gaps Are Large, but Too Many Senior Members Are Committed for Talks to Fail",
+      "file": "08-story-07.mp3",
+      "duration": 38.33,
+      "text": "A senior United Toerah Judaism figure told Kan News that the gaps in the negotiations are large, but that too many senior party members are committed to the process for it to fail. Kan reported that the legal teams of both sides negotiated through the night and were still exchanging proposed amendments. The broadcaster identified the decisive hurdle as final approval by the ha-ray-dee rahbaneem and Admorim. Israel.com noted that the rahbaneem's positions had not been reported and that the sources are unnamed participants with an interest in the outcome."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
       "section": "Region",
       "title": "Bomb Threat Reported at Seasons Kosher Supermarket in Lakewood; Store Evacuated",
-      "file": "06-story-05.mp3",
+      "file": "09-story-08.mp3",
       "duration": 33.14,
       "text": "Seasons, a kosher supermarket on Cedar Bridge Avenue in Lakewood, was evacuated Wednesday morning while police investigated, Patch reported. Lakewood Captain LeRoy Marshall confirmed an investigation was underway but did not confirm The Lakewood Scoop's report that the evacuation was due to a bomb threat. The yesheeva World reported that Lakewood Police and the Ocean County Sheriff's Office, with K-nine units, were on the scene. No all-clear had been reported in the coverage reviewed."
     },
     {
-      "num": 7,
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "White House, NSA and CISA Say Super Intelligence Advances Pose No Immediate Widespread Threat to Current Cryptography",
+      "file": "10-story-09.mp3",
+      "duration": 60.55,
+      "text": "A joint statement from the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, released Wednesday, said the latest frontier Super Intelligence models developed by U S companies have demonstrated the ability to solve some previously unsolved mathematics problems, with real implications for cryptographic systems. The agencies said American SI companies have disclosed discoveries that affect the security of some cryptography currently in use, but that the current assessment, in consultation with those companies, is that recent advances \"do not present an immediate and widespread threat\" to that cryptography. They called on industry and government to work together to upgrade digital infrastructure and cybersecurity quickly, building on the executive order President Trump signed in June on post-quantum cryptography readiness."
+    },
+    {
+      "num": 11,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "07-weather.mp3",
+      "file": "11-weather.mp3",
       "duration": 46.75,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near fifty-three. South wind around five miles per hour. Tonight: Mostly cloudy, with a low around forty-one. South wind around five miles per hour. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, light rain likely, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, mostly cloudy, low around forty-one. On Sunday, light rain, high near fifty-three. Sunday Night, light rain, low around thirty-seven. On Monday, light rain likely, high near forty-six.",
       "periods": [
@@ -130,11 +166,11 @@
       ]
     },
     {
-      "num": 8,
+      "num": 12,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "08-signoff.mp3",
+      "file": "12-signoff.mp3",
       "duration": 2.64,
       "text": "That's the latest from SBR News."
     }
