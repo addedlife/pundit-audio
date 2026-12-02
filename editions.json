@@ -153,6 +153,13 @@
    "mode": "morning",
    "label": "Morning",
    "front": "2026-12-02-morning/front.html"
+  },
+  {
+   "slug": "2026-12-02-noon",
+   "date": "2026-12-02",
+   "mode": "noon",
+   "label": "Noon",
+   "front": "2026-12-02-noon/front.html"
   }
  ]
 }
