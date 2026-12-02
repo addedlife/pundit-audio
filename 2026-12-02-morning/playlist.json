@@ -1,0 +1,160 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-02",
+  "date_display": "Wednesday, December 2, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 354.03,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.69,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-02.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Nvidia's Huang Says He Doesn't Think He Harmed U.S. Security",
+      "file": "02-story-01.mp3",
+      "duration": 66.02,
+      "text": "Jensen Huang told lawmakers he doesn't think he gave sensitive information about Nvidia to Alice Huang, defending himself from allegations that his affair with the technology executive compromised national security. In his opening statement, provided to news organizations, the Nvidia CEO said: \"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang.\" The Associated Press reported that he spent a marathon twelve hours in closed-door interviews on Capitol Hill, and one lawmaker described a \"willful blindness\" to national security threats. CNBC reported that Representative Gregory Meeks said Huang acknowledged under oath that some Nvidia chips had been diverted to China; Representative John Moolenaar said Huang dropped his argument that chip smuggling is \"fake news.\" CNBC also reported that Secretary of State Marco Rubio said Nvidia has told the U S government it will cooperate with any investigation."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Iran's Guards Say Five Tankers Hit Mines in Hormuz Tuesday; Rubio Sees No Need for Strike Now",
+      "file": "03-story-02.mp3",
+      "duration": 49.51,
+      "text": "Iran's Revolutionary Guards said five tankers struck sea mines in the Strait of Hormuz on Tuesday, with three incidents announced that day and two more, from Tuesday night, announced Wednesday, Reuters reported. The claims were not independently verified, and maritime security agencies often record such incidents differently. Iran's regular navy separately said a tanker caught fire early Wednesday after striking a mine in the eastern strait, having entered a prohibited area with its identification and navigation systems switched off. Speaking in Brussels at a NATO foreign ministers' meeting, Secretary of State Marco Rubio said the president sees no need for military action against Iran right now because the economic campaign is having a devastating impact, the Times of Israel reported."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Trump Says Turkey Agreed to Remove Russian Air-Defense Systems to Buy F-35s",
+      "file": "04-story-03.mp3",
+      "duration": 27.55,
+      "text": "President Trump said Tuesday that Turkey has agreed to remove Russian-made missile defense systems from its arsenal so it can buy American F-thirty-five fighter jets, the Associated Press reported. Turkey, a NATO member, was barred from the F-thirty-five program in twenty nineteen, during Trump's first term, after Ankara bought the Russian systems. The Wall Street Journal's print edition notes the sale could meet opposition among Senate Democrats."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Reportedly Aims to Swear In Government Before Sunday Deadline, Even Without UTJ",
+      "file": "05-story-04.mp3",
+      "duration": 41.04,
+      "text": "Yahshar chairman Gadi Ayzenkot is seeking to swear in a government before his mandate expires on Sunday, even without an agreement with United Toerah Judaism on ha-ray-dee military conscription, according to a Channel twelve report cited by the Times of Israel. Without U T J, the Times of Israel noted, he could form a minority government relying on the support or abstention of Ra'am and the Joint List while talks with U T J continue; Naftali Bennett has reportedly conditioned his participation on at least fifty-five votes from Jewish-majority parties and an agreement with the ha-ray-deem."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Asks Eisenkot to Seek Mandate Extension as Rav Landau and Rav Hirsch Weigh Draft Framework",
+      "file": "06-story-05.mp3",
+      "duration": 45.72,
+      "text": "The yesheeva World reported that United Toerah Judaism asked Gadi Ayzenkot to request a mandate extension from President Herzog so talks can be completed and the agreements can receive the approval of the Rabbonim, even as the change bloc said it is preparing to swear in a government as soon as possible. At the heart of the dispute is the ha-ray-dee demand for legal guarantees that would shield any draft arrangement from being struck down by the Supreme Court. U T J chairman Yahahkov Asher met Tuesday with Prime Minister Netanyahu, and yesheeva World reported that Rahv Duv Landau and Rahv Moshe Hillel Hirsch were expected to decide on the talks, with U T J officials saying no decision had been made."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "New Mexico Sues Musk and xAI Over Grok-Generated Abuse Images",
+      "file": "07-story-06.mp3",
+      "duration": 40.54,
+      "text": "New Mexico's Department of Justice filed a lawsuit Tuesday against Elon Musk and xAI, alleging the Grok chatbot generated child sexual abuse material and nonconsensual explicit images, according to the state's announcement. Attorney General Raul Torrez said technology companies cannot put a product in the hands of millions of people and then claim no responsibility for what it does. The state seeks a permanent injunction, disgorgement of profits and civil penalties; Anadolu noted Virginia and Oregon sued SpaceX, xAI and Musk last week over similar allegations."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Tesla and SpaceX Unveil 'Groktimus' Computer-Use AI Playing Diablo IV",
+      "file": "08-story-07.mp3",
+      "duration": 27.22,
+      "text": "Tesla and SpaceX's A I team unveiled Groktimus, a model that takes in real-time video pixels and produces raw mouse and keyboard actions, demonstrated playing the new season of Diablo IV, India Today reported. Tesla's Ashok Elluswamy said it uses techniques from Tesla's self-driving and Optimus work. The stated longer-term goal is A I that can operate computers and carry out everyday tasks."
+    },
+    {
+      "num": 9,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "09-weather.mp3",
+      "duration": 48.1,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Patchy fog before nine o'clock in the morning. Sunny, with a high near fifty-three. South wind around five miles per hour. Tonight: Mostly cloudy, with a low around forty-one. South wind five to ten miles per hour. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, mostly cloudy then light rain likely, low around forty-three. On Friday, light rain, high near sixty. Friday Night, light rain likely, low around forty-six. On Saturday, mostly cloudy, high near fifty-five. Saturday Night, mostly cloudy, low around forty-one. On Sunday, light rain, high near fifty-three. Sunday Night, light rain, low around thirty-seven. On Monday, light rain likely, high near forty-six.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "53F",
+          "short": "Patchy Fog then Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "43F",
+          "short": "Mostly Cloudy then Light Rain Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "60F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "46F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "53F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "37F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "46F",
+          "short": "Light Rain Likely"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
