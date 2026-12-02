@@ -1,0 +1,214 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-01",
+  "date_display": "Tuesday, December 1, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 634.78,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.45,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-01.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Warren Buffett, the ‘Oracle of Omaha’ Who Built Berkshire Hathaway, Dies at 96",
+      "file": "02-story-01.mp3",
+      "duration": 49.32,
+      "text": "Warren E. Buffett, Berkshire Hathaway's chairman emeritus, died peacefully Tuesday at ninety-six, the company announced from Omaha. Berkshire said it and the Buffett family will honor his life at the next Berkshire annual meeting; Chief Executive Greg Abel wrote that history will record him as the greatest investor of all time. Buffett built Berkshire by buying stocks and businesses selling for less than they were worth, and stayed based in his Nebraska hometown. He gave away more than sixty billion dollars worth of stock, mostly to the Gates Foundation, and directed that his remaining Berkshire stock go to charity, the AP reported. His son Howard Buffett, Berkshire's board chairman, recalled that his father said in September twenty twenty-six, when he retired as chairman, that the company is in excellent hands."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Trump Says U.S. Is ‘Not Really Looking for an Agreement’ With Iran; Tehran Claims Three Tankers Hit Mines",
+      "file": "03-story-02.mp3",
+      "duration": 60.89,
+      "text": "President Trump said Tuesday the United States is no longer interested in a deal to end the nine-month war with Iran. “We're not really looking for an agreement,” he said. “We don't think we need an agreement any longer.” He said the naval blockade would continue “as long as we need,” and later told reporters the U S can end the war whenever it wants but is seeking a long-term solution, CBS News and the Times of Israel reported. A Qatari foreign ministry spokesman said communications among all parties to revive negotiations are continuing. Iran's Revolutionary Guards navy claimed that three tankers hit naval mines in the Strait of Hormuz on Tuesday; the U K Maritime Trade Operations center did not immediately issue alerts, and ABC News could not verify the claims. Parliament Speaker Mohammad Baqer Qalibaf, Iran's chief negotiator, said that if Iran cannot export oil, “no one else can export oil,” according to the Fars news agency."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Senate Democrats Keep Schumer as Leader of Their New Majority, Turning Back Van Hollen",
+      "file": "04-story-03.mp3",
+      "duration": 43.54,
+      "text": "Senate Democrats on Tuesday chose Chuck Schumer to lead their fifty-six seat majority in the next Congress, rejecting a challenge from Senator Chris Van Hollen of Maryland in a secret ballot. Schumer won thirty-eight of the fifty-four votes cast, Roll Call reported; Van Hollen noted it was the caucus's first leadership election since nineteen ninety-four. Van Hollen, backed by progressive groups, had argued the party needed a new face and a more aggressive approach to Trump. Standing beside him afterward, Schumer said “maintaining unity is key.” Democrats also chose Senator Brian Schatz as majority whip. Trump told reporters Schumer “did a good job” and “deserves” the win."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Kim Jong Un Makes First State Visit to China, Pledging to Put Beijing Ties First",
+      "file": "05-story-04.mp3",
+      "duration": 41.18,
+      "text": "North Korean leader Kim Jong Un held talks with Chinese leader Xi Jinping in Beijing on Tuesday during his first state visit to China. The two agreed to jointly defend their sovereignty and security, North Korea's KCNA news agency said, as reported by Yonhap, and pledged closer cooperation in trade, cross-border infrastructure and tourism. Kim said ties with China are North Korea's top foreign-policy priority, and Xi said China's support would remain unchanged, according to Kyodo and the Korea Herald. No mention was made of denuclearization or of talks with the United States."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Signs Coalition Deal With Bennett and Lapid, Says He Is ‘Closer Than Ever’ to a Government",
+      "file": "06-story-05.mp3",
+      "duration": 49.75,
+      "text": "Yahshar chairman Gadi Ayzenkot announced Tuesday that he reached a coalition agreement with Bee Yahkhad, the party of Naftali Bennett and Yair Lapid, completing deals with every party in his bloc. “The change bloc is ready and aligned for the next and most important stage: the formation of Israel's 38th government,” he said, pledging a state commission of inquiry into October seventh. Under the deal, Bennett is slated to be finance minister and Lapid foreign minister, Channel twelve reported. Bee Yahkhad sources said the agreement remains conditional on United Toerah Judaism backing an agreed draft framework. The bloc's leaders met Tuesday night and said only that they are coordinating steps toward swearing in a government as soon as possible. Tel Aviv shares rose and the shekel strengthened on the news."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "NYT: Netanyahu Readied Air Force for Iran Strike and Pressed Eisenkot to Join Him; Trump Calls Eisenkot",
+      "file": "07-story-06.mp3",
+      "duration": 42.79,
+      "text": "Prime Minister Benjamin Netanyahu made sure over the weekend that the air force and Mossad were ready to strike Iran and urged Gadi Ayzenkot to join him in telling Trump the attack was urgent, The New York Times reported Tuesday, citing Israeli defense officials. Ayzenkot refused, the report said. Trump then spoke with Ayzenkot by phone for about half an hour at the White House's initiative, discussing Iran and Gaza, Hebrew media reported. According to Channel twelve, Ayzenkot told Trump that the uranium, not chemical weapons, is the urgent threat, and that any decision to attack should be made together; Trump called him a “good man.”"
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Israel",
+      "title": "Extremists Set Fire to West Bank Churches; IDF Calls It a ‘National Problem for Israel’",
+      "file": "08-story-07.mp3",
+      "duration": 46.54,
+      "text": "Settlers attacked three Christian sites in the West Bank overnight, setting fire to the Melkite Greek Catholic church in Taybeh, trying to burn the Latin parish church in Aboud and torching the priest's car, and vandalizing the ancient Saint Hariton monastery in the Wadi Prat nature reserve, the Times of Israel reported. Graffiti included “religious war.” The I D F called the attacks “a national problem for the State of Israel,” police set up a special investigative team, and no arrests were reported. Netanyahu said he was appalled, President Isaac Herzog called the attacks a “deep moral stain,” U S Ambassador Mike Huckabee condemned “Israeli terrorists,” and Israel pledged NIS one million to repair the Taybeh church."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Chareidi World",
+      "title": "Rav Dov Lando and Rav Moshe Hillel Hirsch to Rule on UTJ Talks With Yashar Over Draft Framework",
+      "file": "09-story-08.mp3",
+      "duration": 52.8,
+      "text": "Rahv Duv Lando and Rahv Moshe Hillel Hirsch were expected to decide Tuesday night whether United Toerah Judaism continues negotiating with Gadi Ayzenkot's Yahshar, after Dayan Rahv Yechiel Nadel briefed them on the latest draft framework, yesheeva World News and the Times of Israel reported. JFeed reported that Rahv Nadel presented three principles on the gedoleem's instructions: an exemption for everyone who learns Toerah, no rabbinic intervention for those who do not learn, and no criminal or economic sanctions on those who learn. Ynet said the lawyers had not yet found wording that could pass the High Court. Channel twelve reported that U T J is asking Ayzenkot to seek a fourteen day extension, with U T J sources saying “haste is from the devil.”"
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Chareidi World",
+      "title": "Rav Yitzhak Yosef: Church Arsonists Have the Status of a Rodef; Chief Rabbis Say ‘This Is Not the Way of the Torah’",
+      "file": "10-story-09.mp3",
+      "duration": 38.93,
+      "text": "Shahs spiritual leader Rahv Yitzhak Yosef condemned the arson attacks on West Bank churches and called for the perpetrators to be punished “with the utmost severity,” saying their conduct gives them the status of a rodef toward every Jew in Eretz Yisrael and around the world, the Times of Israel and Israel National News reported. Chief Rabbis Rahv David Yosef and Rahv Kalman Ber called the attackers “mindless rioters,” said attacks on churches are strictly forbidden “for the sake of the ways of peace” and a chillul Hashem, and declared, “This is not the way of the Toerah.”"
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Jensen Huang Tells House Panels He Did Not Believe Alice Huang Was a Spy: ‘I Made Serious Mistakes’",
+      "file": "11-story-10.mp3",
+      "duration": 47.33,
+      "text": "Nvidia's reinstated chief executive Jensen Huang told House lawmakers behind closed doors Tuesday that he did not believe Alice Huang, a woman suspected of ties to Chinese intelligence, was a spy, and that he never gave her sensitive information about Nvidia, the AP and CBS News reported. He said Nvidia complies with all U S export-control laws and, to his knowledge, her firm Megaspeed did not divert chips to China. “I made serious mistakes in my personal life,” he said in his opening statement. The transcribed interview with the leaders of the House Foreign Affairs and China committees ran more than eight hours and into the evening. Huang testifies publicly before the Senate Banking Committee on Thursday."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Tech",
+      "title": "New Mexico Sues Musk and xAI, Alleging Grok Generated Sexual Images of Children",
+      "file": "12-story-11.mp3",
+      "duration": 45.79,
+      "text": "New Mexico's Department of Justice sued Elon Musk and xAI on Tuesday in state court in Santa Fe, alleging that the Grok chatbot generated sexualized images of real New Mexico children and adults without consent and lacked adequate safeguards, the Albuquerque Journal reported. The suit calls Grok “a defective and unreasonably dangerous product.” “Technology companies cannot put a product into the hands of millions of people, expose children and families to foreseeable harm, and then claim they have no responsibility,” Attorney General Raúl Torrez said. The state seeks injunctions, civil penalties and disgorgement of profits. Attorneys for the defendants could not be reached Tuesday."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Tech",
+      "title": "Nvidia Unveils AI Servers Built for SpaceX's Data-Center Satellites, First Launch Next Year",
+      "file": "13-story-12.mp3",
+      "duration": 36.26,
+      "text": "Nvidia said Tuesday it co-designed with SpaceX a Kyber Galaxy A I server that links seventy-two Rubin GPUs and thirty-six Vera CPUs in one-third of the space of ground servers, built for radiation-tolerant satellites that shed heat into space, The Verge reported. The system is part of SpaceX's Starmind plan for up to one million A I data-center satellites, which the FCC has approved. The companies said they plan to launch the first Kyber Galaxy system next year, CNBC reported."
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Other Notable",
+      "title": "Michael Caine, Oscar-Winning Star of ‘Alfie’ and ‘The Italian Job,’ Dies at 93",
+      "file": "14-story-13.mp3",
+      "duration": 24.22,
+      "text": "Elsewhere, Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor in a career spanning nearly eight decades, died Tuesday morning at his London home at ninety-three, his family said, the AP and BBC reported. No cause of death was given. His memorable roles included “Alfie,” “The Italian Job,” “Educating Rita” and the Batman films."
+    },
+    {
+      "num": 15,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "15-weather.mp3",
+      "duration": 47.35,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Partly cloudy, with a low around thirty. South wind zero to five miles per hour. Wednesday: Mostly sunny, with a high near fifty-four. South wind zero to five miles per hour. Wednesday Night, mostly cloudy, low around forty-one. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, mostly cloudy then light rain likely, low around forty-five. On Friday, light rain, high near sixty. Friday Night, light rain likely, low around forty-six. On Saturday, mostly cloudy, high near fifty-four. Saturday Night, mostly cloudy, low around forty-two. On Sunday, light rain likely, high near fifty-three. Sunday Night, light rain likely, low around thirty-seven.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "30F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "54F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "45F",
+          "short": "Mostly Cloudy then Light Rain Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "60F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "46F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Saturday",
+          "temp": "54F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "42F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "53F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "37F",
+          "short": "Light Rain Likely"
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "16-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
