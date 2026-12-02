@@ -1,0 +1,142 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-02",
+  "date_display": "Wednesday, December 2, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_george (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 259.7,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.5,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-02.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Tech Rebound Stalls After Jensen Huang's Testimony",
+      "file": "02-story-01.mp3",
+      "duration": 51.19,
+      "text": "Tech stocks opened lower after lawmakers voiced dissatisfaction with Nvidia CEO Jensen Huang's closed-doors testimony, underscoring the bipartisan political furor over the chip giant's dealings with China. The Associated Press reported that U S stocks were drifting in mixed trading Wednesday as Nvidia dropped four point one percent, with the Dow up about three hundred one points, the S and P five hundred down zero point two percent and the Nasdaq down zero point eight percent after the first hour. Leaders in Congress criticized Huang for being evasive in his closed-door testimony on Capitol Hill. Reuters reported that investors were also looking ahead to Huang's testimony before the Senate Banking Committee later this week."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "LNG Tanker Struck by Projectile in Strait of Hormuz; Iran's Army Chief Threatens Regional Oil Terminals",
+      "file": "03-story-02.mp3",
+      "duration": 48.96,
+      "text": "Britain's UKMTO maritime agency said a liquefied natural gas carrier was struck by \"an unknown projectile\" while exiting the Gulf through the Strait of Hormuz on Wednesday, and that the crew were reported safe; the extent of the damage was unknown. India's ports minister said the Liberia-flagged tanker was the MT Glasgow, according to AFP. Separately, Iran's Revolutionary Guards claimed four tankers had struck sea mines over the previous twenty-four hours, claims not independently corroborated. CBS News reported that Iran's armed forces chief of staff, Ali Abdollahi, said, according to Fars, that if Iran's refineries are attacked, Iran will destroy the region's oil terminals. Brent crude traded above ninety-six dollars a barrel early Wednesday."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Israel",
+      "title": "Eisenkot Says Draft Question Can't Be Settled Before Government Forms; Talks Now on Principles",
+      "file": "04-story-03.mp3",
+      "duration": 33.19,
+      "text": "Gadi Ayzenkot told reporters at the Kuh-nesset on Wednesday that the conscription question cannot be resolved within the current timeframe and that his team is working on agreements and principles instead, N twelve correspondent Eli Hirschman reported, as relayed by Israel.com. Reports differ on whether he said it could not be solved in one week or in two. Ynetnews reported that four days remain on Ayzenkot's mandate, and that President Isaac Herzog can extend it by up to fourteen days."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Chareidi World",
+      "title": "UTJ Figure: Gaps Are Large, but Too Many Senior Members Are Committed for Talks to Fail",
+      "file": "05-story-04.mp3",
+      "duration": 38.33,
+      "text": "A senior United Toerah Judaism figure told Kan News that the gaps in the negotiations are large, but that too many senior party members are committed to the process for it to fail. Kan reported that the legal teams of both sides negotiated through the night and were still exchanging proposed amendments. The broadcaster identified the decisive hurdle as final approval by the ha-ray-dee rahbaneem and Admorim. Israel.com noted that the rahbaneem's positions had not been reported and that the sources are unnamed participants with an interest in the outcome."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Region",
+      "title": "Bomb Threat Reported at Seasons Kosher Supermarket in Lakewood; Store Evacuated",
+      "file": "06-story-05.mp3",
+      "duration": 33.14,
+      "text": "Seasons, a kosher supermarket on Cedar Bridge Avenue in Lakewood, was evacuated Wednesday morning while police investigated, Patch reported. Lakewood Captain LeRoy Marshall confirmed an investigation was underway but did not confirm The Lakewood Scoop's report that the evacuation was due to a bomb threat. The yesheeva World reported that Lakewood Police and the Ocean County Sheriff's Office, with K-nine units, were on the scene. No all-clear had been reported in the coverage reviewed."
+    },
+    {
+      "num": 7,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "07-weather.mp3",
+      "duration": 46.75,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near fifty-three. South wind around five miles per hour. Tonight: Mostly cloudy, with a low around forty-one. South wind around five miles per hour. On Thursday, mostly cloudy, high near fifty-eight. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, light rain likely, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, mostly cloudy, low around forty-one. On Sunday, light rain, high near fifty-three. Sunday Night, light rain, low around thirty-seven. On Monday, light rain likely, high near forty-six.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "61F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "48F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Saturday",
+          "temp": "56F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "53F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "37F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "46F",
+          "short": "Light Rain Likely"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "08-signoff.mp3",
+      "duration": 2.64,
+      "text": "That's the latest from SBR News."
+    }
+  ]
+}
