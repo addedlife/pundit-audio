@@ -132,6 +132,13 @@
    "mode": "night",
    "label": "Night",
    "front": "2026-11-30-night/front.html"
+  },
+  {
+   "slug": "2026-12-01-night",
+   "date": "2026-12-01",
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-12-01-night/front.html"
   }
  ]
 }
