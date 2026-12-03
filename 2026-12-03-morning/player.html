@@ -83,7 +83,7 @@ button.ctrl:active{opacity:.75;transform:scale(.98)}
 const TRACKS = [{"num": 1, "id": "intro", "section": "SBR News", "title": "This ... is SBR News (Morning Brief)", "file": "01-intro.mp3", "duration": 5.59, "clock_intro": "after", "src": "01-intro.mp3"}, {"num": 2, "id": "story-01", "section": "Top Stories", "title": "Russia Steps Up Strikes on Ukraine’s Cities; Kyiv Mall Hit on Third Day of Daylight Attacks", "file": "02-story-01.mp3", "duration": 43.75, "src": "02-story-01.mp3"}, {"num": 3, "id": "story-02", "section": "Top Stories", "title": "Nvidia’s Top Lawyer Contradicted Huang, Lawmakers Say, as CEO Faces Public Senate Hearing Today", "file": "03-story-02.mp3", "duration": 54.89, "src": "03-story-02.mp3"}, {"num": 4, "id": "story-03", "section": "Top Stories", "title": "Justices Weigh Right to Own AR-15s; Barrett and Roberts Seen as Swing Votes", "file": "04-story-03.mp3", "duration": 38.57, "src": "04-story-03.mp3"}, {"num": 5, "id": "story-04", "section": "Top Stories", "title": "Russian Experts Help Iran Build ICBM Parts That Could Reach U.S. and Europe", "file": "05-story-04.mp3", "duration": 33.05, "src": "05-story-04.mp3"}, {"num": 6, "id": "story-05", "section": "Israel", "title": "Ra’am’s Abbas Says Eisenkot Government Still Close Despite Bennett’s Balk", "file": "06-story-05.mp3", "duration": 39.62, "src": "06-story-05.mp3"}, {"num": 7, "id": "story-06", "section": "Israel", "title": "Pope Leo Condemns Settler Attacks on West Bank Churches", "file": "07-story-06.mp3", "duration": 33.41, "src": "07-story-06.mp3"}, {"num": 8, "id": "story-07", "section": "Chareidi World", "title": "UTJ–Yashar Draft Formula Awaits Gedolei Yisrael as Rav Nadel Reportedly Pulls Back", "file": "08-story-07.mp3", "duration": 62.59, "src": "08-story-07.mp3"}, {"num": 9, "id": "story-08", "section": "Tech", "title": "Musk: ‘Upgrade Your Cryptography’ After NSA Warning on AI Advances", "file": "09-story-08.mp3", "duration": 31.06, "src": "09-story-08.mp3"}, {"num": 10, "id": "story-09", "section": "Other Notable", "title": "IRGC Says Tanker Hit Mine in Hormuz, Claims U.S. Drone Downed; Not Confirmed", "file": "10-story-09.mp3", "duration": 27.91, "src": "10-story-09.mp3"}, {"num": 11, "id": "weather", "section": "Weather", "title": "South Bend, IN Forecast & 5-Day Outlook", "file": "11-weather.mp3", "duration": 42.58, "src": "11-weather.mp3"}, {"num": 12, "id": "signoff", "section": "SBR News", "title": "That's the latest from SBR News", "file": "12-signoff.mp3", "duration": 2.78, "src": "12-signoff.mp3"}];
 const CLOCK_ABS = "https://addedlife.github.io/pundit-audio/clock/";
 const CLOCK_BASE = false ? CLOCK_ABS : (location.protocol === 'file:' ? CLOCK_ABS : '../clock/');
-const CLOCK_VER = '2026-12-03-fable';
+const CLOCK_VER = '2026-12-03-natural';
 const TIME_CHECK_EVERY = 3;
 const SILENT_WAV = 'data:audio/wav;base64,UklGRmQBAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==';
 
@@ -102,8 +102,9 @@ const spdEl = document.getElementById('spd');
 let idx = 0, rate = 1.0, playing = false;
 let phase = 'track'; // 'track' | 'intro-clock' | 'timecheck' | 'outro-clock'
 function applyAuRate(){
-  const _t1x = phase === 'intro-clock' || phase === 'outro-clock' || phase === 'timecheck' || (phase === 'track' && TRACKS[idx] && (TRACKS[idx].id === 'intro' || TRACKS[idx].id === 'signoff'));
-  const r = (phase === 'sleep' || phase === 'sleep-done' || _t1x) ? 1 : rate; // intros/outros/clock always true 1x
+  // Clock, station line, stories and signoff all use the same baked-in news speed,
+  // so they follow the listener's rate together. Only sleep music stays at true 1x.
+  const r = (phase === 'sleep' || phase === 'sleep-done') ? 1 : rate;
   try { au.defaultPlaybackRate = r; } catch (e) {}
   try { if (Math.abs((au.playbackRate || 0) - r) > 0.001) au.playbackRate = r; } catch (e) {}
 }
@@ -168,7 +169,17 @@ function timeKeys(d){
   const spokenCore = (pr.key === 'noon' || pr.key === 'midnight') ? ("twelve o'clock " + pr.spoken) : (hourW + ' ' + minW + ' ' + pr.spoken);
   const spoken = "It's " + spokenCore;
   const label = spokenCore;
-  return { key: hKey + '_' + mKey + '_' + pr.key, hKey, mKey, ampm, periodKey: pr.key, spoken, label, nextMKey: 'm-' + String((m + 1) % 60).padStart(2, '0') };
+  const suffix = String(h12).padStart(2, '0') + '-' + String(m).padStart(2, '0') + '-' + pr.key;
+  const openKey = 'open-' + suffix;
+  const tKey = 't-' + suffix;
+  const nextDate = new Date(d.getTime());
+  nextDate.setMinutes(m + 1);
+  const nh24 = nextDate.getHours();
+  const nm = nextDate.getMinutes();
+  const n12 = (nh24 % 12) || 12;
+  const npr = periodInfo(nh24, nm);
+  const nextSuffix = String(n12).padStart(2, '0') + '-' + String(nm).padStart(2, '0') + '-' + npr.key;
+  return { key: hKey + '_' + mKey + '_' + pr.key, hKey, mKey, ampm, periodKey: pr.key, spoken, label, openKey, tKey, nextOpenKey: 'open-' + nextSuffix, nextTKey: 't-' + nextSuffix };
 }
 
 async function fetchClipBuffer(name){
@@ -255,15 +266,17 @@ function encodeWav(parts, gapsSec, sr){
 async function buildClockBlob(kind, d){
   const tk = timeKeys(d || new Date());
   let seq, gaps;
+  // Intro is one utterance (station line + time) so it has the same pace as a story.
+  // Time checks and the closer use the matching full time sentence.
   if (kind === 'intro') {
-    seq = ['sbr-intro', 'its-' + tk.hKey, tk.mKey, tk.periodKey];
-    gaps = [0.22, 0.02, 0.03];
+    seq = [tk.openKey];
+    gaps = [];
   } else if (kind === 'outro') {
-    seq = ['its-' + tk.hKey, tk.mKey, tk.periodKey, 'sbr-intro'];
-    gaps = [0.02, 0.03, 0.45];
+    seq = [tk.tKey, 'sbr-intro'];
+    gaps = [0.20];
   } else {
-    seq = ['its-' + tk.hKey, tk.mKey, tk.periodKey];
-    gaps = [0.02, 0.03];
+    seq = [tk.tKey];
+    gaps = [];
   }
   const bufs = await Promise.all(seq.map(fetchClipBuffer));
   const sr = bufs[0].sampleRate;
@@ -275,7 +288,7 @@ async function buildClockBlob(kind, d){
 function prewarmMinute(){
   if (!liveClock || !AC) return;
   const tk = timeKeys(new Date());
-  ['sbr-intro', 'its-' + tk.hKey, 'morning', 'afternoon', 'evening', 'night', 'noon', 'midnight', tk.hKey, tk.mKey, tk.nextMKey, tk.periodKey].forEach(k => {
+  [tk.openKey, tk.tKey, tk.nextOpenKey, tk.nextTKey, 'sbr-intro'].forEach(k => {
     fetchClipBuffer(k).catch(() => {});
   });
 }
