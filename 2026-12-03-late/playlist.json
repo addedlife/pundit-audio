@@ -6,7 +6,7 @@
   "label": "Late Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 310.28,
+  "total_duration": 439.76,
   "tracks": [
     {
       "num": 1,
@@ -57,36 +57,72 @@
     {
       "num": 6,
       "id": "story-05",
-      "section": "Israel",
-      "title": "Eisenkot Faces Sunday Deadline on Government, Can Seek Two-Week Extension",
+      "section": "Top Stories",
+      "title": "Duffy: Misconfigured Contractor Router Caused Air Traffic Network Disruption",
       "file": "06-story-05.mp3",
-      "duration": 33.0,
-      "text": "Gadi Ayzenkot, who announced Tuesday that he had coalition agreements with every member of his broad bloc, was making a last-minute push for a deal with United Toerah Judaism before presenting a government to replace caretaker Prime Minister Netanyahu, AFP reported. He has until Sunday, December sixth, and can request a two-week extension. Israel's Channel twelve said he was expected to announce Wednesday or Thursday that he had formed a government. Ayzenkot's bloc can also count on Ra'am lawmakers, though the Arab party's direct participation in the government is still under negotiation."
+      "duration": 35.54,
+      "text": "Transportation Secretary Sean Duffy told Congress on Wednesday that the Federal Aviation Administration needs sharper oversight of its contractors after a technology failure disrupted air travel across the United States last month, the Associated Press reported. Duffy told a Senate aviation subcommittee that a router being installed by contractor L3Harris at a remote site in El Dorado, Arkansas, was misconfigured, creating a \"loop of data\" that overwhelmed the air traffic control network. L3Harris owns and operates the network, and Duffy said its technicians there were not adequately equipped to monitor for problems."
     },
     {
       "num": 7,
       "id": "story-06",
-      "section": "Chareidi World",
-      "title": "Kan: UTJ Sees Draft 'Breakthrough' but No Deal by Deadline; Basic Law Idea Goes to Gedolim Thursday",
+      "section": "Israel",
+      "title": "Eisenkot Faces Sunday Deadline on Government, Can Seek Two-Week Extension",
       "file": "07-story-06.mp3",
-      "duration": 50.98,
-      "text": "A ha-ray-dee source familiar with the Yahshar and United Toerah Judaism talks told Kan eleven the sides reached a breakthrough on the draft law but that it would not be possible to finalize an agreement within Ayzenkot's timeframe, Israel National News reported early Thursday. A senior U T J official told Kan there are \"sharp gaps\" and it is unclear how the deal gets past the rabbonim, but \"too many senior people on our side are locked on this happening for it to fail.\" Channel thirteen reported the principles document shown Tuesday night in B'nay Brak to Rahv Duv Lando and Rahv Moshe Hillel Hirsch said there is no legal approval for a law that would immediately halt arrests of draft evaders. Matzahv reported that U T J representatives are expected to bring a proposal to anchor the arrangement in Basic Law: The Military to the gedolei Yissroel on Thursday, though the High Court and a sixty-one seat majority remain hurdles."
+      "duration": 33.0,
+      "text": "Gadi Ayzenkot, who announced Tuesday that he had coalition agreements with every member of his broad bloc, was making a last-minute push for a deal with United Toerah Judaism before presenting a government to replace caretaker Prime Minister Netanyahu, AFP reported. He has until Sunday, December sixth, and can request a two-week extension. Israel's Channel twelve said he was expected to announce Wednesday or Thursday that he had formed a government. Ayzenkot's bloc can also count on Ra'am lawmakers, though the Arab party's direct participation in the government is still under negotiation."
     },
     {
       "num": 8,
       "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Kan: UTJ Sees Draft 'Breakthrough' but No Deal by Deadline; Basic Law Idea Goes to Gedolim Thursday",
+      "file": "08-story-07.mp3",
+      "duration": 50.98,
+      "text": "A ha-ray-dee source familiar with the Yahshar and United Toerah Judaism talks told Kan eleven the sides reached a breakthrough on the draft law but that it would not be possible to finalize an agreement within Ayzenkot's timeframe, Israel National News reported early Thursday. A senior U T J official told Kan there are \"sharp gaps\" and it is unclear how the deal gets past the rabbonim, but \"too many senior people on our side are locked on this happening for it to fail.\" Channel thirteen reported the principles document shown Tuesday night in B'nay Brak to Rahv Duv Lando and Rahv Moshe Hillel Hirsch said there is no legal approval for a law that would immediately halt arrests of draft evaders. Matzahv reported that U T J representatives are expected to bring a proposal to anchor the arrangement in Basic Law: The Military to the gedolei Yissroel on Thursday, though the High Court and a sixty-one seat majority remain hurdles."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
       "section": "Other Notable",
       "title": "Iranian Navy Says Two Tankers Hit Mines in Strait of Hormuz; Not Independently Confirmed",
-      "file": "08-story-07.mp3",
+      "file": "09-story-08.mp3",
       "duration": 28.73,
       "text": "Elsewhere, the Iranian navy said Wednesday that two oil tankers hit naval mines in the Strait of Hormuz on Tuesday night, causing explosions and severe fires, state broadcaster IRIB reported, according to Xinhua. The IRGC Navy said one struck a mine near Oman's port of Khasab and the other in the eastern part of the strait. The claim is Iranian and was not independently confirmed in the sources reviewed. Iran's military had made similar unverified claims about mined tankers in earlier days."
     },
     {
-      "num": 9,
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "California Storm Kills at Least Three, Floods Tijuana Border Crossing",
+      "file": "10-story-09.mp3",
+      "duration": 36.98,
+      "text": "A massive storm that drenched Southern California and then battered Tijuana, Mexico, killed at least three people and left mud-covered roads, stranded cars and residents in temporary shelters, the Associated Press reported. The storm dumped more rain in a day than some Los Angeles-area cities see in a month. In Ventura County, firefighters found a man who had died inside a submerged car, and one person swept away from a home is missing and presumed dead. In Tijuana one person died and two are missing, and a major U S-Mexico crossing near San Diego was briefly shut. The system then moved into Arizona, where flood surges prompted evacuations in Yavapai County."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Other Notable",
+      "title": "Gaza Storm Floods More Than 20,000 Displacement Tents",
+      "file": "11-story-10.mp3",
+      "duration": 22.3,
+      "text": "More than twenty thousand tents sheltering displaced Palestinians across the Gaza Strip have been flooded or damaged by a storm, according to a Wednesday statement from Gaza's government media office, reported by Xinhua. The office said the storm affected more than one.five million displaced people. The statement is from the Hamas-run government media office and the figures were not independently verified in the sources reviewed."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "November Shatters Heat Record, Hitting Level Models Expected in the 2030s",
+      "file": "12-story-11.mp3",
+      "duration": 34.66,
+      "text": "Earth's average temperature for November spiked so far above normal that it not only shattered a record but reached a level many climate models did not expect for seven or eight more years, according to data from the European climate service Copernicus published Wednesday, the Associated Press reported. The world averaged more than two.five degrees Celsius (three.sixty-nine degrees Fahrenheit) above pre-industrial temperatures last month, past the Paris Agreement's one.five degree goal and its secondary \"well below two degrees\" limit. Brown University climate scientist Kim Cobb called crossing the threshold, even for one month, shocking."
+    },
+    {
+      "num": 13,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "09-weather.mp3",
+      "file": "13-weather.mp3",
       "duration": 41.21,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Mostly cloudy, with a low around forty-one. South wind five to ten miles per hour. Thursday: Mostly cloudy, with a high near fifty-eight. Southwest wind five to ten miles per hour. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, a chance of light rain, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, cloudy, low around forty-four. On Sunday, light rain, high near fifty-four. Sunday Night, light rain, low around thirty-eight. On Monday, a chance of light rain, high near forty-five. Monday Night, a slight chance of light rain then mostly cloudy, low around twenty-nine.",
       "periods": [
@@ -148,11 +184,11 @@
       ]
     },
     {
-      "num": 10,
+      "num": 14,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "10-signoff.mp3",
+      "file": "14-signoff.mp3",
       "duration": 2.78,
       "text": "That's the latest from S B R News."
     }
