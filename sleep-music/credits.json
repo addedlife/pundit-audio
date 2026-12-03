@@ -155,17 +155,6 @@
  },
  {
   "list": "lively",
-  "title": "Bach — Brandenburg Concerto No. 5, I. Allegro",
-  "performer": "Advent Chamber Orchestra",
-  "file": "lively/03-brandenburg5-i.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Bach_-_Brandenburg_Concerto_5_-_1._Allegro.ogg",
-  "license": "CC BY-SA 2.0 (EFF Open Audio License)",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Advent Chamber Orchestra / Pandora Music",
-  "duration": 601.6
- },
- {
-  "list": "lively",
   "title": "Bach — Brandenburg Concerto No. 5, III. Allegro",
   "performer": "Advent Chamber Orchestra",
   "file": "lively/04-brandenburg5-iii.mp3",
@@ -185,61 +174,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "credit": "Advent Chamber Orchestra / Pandora Music",
   "duration": 338.9
- },
- {
-  "list": "lively",
-  "title": "Bach — Keyboard Concerto in D minor, BWV 1052, I. Allegro",
-  "performer": "Johannes Volker Schmidt, piano; Fulda Symphonic Orchestra",
-  "file": "lively/06-bwv1052-i.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Klavierkonzert_d-moll_-_1._Allegro.ogg",
-  "license": "EFF Open Audio License",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Fulda Symphonic Orchestra",
-  "duration": 463.4
- },
- {
-  "list": "lively",
-  "title": "Bach — Keyboard Concerto in D minor, BWV 1052, III. Allegro",
-  "performer": "Johannes Volker Schmidt, piano; Fulda Symphonic Orchestra",
-  "file": "lively/07-bwv1052-iii.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Klavierkonzert_d-moll_-_3._Allegro.ogg",
-  "license": "EFF Open Audio License",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Fulda Symphonic Orchestra",
-  "duration": 482.5
- },
- {
-  "list": "lively",
-  "title": "Bach — Concerto for Two Violins, BWV 1043, I. Vivace",
-  "performer": "Advent Chamber Orchestra; David Parry & Roxana Pavel Goldstein",
-  "file": "lively/08-bach-2violins-i.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Concerto_for_Two_Violins_in_D_minor_-_1._Vivace.ogg",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Advent Chamber Orchestra / Pandora Music",
-  "duration": 232.1
- },
- {
-  "list": "lively",
-  "title": "Bach — Concerto for Two Violins, BWV 1043, III. Allegro",
-  "performer": "Advent Chamber Orchestra; David Parry & Roxana Pavel Goldstein",
-  "file": "lively/09-bach-2violins-iii.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Concerto_for_Two_Violins_in_D_minor_-_3._Allegro.ogg",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Advent Chamber Orchestra / Pandora Music",
-  "duration": 292.2
- },
- {
-  "list": "lively",
-  "title": "Bach — Preludio, Partita No. 3 in E, BWV 1006",
-  "performer": "Gordon Rowland, guitar transcription (via Musopen)",
-  "file": "lively/10-bach-preludio-bwv1006.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_partita_no._3_in_e_major,_bwv_1006_-_1._preludio.ogg",
-  "license": "Public domain",
-  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "credit": "Musopen",
-  "duration": 266.0
  },
  {
   "list": "lively",
@@ -309,17 +243,6 @@
  },
  {
   "list": "lively",
-  "title": "Handel — Alla Hornpipe, Water Music",
-  "performer": "US Marine Band Chamber Orchestra",
-  "file": "lively/17-handel-hornpipe.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Handel's_Water_Music_-_12._Alla_hornpipe_-_Chamber_Orchestra_-_United_States_Marine_Band.opus",
-  "license": "Public domain (US Government work)",
-  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "credit": "United States Marine Band",
-  "duration": 231.7
- },
- {
-  "list": "lively",
   "title": "Handel — Arrival of the Queen of Sheba",
   "performer": "Advent Chamber Orchestra",
   "file": "lively/18-handel-queen-of-sheba.mp3",
@@ -328,28 +251,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "credit": "Advent Chamber Orchestra / Pandora Music",
   "duration": 203.5
- },
- {
-  "list": "lively",
-  "title": "Handel — Concerto Grosso in D minor, Op. 3 No. 5, HWV 316",
-  "performer": "The London Baroque Orchestra, Alexander Hamilton (via Musopen)",
-  "file": "lively/19-handel-cg-hwv316.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Concerto_Grosso_in_D_minor_HWV_316.mp3",
-  "license": "Public domain mark (owner-released)",
-  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "credit": "The London Baroque Orchestra / Musopen",
-  "duration": 598.8
- },
- {
-  "list": "lively",
-  "title": "Corelli — Concerto Grosso, Op. 6 No. 4, I",
-  "performer": "Advent Chamber Orchestra",
-  "file": "lively/20-corelli-op6-4.mp3",
-  "source": "https://commons.wikimedia.org/wiki/File:Corelli_-_Concerto_Grosso_Op._6_No._4_-_1._Adagio_-_Allegro.ogg",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Advent Chamber Orchestra",
-  "duration": 208.1
  },
  {
   "list": "calm",
@@ -463,17 +364,6 @@
  },
  {
   "list": "lively",
-  "title": "Vivaldi — Summer, I. Allegro non molto",
-  "performer": "John Harrison, violin",
-  "file": "lively/22-vivaldi-summer-i.mp3",
-  "source": "https://commons.wikimedia.org/wiki/Vivaldi_-_Four_Seasons_2_Summer_mvt_1_Allegro_non_molto_-_John_Harrison_violin.oga",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "credit": "John Harrison",
-  "duration": 305.1
- },
- {
-  "list": "lively",
   "title": "Vivaldi — L'estro armonico No. 8, RV 522, I. Allegro",
   "performer": "Jacques Israelievitch & Roxana Pavel Goldstein, violins; Advent Chamber Orchestra",
   "file": "lively/23-vivaldi-l-estro-8-i.mp3",
@@ -493,17 +383,6 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "credit": "Advent Chamber Orchestra / Al Goldstein collection",
   "duration": 192.7
- },
- {
-  "list": "lively",
-  "title": "Vivaldi — L'estro armonico No. 11, RV 565, I. Allegro",
-  "performer": "David Parry & Roxana Pavel Goldstein, violins; Advent Chamber Orchestra",
-  "file": "lively/25-vivaldi-l-estro-11-i.mp3",
-  "source": "https://commons.wikimedia.org/wiki/Antonio_Vivaldi_-_Concerto_for_Two_Violins_in_D_minor_Op._3_No._11_-_1._Allegro_-_Adagio_e_spiccato_-_Allegro.ogg",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Advent Chamber Orchestra / Al Goldstein collection",
-  "duration": 239.8
  },
  {
   "list": "lively",
@@ -529,28 +408,6 @@
  },
  {
   "list": "lively",
-  "title": "Vivaldi — Cello Concerto in G, RV 413, I. Allegro",
-  "performer": "Stephen Balderston, cello; Advent Chamber Orchestra",
-  "file": "lively/28-vivaldi-cello-i.mp3",
-  "source": "https://commons.wikimedia.org/wiki/Vivaldi_-_Cello_Concerto_Gmaj_-_1._Allegro.ogg",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Advent Chamber Orchestra / Al Goldstein collection",
-  "duration": 199.5
- },
- {
-  "list": "lively",
-  "title": "Vivaldi — Cello Concerto in G, RV 413, III. Allegro",
-  "performer": "Stephen Balderston, cello; Advent Chamber Orchestra",
-  "file": "lively/29-vivaldi-cello-iii.mp3",
-  "source": "https://commons.wikimedia.org/wiki/Vivaldi_-_Cello_Concerto_Gmaj_-_3._Allegro.ogg",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "credit": "Advent Chamber Orchestra / Al Goldstein collection",
-  "duration": 162.9
- },
- {
-  "list": "lively",
   "title": "Vivaldi — Bassoon Concerto in A minor, RV 498, I. Allegro",
   "performer": "The Modena Chamber Orchestra (via Musopen)",
   "file": "lively/30-vivaldi-bassoon-i.mp3",
@@ -559,17 +416,6 @@
   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
   "credit": "The Modena Chamber Orchestra / Musopen",
   "duration": 278.8
- },
- {
-  "list": "lively",
-  "title": "Vivaldi — Bassoon Concerto in A minor, RV 498, III. Allegro",
-  "performer": "The Modena Chamber Orchestra (via Musopen)",
-  "file": "lively/31-vivaldi-bassoon-iii.mp3",
-  "source": "https://commons.wikimedia.org/wiki/The_Modena_Chamber_Orchestra_-_Vivaldi's_Bassoon_Concerto_in_A_minor,_RV_498_-_III._Allegro.ogg",
-  "license": "Public domain (dedicated by the performers via Musopen)",
-  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "credit": "The Modena Chamber Orchestra / Musopen",
-  "duration": 190.6
  },
  {
   "list": "lively",
@@ -595,35 +441,167 @@
  },
  {
   "list": "lively",
-  "title": "Vivaldi — Concerto in C, RV 558, I. Allegro molto",
-  "performer": "The Modena Chamber Orchestra (via Musopen)",
-  "file": "lively/34-vivaldi-rv558-i.mp3",
-  "source": "https://commons.wikimedia.org/wiki/The_Modena_Chamber_Orchestra_-_Vivaldi's_Concerto_in_C_major,_RV_558_-_I._Allegro_molto.ogg",
-  "license": "Public domain (dedicated by the performers via Musopen)",
-  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "credit": "The Modena Chamber Orchestra / Musopen",
-  "duration": 337.2
+  "title": "Johann Strauss II — Thunder and Lightning Polka, Op. 324",
+  "performer": "Chiayi Symphony Orchestra, Paul Tien-Chi Lin",
+  "file": "lively/45-strauss-thunder.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_-_Thunder_and_Lightning_Polka_Op.324.ogg",
+  "license": "CC BY (performance, YouTube CC license); composition public domain",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "Chiayi Symphony Orchestra, conducted by Paul Tien-Chi Lin (YouTube CC-BY recording, 26 April 2019)",
+  "duration": 190.1
  },
  {
   "list": "lively",
-  "title": "Vivaldi — Mandolin Concerto in C, RV 425",
-  "performer": "The Milan Baroque Soloists (via Musopen)",
-  "file": "lively/35-vivaldi-mandolin-rv425.mp3",
-  "source": "https://commons.wikimedia.org/wiki/Antonio_Vivaldi,_Mandolin_Concerto_in_C_major,_RV_425.ogg",
-  "license": "Public domain (dedicated by the performers via Musopen)",
+  "title": "Rossini — William Tell Overture, finale (March of the Swiss Soldiers)",
+  "performer": "United States Marine Band, Col. Timothy Foley",
+  "file": "lively/37-rossini-william-tell-finale.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Gioachino_Rossini,_William_Tell_Overture_(military_band_version,_2000).ogg",
+  "license": "Public domain (US Government work)",
   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "credit": "The Milan Baroque Soloists / Musopen",
-  "duration": 503.0
+  "credit": "United States Marine Band (transcription by Wenzel Sedlak). Finale cut from 7:30 as documented on the Commons file page.",
+  "duration": 212.2
  },
  {
   "list": "lively",
-  "title": "Vivaldi — Flute Concerto in A minor, RV 440, I. Allegro non troppo (accordion orchestra)",
-  "performer": "Paul De Bra, accordion orchestra",
-  "file": "lively/36-vivaldi-flute-rv440-i.mp3",
-  "source": "https://commons.wikimedia.org/wiki/Paul_De_Bra_-_Vivaldi's_Flute_Concerto_in_A_minor,_RV_440_-_I._Allegro_non_troppo_(Accordion_Orchestra).ogg",
+  "title": "Rimsky-Korsakov — Flight of the Bumblebee",
+  "performer": "United States Air Force Band of the Rockies, Concert Band",
+  "file": "lively/41-rimsky-bumblebee.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Flight_of_the_Bumblebee_-_Concert_Band_-_United_States_Air_Force_Band_of_the_Rockies.mp3",
+  "license": "Public domain (US Government work)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "United States Air Force Band of the Rockies (Hands Across the Sea, 2007). Concert-band transcription.",
+  "duration": 84.0
+ },
+ {
+  "list": "lively",
+  "title": "Offenbach — Galop infernal (Can-can), from Orpheus in the Underworld",
+  "performer": "Musopen (orchestral recording)",
+  "file": "lively/40-offenbach-cancan.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Offenbach_-_Orpheus_in_the_Underworld_-_Overture,_Can_Can_section.ogg",
+  "license": "Public domain (Musopen)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "Musopen orchestral recording of the final Can-can section of the overture",
+  "duration": 106.9
+ },
+ {
+  "list": "lively",
+  "title": "Bach — Toccata and Fugue in D minor, BWV 565 (brass band)",
+  "performer": "Illinois Brass Band",
+  "file": "lively/47-bach-toccata-illinois.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Illinois_Brass_Band_-_02_-_Bach_Toccata_and_Fugue_in_D_Minor.ogg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Illinois Brass Band (Free Music Archive, CC0)",
+  "duration": 254.4
+ },
+ {
+  "list": "lively",
+  "title": "Mozart — Overture to The Marriage of Figaro, K. 492",
+  "performer": "Musopen Symphony Orchestra",
+  "file": "lively/38-mozart-figaro.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Mozart,_The_Marriage_of_Figaro_(overture).ogg",
+  "license": "CC0 / public domain (Musopen Symphony Orchestra)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Musopen Symphony Orchestra / Musopen",
+  "duration": 240.0
+ },
+ {
+  "list": "lively",
+  "title": "Liszt — Hungarian Rhapsody No. 2, friska",
+  "performer": "United States Navy Band Concert Band",
+  "file": "lively/50-liszt-hungarian-rhapsody-2-friska.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Rhapsody_No_2.ogg",
+  "license": "Public domain (US Government work)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "U.S. Navy Band Concert Band (arrangement von Schmidt-Köthen). Friska only, cut from 4:40 of the full rhapsody, after the slower lassan.",
+  "duration": 265.3
+ },
+ {
+  "list": "lively",
+  "title": "Suppé — Light Cavalry Overture, galop",
+  "performer": "United States Marine Band",
+  "file": "lively/49-suppe-light-cavalry-galop.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Overture_to_Light_Cavalry_-_U.S._Marine_Band.ogg",
+  "license": "Public domain (US Government work)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "United States Marine Band. Galop excerpted from the end of the full overture (from 5:38), where the famous cavalry galop begins.",
+  "duration": 81.1
+ },
+ {
+  "list": "lively",
+  "title": "Brahms — Hungarian Dance No. 5 in G minor",
+  "performer": "Fulda Symphonic Orchestra, Simon Schindler",
+  "file": "lively/39-brahms-hungarian-dance-5.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_Ungarischer_Tanz_5_g-moll.ogg",
+  "license": "EFF Open Audio License",
+  "license_url": "https://www.eff.org/issues/open-audio-license",
+  "credit": "Fulda Symphonic Orchestra, conducted by Simon Schindler (recorded 9 April 2000, Fürstensaal des Stadtschlosses Fulda)",
+  "duration": 227.8
+ },
+ {
+  "list": "lively",
+  "title": "Johann Strauss I — Radetzky March",
+  "performer": "United States Marine Band",
+  "file": "lively/51-strauss-radetzky.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:STRAUSS_Radetzky_March_-_%22The_President%27s_Own%22_U.S._Marine_Band.opus",
+  "license": "Public domain (US Government work)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "“The President's Own” United States Marine Band",
+  "duration": 155.3
+ },
+ {
+  "list": "lively",
+  "title": "Mendelssohn — Symphony No. 4 “Italian,” IV. Saltarello (Presto)",
+  "performer": "Musopen Symphony Orchestra",
+  "file": "lively/44-mendelssohn-italian-iv.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Mendelssohn,_Symphony_No._4_in_A_Major,_Op._90_'Italian'_-_IV._Saltarello_(Presto).ogg",
+  "license": "CC0 / public domain (Musopen Symphony Orchestra)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Musopen Symphony Orchestra / Musopen",
+  "duration": 367.6
+ },
+ {
+  "list": "lively",
+  "title": "Wagner — Ride of the Valkyries, from Die Walküre",
+  "performer": "Philip Milman (conductor)",
+  "file": "lively/48-wagner-valkyries.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Ride_of_the_Valkyries.ogg",
+  "license": "CC BY (YouTube CC license)",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "Conducted by Philip Milman (pmmusic.pro), 2022. Funded by Ludwig and Schlatt. Composition by Richard Wagner is public domain.",
+  "duration": 139.7
+ },
+ {
+  "list": "lively",
+  "title": "Widor — Toccata, from Organ Symphony No. 5",
+  "performer": "Norbert Schenk, organ",
+  "file": "lively/46-widor-toccata.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Widor,_Orgelsinfonie_Nr._5_f-moll,_Toccata,_Norbert_Schenk.mp3",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "credit": "Paul De Bra",
-  "duration": 226.0
+  "credit": "Norbert Schenk, organ, Evangelische Kirche Wetzlar-Steindorf, 2017 (permission ticket 2020041810006148)",
+  "duration": 313.3
+ },
+ {
+  "list": "lively",
+  "title": "Beethoven — Symphony No. 5 in C minor, I. Allegro con brio",
+  "performer": "Fulda Symphonic Orchestra, Simon Schindler",
+  "file": "lively/42-beethoven-5-i.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg",
+  "license": "EFF Open Audio License",
+  "license_url": "https://www.eff.org/issues/open-audio-license",
+  "credit": "Fulda Symphonic Orchestra, conducted by Simon Schindler (recorded 10 March 2002, Grosser Saal der Orangerie, Fulda)",
+  "duration": 436.1
+ },
+ {
+  "list": "lively",
+  "title": "Beethoven — Symphony No. 5 in C minor, IV. Allegro",
+  "performer": "Fulda Symphonic Orchestra, Simon Schindler",
+  "file": "lively/43-beethoven-5-iv.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_4._Allegro.ogg",
+  "license": "EFF Open Audio License",
+  "license_url": "https://www.eff.org/issues/open-audio-license",
+  "credit": "Fulda Symphonic Orchestra, conducted by Simon Schindler (recorded 10 March 2002, Grosser Saal der Orangerie, Fulda). This performance includes the attacca from the third movement, which is the usual way the finale is played.",
+  "duration": 652.9
  }
 ]

@@ -1,7 +1,6 @@
 {
  "order": [
   "calm/02-bach-air.mp3",
-  "lively/31-vivaldi-bassoon-iii.mp3",
   "calm/11-satie-gymnopedie-1.mp3",
   "lively/18-handel-queen-of-sheba.mp3",
   "calm/17-vivaldi-cello-largo.mp3",
@@ -14,20 +13,13 @@
   "calm/03-bach-largo-bwv1056.mp3",
   "calm/18-vivaldi-bassoon-larghetto.mp3",
   "calm/19-vivaldi-2mandolins-andante.mp3",
-  "lively/28-vivaldi-cello-i.mp3",
   "lively/12-vivaldi-summer-iii.mp3",
   "calm/23-vivaldi-autumn-ii-accordion.mp3",
-  "lively/22-vivaldi-summer-i.mp3",
-  "lively/36-vivaldi-flute-rv440-i.mp3",
   "calm/24-vivaldi-spring-ii-accordion.mp3",
   "lively/30-vivaldi-bassoon-i.mp3",
-  "lively/29-vivaldi-cello-iii.mp3",
   "calm/21-vivaldi-rv558-andante.mp3",
   "lively/05-brandenburg6-iii.mp3",
-  "lively/09-bach-2violins-iii.mp3",
-  "lively/17-handel-hornpipe.mp3",
   "calm/20-vivaldi-2oboes-largo.mp3",
-  "lively/06-bwv1052-i.mp3",
   "lively/02-brandenburg3-iii.mp3",
   "lively/01-brandenburg3-i.mp3",
   "calm/01-pachelbel-canon.mp3",
@@ -41,22 +33,28 @@
   "calm/15-saint-saens-swan.mp3",
   "calm/10-handel-pifa.mp3",
   "calm/09-bach-christmas-oratorio-sinfonia.mp3",
-  "lively/35-vivaldi-mandolin-rv425.mp3",
   "lively/23-vivaldi-l-estro-8-i.mp3",
   "calm/06-vivaldi-rv93-largo.mp3",
-  "lively/10-bach-preludio-bwv1006.mp3",
-  "lively/34-vivaldi-rv558-i.mp3",
   "calm/12-mozart-clarinet-adagio.mp3",
   "lively/24-vivaldi-l-estro-8-iii.mp3",
   "lively/33-vivaldi-2mandolins-iii.mp3",
   "lively/26-vivaldi-l-estro-10-i.mp3",
-  "lively/19-handel-cg-hwv316.mp3",
-  "lively/20-corelli-op6-4.mp3",
-  "lively/07-bwv1052-iii.mp3",
-  "lively/08-bach-2violins-i.mp3",
-  "lively/25-vivaldi-l-estro-11-i.mp3",
   "lively/16-vivaldi-winter-iii.mp3",
-  "lively/03-brandenburg5-i.mp3"
+  "lively/37-rossini-william-tell-finale.mp3",
+  "lively/38-mozart-figaro.mp3",
+  "lively/39-brahms-hungarian-dance-5.mp3",
+  "lively/40-offenbach-cancan.mp3",
+  "lively/41-rimsky-bumblebee.mp3",
+  "lively/42-beethoven-5-i.mp3",
+  "lively/43-beethoven-5-iv.mp3",
+  "lively/44-mendelssohn-italian-iv.mp3",
+  "lively/45-strauss-thunder.mp3",
+  "lively/46-widor-toccata.mp3",
+  "lively/47-bach-toccata-illinois.mp3",
+  "lively/48-wagner-valkyries.mp3",
+  "lively/49-suppe-light-cavalry-galop.mp3",
+  "lively/50-liszt-hungarian-rhapsody-2-friska.mp3",
+  "lively/51-strauss-radetzky.mp3"
  ],
  "tracks": {
   "calm/02-bach-air.mp3": {
@@ -70,16 +68,6 @@
    "term_no": 1,
    "etym": "From Greek melōidia, “singing, chanting,” from melos, “musical phrase,” + ōidē, “song.”",
    "etym_src": "https://en.wiktionary.org/wiki/melody#English"
-  },
-  "lively/31-vivaldi-bassoon-iii.mp3": {
-   "composer": "Antonio Vivaldi (1678–1741)",
-   "work": "Bassoon Concerto in A minor, RV 498",
-   "movement": "III. Allegro (last movement)",
-   "year": "Not reliably dated",
-   "about": "This is the quick closing movement of the bassoon concerto. The Modena Chamber Orchestra plays it.",
-   "term": "Pitch",
-   "term_text": "Pitch is how high or low a note sounds. The bassoon plays at a lower pitch than the violins, so when it plays with them you can hear it underneath. Faster vibration gives a higher pitch.",
-   "term_no": 2
   },
   "calm/11-satie-gymnopedie-1.mp3": {
    "composer": "Erik Satie (1866–1925)",
@@ -225,18 +213,6 @@
    "etym": "Italian, the present participle of andare, “to go”: “going.”",
    "etym_src": "https://en.wiktionary.org/wiki/andante#Italian"
   },
-  "lively/28-vivaldi-cello-i.mp3": {
-   "composer": "Antonio Vivaldi (1678–1741)",
-   "work": "Cello Concerto in G major, RV 413",
-   "movement": "I. Allegro (first movement)",
-   "year": "Not reliably dated",
-   "about": "The cello is usually a supporting voice, but here it is the soloist. This is the opening movement. Stephen Balderston plays, with the Advent Chamber Orchestra.",
-   "term": "Allegro",
-   "term_text": "Allegro is Italian for “lively” or “cheerful,” and now means fast. This Allegro opens the concerto with quick, springing notes from the cello. It is the usual marking for a fast first movement.",
-   "term_no": 15,
-   "etym": "Italian allegro, from French allègre, from Latin alacer, “lively, cheerful.”",
-   "etym_src": "https://en.wiktionary.org/wiki/allegro#Italian"
-  },
   "lively/12-vivaldi-summer-iii.mp3": {
    "composer": "Antonio Vivaldi (1678–1741)",
    "work": "The Four Seasons: Summer, Concerto in G minor, Op. 8 No. 2, RV 315",
@@ -260,30 +236,6 @@
    "term_no": 17,
    "etym": "Italian molto, “much, very,” from Latin multus.",
    "etym_src": "https://en.wiktionary.org/wiki/molto#Italian"
-  },
-  "lively/22-vivaldi-summer-i.mp3": {
-   "composer": "Antonio Vivaldi (1678–1741)",
-   "work": "The Four Seasons: Summer, Concerto in G minor, Op. 8 No. 2, RV 315",
-   "movement": "I. Allegro non molto (first movement)",
-   "year": "Composed c. 1718–1723; published 1725",
-   "about": "Vivaldi labels the opening of Summer “languor caused by the heat.” Later the violin imitates the birds in the sonnet. John Harrison plays the violin in a live performance.",
-   "term": "Non molto",
-   "term_text": "“Non molto” means “not very.” Allegro non molto is “fast, but not very fast.” This movement starts heavy and slow-feeling, like the heat in the sonnet, before it picks up.",
-   "term_no": 18,
-   "etym": "Italian non, “not,” + molto, “much,” from Latin multus.",
-   "etym_src": "https://en.wiktionary.org/wiki/molto#Italian"
-  },
-  "lively/36-vivaldi-flute-rv440-i.mp3": {
-   "composer": "Antonio Vivaldi (1678–1741)",
-   "work": "Flute Concerto in A minor, RV 440",
-   "movement": "I. Allegro non troppo (first movement), arranged for accordion orchestra by Paul De Bra",
-   "year": "Not reliably dated",
-   "about": "Vivaldi wrote many concertos for flute. This is the first movement of one in A minor. Paul De Bra arranged this version for accordion orchestra.",
-   "term": "Non troppo",
-   "term_text": "“Non troppo” means “not too much.” Allegro non troppo is fast, but held back and not rushed. Here the tune moves briskly and evenly.",
-   "term_no": 19,
-   "etym": "Italian non, “not,” + troppo, “too much,” a cousin of French trop.",
-   "etym_src": "https://en.wiktionary.org/wiki/troppo#Italian"
   },
   "calm/24-vivaldi-spring-ii-accordion.mp3": {
    "composer": "Antonio Vivaldi (1678–1741)",
@@ -309,18 +261,6 @@
    "etym": "English wood + wind.",
    "etym_src": "https://en.wiktionary.org/wiki/woodwind#English"
   },
-  "lively/29-vivaldi-cello-iii.mp3": {
-   "composer": "Antonio Vivaldi (1678–1741)",
-   "work": "Cello Concerto in G major, RV 413",
-   "movement": "III. Allegro (last movement)",
-   "year": "Not reliably dated",
-   "about": "This is the quick closing movement of the cello concerto. Stephen Balderston plays, with the Advent Chamber Orchestra.",
-   "term": "Register",
-   "term_text": "Register is the range of high or low notes an instrument plays in. The cello sits in a low register, so its tune sounds deep and warm next to the violins. Listen for the soloist under the orchestra’s violins.",
-   "term_no": 22,
-   "etym": "From Medieval Latin registrum, “list,” from Latin regerere, “to record.”",
-   "etym_src": "https://en.wiktionary.org/wiki/register#English"
-  },
   "calm/21-vivaldi-rv558-andante.mp3": {
    "composer": "Antonio Vivaldi (1678–1741)",
    "work": "Concerto in C major, RV 558",
@@ -345,30 +285,6 @@
    "etym": "Score comes from Old English scoru, “notch, tally,” from Old Norse skor.",
    "etym_src": "https://en.wiktionary.org/wiki/score#English"
   },
-  "lively/09-bach-2violins-iii.mp3": {
-   "composer": "Johann Sebastian Bach (1685–1750)",
-   "work": "Concerto for Two Violins in D minor, BWV 1043",
-   "movement": "III. Allegro (last movement)",
-   "year": "Composed around 1730",
-   "about": "This is the fast finale. The two soloists trade quick notes. Bach later arranged the concerto for two harpsichords.",
-   "term": "Minor key",
-   "term_text": "A key is the set of notes a piece is built on. A minor key usually sounds more serious or sorrowful than a major one. This concerto is in D minor, and even this fast finale sounds more intense than playful.",
-   "term_no": 25,
-   "etym": "Minor is Latin for “lesser.”",
-   "etym_src": "https://en.wiktionary.org/wiki/minor#English"
-  },
-  "lively/17-handel-hornpipe.mp3": {
-   "composer": "George Frideric Handel (1685–1759)",
-   "work": "Water Music, Suite No. 2 in D major, HWV 349",
-   "movement": "Alla Hornpipe",
-   "year": "Premiered 17 July 1717",
-   "about": "The Water Music was first played on the River Thames for King George I. This movement uses bold trumpets and horns with the strings. The Marine Chamber Orchestra of the United States Marine Band plays it.",
-   "term": "Triple time",
-   "term_text": "Triple time means the beat comes in groups of three: one-two-three, one-two-three. The Alla Hornpipe moves in threes, which gives it a stately, swaying step. Count along with the strings and trumpets.",
-   "term_no": 26,
-   "etym": "Triple comes from Latin triplus, “threefold”; it is the same word as treble.",
-   "etym_src": "https://en.wiktionary.org/wiki/triple#English"
-  },
   "calm/20-vivaldi-2oboes-largo.mp3": {
    "composer": "Antonio Vivaldi (1678–1741)",
    "work": "Concerto for Two Oboes in A minor, RV 536",
@@ -380,18 +296,6 @@
    "term_no": 27,
    "etym": "From Greek harmonia, “joint, agreement, concord of sounds,” from harmozō, “to fit together.”",
    "etym_src": "https://en.wiktionary.org/wiki/harmony#English"
-  },
-  "lively/06-bwv1052-i.mp3": {
-   "composer": "Johann Sebastian Bach (1685–1750)",
-   "work": "Keyboard Concerto in D minor, BWV 1052",
-   "movement": "I. Allegro (first movement)",
-   "year": "1730s",
-   "about": "Bach wrote his keyboard concertos in Leipzig, for concerts at a coffee house. He wrote this one for harpsichord; here Johannes Volker Schmidt plays it on piano with the Fulda Symphonic Orchestra, conducted by Simon Schindler.",
-   "term": "Unison",
-   "term_text": "Unison means everyone playing the same notes at the same time. This movement opens with the whole orchestra playing one strong theme in unison. Soon after, the piano starts running on its own.",
-   "term_no": 28,
-   "etym": "From Medieval Latin ūnisonus, “having the same sound.”",
-   "etym_src": "https://en.wiktionary.org/wiki/unison#English"
   },
   "lively/02-brandenburg3-iii.mp3": {
    "composer": "Johann Sebastian Bach (1685–1750)",
@@ -547,18 +451,6 @@
    "etym": "Italian sinfonia, from Greek sumphōnia; the same word as symphony.",
    "etym_src": "https://en.wiktionary.org/wiki/sinfonia#English"
   },
-  "lively/35-vivaldi-mandolin-rv425.mp3": {
-   "composer": "Antonio Vivaldi (1678–1741)",
-   "work": "Mandolin Concerto in C major, RV 425",
-   "movement": "Complete concerto (three movements)",
-   "year": "1725",
-   "about": "This recording is the whole concerto: fast, slow, fast. The mandolin plays over a small group of strings. The Milan Baroque Soloists play it.",
-   "term": "Baroque",
-   "term_text": "Baroque is the period of European music from about 1600 to 1750. Vivaldi, Bach, Handel and Corelli all wrote in it. Typical sounds are a steady bass line under busy, decorated melodies, as you hear here.",
-   "term_no": 42,
-   "etym": "From French baroque, which first meant a pearl of irregular shape, from Portuguese barroco.",
-   "etym_src": "https://en.wiktionary.org/wiki/baroque#English"
-  },
   "lively/23-vivaldi-l-estro-8-i.mp3": {
    "composer": "Antonio Vivaldi (1678–1741)",
    "work": "L’estro armonico, Op. 3 No. 8 in A minor for two violins, RV 522",
@@ -582,30 +474,6 @@
    "term_no": 44,
    "etym": "From French; to arrange comes from Old French arengier, “to put in a row.”",
    "etym_src": "https://en.wiktionary.org/wiki/arrange#English"
-  },
-  "lively/10-bach-preludio-bwv1006.mp3": {
-   "composer": "Johann Sebastian Bach (1685–1750)",
-   "work": "Violin Partita No. 3 in E major, BWV 1006",
-   "movement": "Preludio (first movement)",
-   "year": "1720",
-   "about": "Bach wrote the partita for solo violin. He later used this music as the opening sinfonia of his Cantata 29. Here it is played on guitar by Gordon Rowland.",
-   "term": "Transcription",
-   "term_text": "A transcription is a piece moved to a different instrument with the notes kept close to the original. Bach wrote this for a violin; here a guitar plays it, plucking the fast repeating notes that a violin would bow. The music is Bach’s, and only the instrument changes.",
-   "term_no": 45,
-   "etym": "From Latin trānscrībere, “to transcribe.”",
-   "etym_src": "https://en.wiktionary.org/wiki/transcription#English"
-  },
-  "lively/34-vivaldi-rv558-i.mp3": {
-   "composer": "Antonio Vivaldi (1678–1741)",
-   "work": "Concerto in C major, RV 558",
-   "movement": "I. Allegro molto (first movement)",
-   "year": "Not reliably dated",
-   "about": "This concerto is written for a mix of instruments: two flutes, two shawms, two violins, two mandolins, two theorbos and cello. This is its fast opening movement. The Modena Chamber Orchestra plays it.",
-   "term": "Chamber orchestra",
-   "term_text": "A chamber orchestra is a small orchestra, once suited to a room rather than a large hall. This recording is by the Modena Chamber Orchestra. The small size lets you hear individual instruments.",
-   "term_no": 46,
-   "etym": "Chamber comes from Latin camera, from Greek kamara, “vaulted chamber.”",
-   "etym_src": "https://en.wiktionary.org/wiki/chamber#English"
   },
   "calm/12-mozart-clarinet-adagio.mp3": {
    "composer": "Wolfgang Amadeus Mozart (1756–1791)",
@@ -655,66 +523,6 @@
    "etym": "From French quartette, from Italian quartetto.",
    "etym_src": "https://en.wiktionary.org/wiki/quartet#English"
   },
-  "lively/19-handel-cg-hwv316.mp3": {
-   "composer": "George Frideric Handel (1685–1759)",
-   "work": "Concerto Grosso in D minor, Op. 3 No. 5, HWV 316",
-   "movement": "Complete work",
-   "year": "Published 1734",
-   "about": "The six concertos of Op. 3 were assembled and published in London by John Walsh in 1734, from works Handel had already written. This recording is the complete concerto. The London Baroque Orchestra is directed by Alexander Hamilton.",
-   "term": "Concerto grosso",
-   "term_text": "A concerto grosso is a concerto for a small group of soloists and a larger orchestra. The small group and the full orchestra trade passages, a little like a question and its answer. Listen for the group of soloists alternating with the full sound.",
-   "term_no": 51,
-   "etym": "Italian, “big concerto”; grosso comes from Latin grossus.",
-   "etym_src": "https://en.wiktionary.org/wiki/grosso#Italian"
-  },
-  "lively/20-corelli-op6-4.mp3": {
-   "composer": "Arcangelo Corelli (1653–1713)",
-   "work": "Concerto Grosso in D major, Op. 6 No. 4",
-   "movement": "I. Adagio – Allegro",
-   "year": "Probably 1680s; published 1714",
-   "about": "Corelli’s twelve concerti grossi were probably written in the 1680s but not published until 1714. This opens with a slow Adagio, then a quick Allegro. The Advent Chamber Orchestra plays it.",
-   "term": "Concertino",
-   "term_text": "In a concerto grosso, the concertino is the small group of soloists. In Corelli’s Op. 6 it is two violins and a cello. Listen for those three trading phrases with the rest of the strings.",
-   "term_no": 52,
-   "etym": "Italian concertino, concerto + -ino, “little”: “a little concerto.”",
-   "etym_src": "https://en.wiktionary.org/wiki/concertino#English"
-  },
-  "lively/07-bwv1052-iii.mp3": {
-   "composer": "Johann Sebastian Bach (1685–1750)",
-   "work": "Keyboard Concerto in D minor, BWV 1052",
-   "movement": "III. Allegro (last movement)",
-   "year": "1730s",
-   "about": "This is the fast finale. The piano plays quick, flowing notes while the orchestra pushes it along. It was recorded in the Prince’s Hall of the City Palace in Fulda, Germany.",
-   "term": "Ritornello",
-   "term_text": "A ritornello is a tune the orchestra plays at the start and brings back between the soloist’s sections. Italian for “little return.” In this finale, listen for the moment the full orchestra comes back with the same theme after the piano’s passages.",
-   "term_no": 53,
-   "etym": "Italian ritornello, “little return,” from ritorno, “return.”",
-   "etym_src": "https://en.wiktionary.org/wiki/ritornello#English"
-  },
-  "lively/08-bach-2violins-i.mp3": {
-   "composer": "Johann Sebastian Bach (1685–1750)",
-   "work": "Concerto for Two Violins in D minor, BWV 1043",
-   "movement": "I. Vivace (first movement)",
-   "year": "Composed around 1730",
-   "about": "This work is also called the Double Violin Concerto. The two soloists play as equals. David Parry and Roxana Pavel Goldstein are the soloists, with the Advent Chamber Orchestra.",
-   "term": "Counterpoint",
-   "term_text": "Counterpoint is two or more melodies played at once, each interesting on its own. Here the two solo violins play different lines that weave around each other. Follow one violin for a while, then switch to the other.",
-   "term_no": 54,
-   "etym": "From Medieval Latin contrāpūnctum, counter- + point.",
-   "etym_src": "https://en.wiktionary.org/wiki/counterpoint#English"
-  },
-  "lively/25-vivaldi-l-estro-11-i.mp3": {
-   "composer": "Antonio Vivaldi (1678–1741)",
-   "work": "L’estro armonico, Op. 3 No. 11 in D minor for two violins, RV 565",
-   "movement": "I. Allegro – Adagio e spiccato – Allegro",
-   "year": "Published 1711",
-   "about": "Bach liked this concerto enough to arrange it for organ. This first movement has fast, slow, then fast sections. David Parry and Roxana Pavel Goldstein play the violins, with the Advent Chamber Orchestra.",
-   "term": "Spiccato",
-   "term_text": "Spiccato is a bowing technique where the bow bounces lightly off the string, giving short, crisp notes. The middle section of this movement is marked “adagio e spiccato,” meaning slow and bouncing. Compare it with the smooth, held notes of the slow pieces.",
-   "term_no": 55,
-   "etym": "Italian, past participle of spiccare, “to detach, separate.”",
-   "etym_src": "https://en.wiktionary.org/wiki/spiccato#English"
-  },
   "lively/16-vivaldi-winter-iii.mp3": {
    "composer": "Antonio Vivaldi (1678–1741)",
    "work": "The Four Seasons: Winter, Concerto in F minor, Op. 8 No. 4, RV 297",
@@ -727,17 +535,185 @@
    "etym": "Italian virtuoso, from Latin virtus, “excellence”; the same word as virtuous.",
    "etym_src": "https://en.wiktionary.org/wiki/virtuoso#English"
   },
-  "lively/03-brandenburg5-i.mp3": {
-   "composer": "Johann Sebastian Bach (1685–1750)",
-   "work": "Brandenburg Concerto No. 5 in D major, BWV 1050",
-   "movement": "I. Allegro (first movement)",
-   "year": "Presented 1721; probably composed earlier",
-   "about": "This concerto has three soloists: flute, violin and harpsichord. The harpsichord usually supports the others, but here it also takes a long solo. Roxana Pavel Goldstein plays violin, Constance Schoepflin flute and Matthew Ganong harpsichord.",
-   "term": "Cadenza",
-   "term_text": "A cadenza is a passage where the soloist plays alone, without the orchestra, usually fast and showy. Near the end of this movement the orchestra stops and the harpsichord plays a long solo. Listen for the moment everyone else drops out.",
+  "lively/37-rossini-william-tell-finale.mp3": {
+   "composer": "Gioachino Rossini (1792–1868)",
+   "work": "William Tell Overture, finale (March of the Swiss Soldiers)",
+   "movement": "Finale: Allegro vivace (galop)",
+   "year": "Opera premiered 1829",
+   "about": "This is only the famous closing galop of the overture, not the slow opening. The United States Marine Band recorded the full overture in 2000; the finale begins at 7 minutes 30 seconds.",
+   "term": "Galop",
+   "term_text": "A galop is a very fast ballroom dance in two beats, named for the gallop of a horse. Rossini uses that racing pulse here, and the tune seems to run rather than walk. Try tapping twice in each bar; it will feel like a sprint.",
    "term_no": 57,
-   "etym": "Italian cadenza, from Latin cadere, “to fall”; the same word as cadence.",
-   "etym_src": "https://en.wiktionary.org/wiki/cadenza#English"
+   "etym": "French galop, “gallop,” from the horse’s fastest gait.",
+   "etym_src": "https://en.wiktionary.org/wiki/galop"
+  },
+  "lively/38-mozart-figaro.mp3": {
+   "composer": "Wolfgang Amadeus Mozart (1756–1791)",
+   "work": "The Marriage of Figaro (Le nozze di Figaro), K. 492",
+   "movement": "Overture",
+   "year": "1786",
+   "about": "A compact, high-spirited curtain-raiser, recorded by the Musopen Symphony Orchestra and released as public domain.",
+   "term": "Overture",
+   "term_text": "An overture is the orchestral piece that opens an opera, before anyone sings. Mozart's Figaro overture is short and fast, and it does not quote the songs that follow. Listen for the hush at the start, then the sudden rush of notes.",
+   "term_no": 58,
+   "etym": "French ouverture, “opening,” from Latin apertura.",
+   "etym_src": "https://en.wiktionary.org/wiki/overture"
+  },
+  "lively/39-brahms-hungarian-dance-5.mp3": {
+   "composer": "Johannes Brahms (1833–1897)",
+   "work": "Hungarian Dances, WoO 1, No. 5 in G minor",
+   "movement": "Complete dance (lassu and friss)",
+   "year": "Published 1869; this orchestral performance 2000",
+   "about": "The well-known dance that switches between a slower, proud opening and a sudden fast finish. Played by the Fulda Symphonic Orchestra under Simon Schindler.",
+   "term": "Tempo change",
+   "term_text": "Tempo is the speed of the music, and this dance makes a feature of changing it. A slower, weighty tune suddenly gives way to a rush of fast notes, then back again. The surprise is part of the excitement; listen for those sudden gear-changes.",
+   "term_no": 59,
+   "etym": "Italian tempo, “time,” from Latin tempus.",
+   "etym_src": "https://en.wiktionary.org/wiki/tempo"
+  },
+  "lively/40-offenbach-cancan.mp3": {
+   "composer": "Jacques Offenbach (1819–1880)",
+   "work": "Orpheus in the Underworld (Orphée aux Enfers), overture",
+   "movement": "Final Can-can section (Galop infernal)",
+   "year": "1858",
+   "about": "Only the famous closing galop of the overture, from a Musopen public-domain orchestral recording.",
+   "term": "Can-can",
+   "term_text": "The Can-can is a fast, high-kicking dance, and this tune became its signature. Offenbach first wrote it as a galop in an operetta, not as dance-hall music. Listen for the short, repeated kicks in the melody over a stamping beat.",
+   "term_no": 60,
+   "etym": "French cancan, a lively dance; origin uncertain, perhaps from canard, “duck,” for the dancing style.",
+   "etym_src": "https://en.wiktionary.org/wiki/can-can"
+  },
+  "lively/41-rimsky-bumblebee.mp3": {
+   "composer": "Nikolai Rimsky-Korsakov (1844–1908)",
+   "work": "The Tale of Tsar Saltan: Flight of the Bumblebee",
+   "movement": "Orchestral interlude (concert-band transcription)",
+   "year": "Opera 1900; this recording 2007",
+   "about": "A short, nearly continuous rush of fast notes. Performed by the Concert Band of the U.S. Air Force Band of the Rockies.",
+   "term": "Perpetual motion",
+   "term_text": "Perpetual motion, or perpetuum mobile, is music that seems never to stop for a breath. The notes run on in a stream, like a bee that will not land. Listen for how rarely the line comes to a rest.",
+   "term_no": 61,
+   "etym": "Latin perpetuum mobile, “perpetual motion.”",
+   "etym_src": "https://en.wiktionary.org/wiki/perpetuum_mobile"
+  },
+  "lively/42-beethoven-5-i.mp3": {
+   "composer": "Ludwig van Beethoven (1770–1827)",
+   "work": "Symphony No. 5 in C minor, Op. 67",
+   "movement": "I. Allegro con brio",
+   "year": "Premiered 1808",
+   "about": "The opening movement built on the famous four-note motif. Fulda Symphonic Orchestra, Simon Schindler, 2002.",
+   "term": "Motto theme",
+   "term_text": "A motto theme is a short idea that stamps the whole movement, like a slogan. Beethoven's four-note knock is the classic case. Listen for those three shorts and a long coming back again and again.",
+   "term_no": 62,
+   "etym": "French motif, “theme or pattern,” from Latin motivus, “moving.”",
+   "etym_src": "https://en.wiktionary.org/wiki/motif"
+  },
+  "lively/43-beethoven-5-iv.mp3": {
+   "composer": "Ludwig van Beethoven (1770–1827)",
+   "work": "Symphony No. 5 in C minor, Op. 67",
+   "movement": "IV. Allegro (with attacca from the third movement)",
+   "year": "Premiered 1808",
+   "about": "The victorious C-major finale, played attacca after the scherzo, as is usual. Fulda Symphonic Orchestra, Simon Schindler.",
+   "term": "Attacca",
+   "term_text": "Attacca is an instruction to go straight into the next movement, with no pause. In Beethoven's Fifth, the scherzo leads directly into this finale. Listen for the quiet, held tension just before the loud C-major march arrives.",
+   "term_no": 63,
+   "etym": "Italian attacca, “attach” or “attack,” from attaccare, “to join or strike.”",
+   "etym_src": "https://en.wiktionary.org/wiki/attacca"
+  },
+  "lively/44-mendelssohn-italian-iv.mp3": {
+   "composer": "Felix Mendelssohn (1809–1847)",
+   "work": "Symphony No. 4 in A major, Op. 90 “Italian”",
+   "movement": "IV. Saltarello. Presto",
+   "year": "Premiered 1833",
+   "about": "The leaping Italian-dance finale, from a Musopen Symphony Orchestra public-domain recording.",
+   "term": "Saltarello",
+   "term_text": "A saltarello is an Italian jumping dance, in a quick triple or compound beat. Mendelssohn uses that leaping rhythm for the whole finale, and marks it Presto, very fast. Listen for the sense of feet leaving the ground on the short, bounced notes.",
+   "term_no": 64,
+   "etym": "Italian saltarello, from saltare, “to jump.”",
+   "etym_src": "https://en.wiktionary.org/wiki/saltarello"
+  },
+  "lively/45-strauss-thunder.mp3": {
+   "composer": "Johann Strauss II (1825–1899)",
+   "work": "Thunder and Lightning Polka (Unter Donner und Blitz), Op. 324",
+   "movement": "Polka schnell (complete)",
+   "year": "1868; this recording 2019",
+   "about": "A fast polka with cymbal crashes for thunder. Chiayi Symphony Orchestra, Paul Tien-Chi Lin, released under a Creative Commons license.",
+   "term": "Polka",
+   "term_text": "A polka is a lively dance in two beats, quicker and more stamping than a waltz. This one is a polka schnell, a fast polka, with extra crashes for thunder. Try tapping one-two, one-two, through the bouncing tune.",
+   "term_no": 65,
+   "etym": "Czech polka, probably from polka, “Polish girl,” or půlka, “half,” for the half-step of the dance.",
+   "etym_src": "https://en.wiktionary.org/wiki/polka"
+  },
+  "lively/46-widor-toccata.mp3": {
+   "composer": "Charles-Marie Widor (1844–1937)",
+   "work": "Organ Symphony No. 5 in F minor, Op. 42 No. 1",
+   "movement": "Toccata (finale)",
+   "year": "Published 1879; this recording 2017",
+   "about": "The famous closing toccata, a stream of rapid manual figuration over a pedal theme. Norbert Schenk, 2017, CC BY 4.0. Widor died in 1937, so the composition is in the public domain in the United States.",
+   "term": "Toccata",
+   "term_text": "A toccata is a fast, brilliant piece meant to show the player's touch on a keyboard. In this one, the hands run in a nearly continuous stream while the feet play a slower, strong theme. Listen for that two-layer effect, sparkling above and stomping below.",
+   "term_no": 66,
+   "etym": "Italian toccata, from toccare, “to touch.”",
+   "etym_src": "https://en.wiktionary.org/wiki/toccata"
+  },
+  "lively/47-bach-toccata-illinois.mp3": {
+   "composer": "Johann Sebastian Bach (1685–1750)",
+   "work": "Toccata and Fugue in D minor, BWV 565",
+   "movement": "Complete (toccata and fugue), brass-band arrangement",
+   "year": "Organ work c. early 18th century; this recording 2010",
+   "about": "A driving brass-band arrangement of Bach's famous D-minor toccata and fugue, released as CC0 by the Illinois Brass Band.",
+   "term": "Fugue",
+   "term_text": "A fugue is a piece in which a main tune, the subject, is taken up by one part after another, like a conversation that starts with one speaker and then overlaps. After the opening toccata, listen for that subject entering in different brass voices.",
+   "term_no": 67,
+   "etym": "Italian fuga, “flight,” from Latin fuga, “a fleeing.”",
+   "etym_src": "https://en.wiktionary.org/wiki/fugue"
+  },
+  "lively/48-wagner-valkyries.mp3": {
+   "composer": "Richard Wagner (1813–1883)",
+   "work": "Die Walküre, Act III: Ride of the Valkyries",
+   "movement": "Orchestral excerpt",
+   "year": "Opera premiered 1870; this recording 2022",
+   "about": "The famous riding scene, in a 2022 Creative Commons performance conducted by Philip Milman.",
+   "term": "Leitmotif",
+   "term_text": "A leitmotif is a short musical idea tied to a person, thing, or feeling, used again and again so you recognize it. Wagner built whole operas this way. In this excerpt, listen for the rising, whooping figure that stands for the Valkyries' ride, coming back in wave after wave.",
+   "term_no": 68,
+   "etym": "German Leitmotiv, “leading motif.”",
+   "etym_src": "https://en.wiktionary.org/wiki/leitmotif"
+  },
+  "lively/49-suppe-light-cavalry-galop.mp3": {
+   "composer": "Franz von Suppé (1819–1895)",
+   "work": "Light Cavalry Overture (Leichte Kavallerie)",
+   "movement": "Closing galop only",
+   "year": "1866",
+   "about": "Only the closing cavalry galop, cut from 5 minutes 38 seconds of the Marine Band recording, after a long quieter middle section.",
+   "term": "Excerpt",
+   "term_text": "An excerpt is a section taken from a longer piece. The full Light Cavalry overture has a quieter middle, so only the final galop is used here. You are hearing the charge, not the whole overture.",
+   "term_no": 69,
+   "etym": "Latin excerptum, “something plucked out.”",
+   "etym_src": "https://en.wiktionary.org/wiki/excerpt"
+  },
+  "lively/50-liszt-hungarian-rhapsody-2-friska.mp3": {
+   "composer": "Franz Liszt (1811–1886)",
+   "work": "Hungarian Rhapsody No. 2",
+   "movement": "Friska only (fast dance)",
+   "year": "Piano version 1847; this band recording public domain (US government)",
+   "about": "Only the fast friska, cut from 4 minutes 40 seconds of the Navy Band recording, after the slower lassan.",
+   "term": "Friska",
+   "term_text": "In Hungarian-style rhapsodies, the friska is the fast closing dance, after a slower lassan. The music speeds up and gets louder toward a brilliant ending. Listen for the gathering pace, as if a dance were warming up and then taking off.",
+   "term_no": 70,
+   "etym": "Hungarian friss, “fresh” or “fast.”",
+   "etym_src": "https://en.wiktionary.org/wiki/friska"
+  },
+  "lively/51-strauss-radetzky.mp3": {
+   "composer": "Johann Strauss I (1804–1849)",
+   "work": "Radetzky March, Op. 228",
+   "movement": "Complete march",
+   "year": "1848",
+   "about": "The famous concert march, played by “The President's Own” United States Marine Band.",
+   "term": "March",
+   "term_text": "A march is music with a steady stepping beat, usually in two or four, originally for walking in time. Concert marches like this one are for listening, but the beat is still easy to clap. Try a firm one-two on the main tune.",
+   "term_no": 71,
+   "etym": "From Old French marcher, “to walk, to tread.”",
+   "etym_src": "https://en.wiktionary.org/wiki/march"
   }
  }
 }
