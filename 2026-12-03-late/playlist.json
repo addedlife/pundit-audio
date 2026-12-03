@@ -1,0 +1,160 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-03",
+  "date_display": "Thursday, December 3, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 310.28,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.45,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-03.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Army Moves Hasan Firing-Squad Execution to Saturday as He Asks Supreme Court to Delay",
+      "file": "02-story-01.mp3",
+      "duration": 39.86,
+      "text": "The Army moved the firing-squad execution of former Major Nidal Hasan from Thursday to Saturday at Fort Hood, Texas, hours after a federal appeals court overturned a lower-court order that had blocked it, the Associated Press reported. Acting Army Secretary Adam Telle said on X the two-day delay was due to court proceedings and to allow survivor and family witness travel. Hasan, who killed thirteen people and wounded dozens in the two thousand nine attack, has asked the Supreme Court to delay the execution, AP said. His American Civil Liberties Union lawyers called the appeals ruling unprecedented. It would be the first U S military execution since nineteen sixty-one and the first by firing squad since World War II."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Watchdog: Rushed ICE Hiring Surge Cut Deportation Officers' Training by Up to 45%",
+      "file": "03-story-02.mp3",
+      "duration": 35.86,
+      "text": "The Department of Homeland Security moved too quickly to hire and train deportation officers after President Trump returned to office, dropping longtime training safeguards to hit expansion targets, an internal inspector general report released Wednesday found, the Associated Press reported. Officers hired between August twenty twenty-five and July twenty twenty-six received up to forty-five percent less in-person basic training than earlier recruits. One instructor called the shortened program a \"catastrophic failure\" and another warned the graduates could be a liability on the street. The goal was to add twelve thousand ICE officers."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Army Review: 'Every Effort' Made Before Iranian Drone Killed Six Soldiers in Kuwait",
+      "file": "04-story-03.mp3",
+      "duration": 35.86,
+      "text": "An Army review of the March first Iranian drone strike at Kuwait's Port Shuaiba, the deadliest attack of the Iran war, concluded \"every effort\" was made to prevent casualties, though U S radar did not detect the drone, according to a report obtained Wednesday by the Associated Press. Six soldiers were killed. The nearly four hundred page, heavily redacted report recommends no discipline and suggests commendations for soldiers. It says troops sheltering in bunkers were told it was safe to return to work about twenty minutes before the strike and had removed protective gear. It conflicts with soldiers' sworn statements describing security shortcomings."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Trump Declares Syria Eligible for U.S. Military Assistance",
+      "file": "05-story-04.mp3",
+      "duration": 36.55,
+      "text": "President Trump determined that Syria is eligible to receive U S military assistance, according to a presidential determination dated November twentieth and published in the Federal Register on Wednesday, Reuters reported. The document does not say what aid or arms transfers are planned, and Congress must still approve any assistance or sales. Syria's Foreign Ministry welcomed the decision. Reuters reported last week that Washington is discussing a multinational program, possibly starting in March, to train Syrian soldiers in demining and explosive-ordnance disposal. Former envoy Michael Ratney said actual aid could be months or more than a year away."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Faces Sunday Deadline on Government, Can Seek Two-Week Extension",
+      "file": "06-story-05.mp3",
+      "duration": 33.0,
+      "text": "Gadi Ayzenkot, who announced Tuesday that he had coalition agreements with every member of his broad bloc, was making a last-minute push for a deal with United Toerah Judaism before presenting a government to replace caretaker Prime Minister Netanyahu, AFP reported. He has until Sunday, December sixth, and can request a two-week extension. Israel's Channel twelve said he was expected to announce Wednesday or Thursday that he had formed a government. Ayzenkot's bloc can also count on Ra'am lawmakers, though the Arab party's direct participation in the government is still under negotiation."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Kan: UTJ Sees Draft 'Breakthrough' but No Deal by Deadline; Basic Law Idea Goes to Gedolim Thursday",
+      "file": "07-story-06.mp3",
+      "duration": 50.98,
+      "text": "A ha-ray-dee source familiar with the Yahshar and United Toerah Judaism talks told Kan eleven the sides reached a breakthrough on the draft law but that it would not be possible to finalize an agreement within Ayzenkot's timeframe, Israel National News reported early Thursday. A senior U T J official told Kan there are \"sharp gaps\" and it is unclear how the deal gets past the rabbonim, but \"too many senior people on our side are locked on this happening for it to fail.\" Channel thirteen reported the principles document shown Tuesday night in B'nay Brak to Rahv Duv Lando and Rahv Moshe Hillel Hirsch said there is no legal approval for a law that would immediately halt arrests of draft evaders. Matzahv reported that U T J representatives are expected to bring a proposal to anchor the arrangement in Basic Law: The Military to the gedolei Yissroel on Thursday, though the High Court and a sixty-one seat majority remain hurdles."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "Iranian Navy Says Two Tankers Hit Mines in Strait of Hormuz; Not Independently Confirmed",
+      "file": "08-story-07.mp3",
+      "duration": 28.73,
+      "text": "Elsewhere, the Iranian navy said Wednesday that two oil tankers hit naval mines in the Strait of Hormuz on Tuesday night, causing explosions and severe fires, state broadcaster IRIB reported, according to Xinhua. The IRGC Navy said one struck a mine near Oman's port of Khasab and the other in the eastern part of the strait. The claim is Iranian and was not independently confirmed in the sources reviewed. Iran's military had made similar unverified claims about mined tankers in earlier days."
+    },
+    {
+      "num": 9,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "09-weather.mp3",
+      "duration": 41.21,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Mostly cloudy, with a low around forty-one. South wind five to ten miles per hour. Thursday: Mostly cloudy, with a high near fifty-eight. Southwest wind five to ten miles per hour. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, a chance of light rain, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, cloudy, low around forty-four. On Sunday, light rain, high near fifty-four. Sunday Night, light rain, low around thirty-eight. On Monday, a chance of light rain, high near forty-five. Monday Night, a slight chance of light rain then mostly cloudy, low around twenty-nine.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "41F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "44F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "61F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "48F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Saturday",
+          "temp": "56F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "44F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "54F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "38F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "29F",
+          "short": "Slight Chance Light Rain then Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 2.78,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
