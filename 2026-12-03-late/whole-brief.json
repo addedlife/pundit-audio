@@ -1,0 +1,38 @@
+{
+  "clock_label": "1:00 AM",
+  "clock_suffix": "01-00-am",
+  "files": [
+    {
+      "file": "whole-brief.mp3",
+      "bytes": 6010988,
+      "duration": 751.34,
+      "label": "Play whole brief"
+    }
+  ],
+  "total_duration": 751.34,
+  "total_bytes": 6010988,
+  "sequence": [
+    "station+time (1:00 AM)",
+    "intro",
+    "story-01",
+    "story-02",
+    "story-03",
+    "time-check after story-03",
+    "story-04",
+    "story-05",
+    "story-06",
+    "time-check after story-06",
+    "story-07",
+    "story-08",
+    "story-09",
+    "time-check after story-09",
+    "story-10",
+    "story-11",
+    "story-12",
+    "weather",
+    "signoff",
+    "closer time",
+    "gap",
+    "station line"
+  ]
+}

@@ -49,6 +49,12 @@ button.ctrl:active{opacity:.75;transform:scale(.98)}
 .sleep-btns{display:flex;gap:8px;margin-top:10px}
 .sleep-btns button{flex:1;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:8px 6px;font-size:12px;font-family:-apple-system,sans-serif;cursor:pointer;touch-action:manipulation}
 .sleep-btns button[disabled]{opacity:.35}
+.whole{margin-top:12px;text-align:center}
+.whole-btn{appearance:none;display:block;width:100%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:10px;padding:12px 14px;font-size:14px;font-weight:700;font-family:-apple-system,sans-serif;cursor:pointer;touch-action:manipulation}
+.whole-btn:active{opacity:.75;transform:scale(.98)}
+.whole-note{margin-top:8px;font-size:12px;line-height:1.4;color:var(--mut);font-family:-apple-system,sans-serif}
+.whole-links{margin-top:8px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-size:12px;font-family:-apple-system,sans-serif}
+.whole-links a{color:var(--ink)}
 </style></head><body>
 <div class="wrap">
   <div class="hdr"><div class="brand">SBR News</div><div class="sub">Wednesday, December 2, 2026 · Night Brief</div>
@@ -68,6 +74,11 @@ button.ctrl:active{opacity:.75;transform:scale(.98)}
       <button class="ctrl" id="next" aria-label="Next story">Next &#9654;&#9654;</button>
     </div>
     <div class="spd" id="spd"></div>
+    <div class="whole" id="wholeWrap" hidden>
+      <button class="whole-btn" id="wholePlay">Play whole brief</button>
+      <div class="whole-note" id="wholeNote"></div>
+      <div class="whole-links" id="wholeLinks"></div>
+    </div>
   </div>
   <div class="sleep" id="sleep">
     <div class="sleep-h"><span class="sleep-t">&#9834; Sleep music after the news</span><button class="sw on" id="sleepSw" aria-pressed="true">On</button></div>
@@ -84,6 +95,8 @@ const TRACKS = [{"num": 1, "id": "intro", "section": "SBR News", "title": "This 
 const CLOCK_ABS = "https://addedlife.github.io/pundit-audio/clock/";
 const CLOCK_BASE = false ? CLOCK_ABS : (location.protocol === 'file:' ? CLOCK_ABS : '../clock/');
 const CLOCK_VER = '2026-12-03-ampm';
+const SLEEP_MANIFEST_VER = '2026-12-03-c';
+const WHOLE_BRIEF = {"clock_label": "10:00 PM", "clock_suffix": "10-00-pm", "files": [{"file": "whole-brief.mp3", "bytes": 3429164, "duration": 428.62, "label": "Play whole brief"}], "total_duration": 428.62, "total_bytes": 3429164, "sequence": ["station+time (10:00 PM)", "intro", "story-01", "story-02", "story-03", "time-check after story-03", "story-04", "story-05", "story-06", "time-check after story-06", "story-07", "story-08", "story-09", "time-check after story-09", "story-10", "story-11", "weather", "signoff", "closer time", "gap", "station line"]};
 const TIME_CHECK_EVERY = 3;
 const SILENT_WAV = 'data:audio/wav;base64,UklGRmQBAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==';
 
@@ -588,18 +601,36 @@ playBtn.onclick = () => {
 prevBtn.onclick = () => {
   userInteracted = true;
   if (inSleep()) { sleepPrev(); return; }
+  if (phase === 'whole') {
+    if (au.currentTime > 4) { au.currentTime = 0; tryPlay(); }
+    else if (wholePart > 0) playWholeAt(wholePart - 1, true);
+    else { au.currentTime = 0; tryPlay(); }
+    return;
+  }
   if (phase === 'timecheck') { load(idx, true); return; }
   if (au.currentTime > 4) { au.currentTime = 0; } else { load(idx - 1, true); }
 };
 nextBtn.onclick = () => {
   userInteracted = true;
   if (inSleep()) { sleepNext(); return; }
+  if (phase === 'whole') {
+    const files = (WHOLE_BRIEF && WHOLE_BRIEF.files) ? WHOLE_BRIEF.files : [];
+    if (wholePart + 1 < files.length) playWholeAt(wholePart + 1, true);
+    else newsEnded();
+    return;
+  }
   if (phase === 'timecheck') { load(pendingNextIdx, true); return; }
   load(idx + 1, true);
 };
 au.onplay = () => { playing = true; playBtn.innerHTML = '&#10074;&#10074; Pause'; if('mediaSession' in navigator) navigator.mediaSession.playbackState='playing'; };
 au.onpause = () => { playing = false; playBtn.innerHTML = '&#9654; Play'; if('mediaSession' in navigator) navigator.mediaSession.playbackState='paused'; };
 au.onended = () => {
+  if (phase === 'whole') {
+    const files = (WHOLE_BRIEF && WHOLE_BRIEF.files) ? WHOLE_BRIEF.files : [];
+    if (typeof wholePart === 'number' && wholePart + 1 < files.length) { playWholeAt(wholePart + 1, true); return; }
+    newsEnded();
+    return;
+  }
   if (phase === 'intro-clock') {
     if (TRACKS[idx].clock_intro === 'after') {
       phase = 'track';
@@ -642,6 +673,37 @@ au.onended = () => {
   } else {
     newsEnded();
   }
+};
+au.onerror = () => {
+  const mySeq = loadSeq;
+  if (phase === 'whole') {
+    const files = (WHOLE_BRIEF && WHOLE_BRIEF.files) ? WHOLE_BRIEF.files : [];
+    if (typeof wholePart === 'number' && wholePart + 1 < files.length) { playWholeAt(wholePart + 1, true); return; }
+    newsEnded();
+    return;
+  }
+  if (phase === 'sleep') {
+    if (sleepPart === 'intro') { playSleepAt(sleepPos, 'piece'); }
+    else if (sleepPart === 'piece' && sleepPos >= 0 && hostOn && sleepTracks()[sleepOrder[sleepPos]] && sleepTracks()[sleepOrder[sleepPos]].outro) { playSleepAt(sleepPos, 'outro'); }
+    else { sleepNext(); }
+    return;
+  }
+  if (phase === 'intro-clock') {
+    if (TRACKS[idx].clock_intro === 'after') {
+      phase = 'track';
+      au.src = resolvedTrackSrc(TRACKS[idx]);
+      applyAuRate();
+      preloadTrack(idx + 1);
+      tryPlay();
+    } else {
+      load(idx + 1, true);
+    }
+    return;
+  }
+  if (phase === 'timecheck') { load(pendingNextIdx, true); return; }
+  if (phase === 'outro-clock') { newsEnded(); return; }
+  if (idx + 1 < TRACKS.length) load(idx + 1, true);
+  else newsEnded();
 };
 au.ontimeupdate = () => {
   if (!au.duration) return;
@@ -692,7 +754,7 @@ function sleepTracks(){ return (sleepMan && sleepMan.lists && sleepMan.lists[sle
 function sleepLabel(){ return (sleepMan && sleepMan.lists[sleepList] && sleepMan.lists[sleepList].label) ? sleepMan.lists[sleepList].label : (sleepList === 'lively' ? 'Energy music' : 'Sleep music'); }
 function sleepAlbum(){ return sleepList === 'lively' ? 'SBR Energy Music' : 'SBR Sleep Music'; }
 function loadSleepManifest(){
-  return fetch(SLEEP_BASE + 'manifest.json').then(r => { if (!r.ok) throw new Error('manifest'); return r.json(); })
+  return fetch(SLEEP_BASE + 'manifest.json?v=' + SLEEP_MANIFEST_VER).then(r => { if (!r.ok) throw new Error('manifest'); return r.json(); })
     .then(m => { sleepMan = m; if (!m.lists[sleepList]) sleepList = m.lists[SLEEP_DEFAULT] ? SLEEP_DEFAULT : (m.default || 'calm'); renderSleepUI(); return m; })
     .catch(() => null);
 }
@@ -831,12 +893,78 @@ function sleepFinish(){
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
   renderSleepUI();
 }
+let wholePart = 0;
+function playWholeAt(part, autoPlay){
+  const files = (WHOLE_BRIEF && WHOLE_BRIEF.files) ? WHOLE_BRIEF.files : [];
+  if (!files.length || part < 0 || part >= files.length) { newsEnded(); return; }
+  userInteracted = true;
+  newsFinished = false;
+  loadSeq++;
+  wholePart = part;
+  phase = 'whole';
+  const f = files[part];
+  au.src = f.file;
+  applyAuRate();
+  nsec.textContent = files.length > 1 ? ('Whole brief · part ' + (part + 1) + ' of ' + files.length) : 'Whole brief';
+  ntit.textContent = f.label || 'Play whole brief';
+  durEl.textContent = fmt(f.duration || 0);
+  curEl.textContent = '0:00';
+  seek.value = 0;
+  [...listEl.children].forEach(c => c.classList.remove('on'));
+  updateMediaSession(ntit.textContent);
+  renderSleepUI();
+  if (autoPlay) tryPlay();
+}
+function setupWholeBrief(){
+  const wrap = document.getElementById('wholeWrap');
+  const btn = document.getElementById('wholePlay');
+  const note = document.getElementById('wholeNote');
+  const links = document.getElementById('wholeLinks');
+  const files = (WHOLE_BRIEF && WHOLE_BRIEF.files) ? WHOLE_BRIEF.files : [];
+  if (!wrap || !files.length) return;
+  wrap.hidden = false;
+  const mins = Math.max(1, Math.round((WHOLE_BRIEF.total_duration || files.reduce((s, f) => s + (f.duration || 0), 0)) / 60));
+  if (files.length === 1) {
+    btn.textContent = 'Play whole brief';
+    if (note) note.textContent = mins + ' min as one file, then the classical music starts on its own.';
+  } else {
+    btn.textContent = 'Play whole brief, part 1';
+    if (note) note.textContent = 'Two parts (' + mins + ' min). Part 1 hands off to part 2, then the classical music starts on its own.';
+  }
+  if (links) {
+    links.innerHTML = '';
+    files.forEach((f, i) => {
+      const a = document.createElement('a');
+      a.href = f.file;
+      a.textContent = files.length > 1 ? ('Part ' + (i + 1) + ' file') : 'Download the whole brief';
+      a.setAttribute('download', f.file);
+      links.appendChild(a);
+    });
+  }
+  btn.onclick = () => playWholeAt(0, true);
+}
 function newsEnded(){
-  newsFinished = true; playing = false;
-  playBtn.innerHTML = '&#9654; Play';
-  if (!sleepOn) { renderSleepUI(); return; }
-  if (sleepMan) { startSleep(true); return; }
-  loadSleepManifest().then(m => { if (m && sleepOn && newsFinished && !inSleep()) startSleep(true); });
+  newsFinished = true;
+  if (!sleepOn) {
+    playing = false;
+    playBtn.innerHTML = '&#9654; Play';
+    renderSleepUI();
+    return;
+  }
+  const go = function(){
+    if (!sleepOn || !newsFinished) return;
+    if (!startSleep(true)) {
+      playing = false;
+      playBtn.innerHTML = '&#9654; Play';
+      renderSleepUI();
+    }
+  };
+  if (sleepMan) { go(); return; }
+  // Keep the audio element unlocked (iOS) while the manifest finishes loading.
+  au.src = SILENT_WAV;
+  const p = au.play();
+  if (p && p.catch) p.catch(() => {});
+  loadSleepManifest().then(m => { if (m) go(); });
 }
 function sleepPrev(){
   userInteracted = true;
@@ -869,6 +997,7 @@ sleepSw.onclick = () => {
 };
 loadSleepManifest();
 renderSleepUI();
+setupWholeBrief();
 
 if (liveClock) {
   prewarmIntro();

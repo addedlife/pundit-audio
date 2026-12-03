@@ -155,8 +155,8 @@
     var ca = el('a', null, 'credits page'); ca.href = S.opts.base + 'credits.html'; ft.appendChild(ca); ft.appendChild(document.createTextNode('.')); w.appendChild(ft);
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && S.openId) closeAll(); });
     return Promise.all([
-      fetch(S.opts.base + 'manifest.json').then(function(r){ return r.json(); }),
-      fetch(S.opts.base + 'credits.json').then(function(r){ return r.json(); }),
+      fetch(S.opts.base + 'manifest.json?v=2026-12-03-c').then(function(r){ return r.json(); }),
+      fetch(S.opts.base + 'credits.json?v=2026-12-03-c').then(function(r){ return r.json(); }),
       fetch(S.opts.info || 'music-info.json').then(function(r){ return r.json(); })
     ]).then(function(a){ S.man = a[0]; S.info = a[2]; a[1].forEach(function(c){ S.credits[c.file] = c; }); render(); });
   }
