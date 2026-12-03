@@ -195,6 +195,13 @@
    "mode": "morning-shade-demo",
    "label": "Morning Shade Demo",
    "front": "2026-12-02-morning-shade-demo/front.html"
+  },
+  {
+   "slug": "2026-12-03-late",
+   "date": "2026-12-03",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-03-late/front.html"
   }
  ]
 }
