@@ -6,7 +6,7 @@
   "label": "Night Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 369.71,
+  "total_duration": 424.91,
   "tracks": [
     {
       "num": 1,
@@ -105,15 +105,24 @@
       "section": "Tech",
       "title": "OpenAI Keeps Its Models in Grok Build After New SpaceX Deal",
       "file": "11-story-10.mp3",
-      "duration": 22.15,
-      "text": "OpenAI said Wednesday it reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build, formerly Cursor, and will expand access to its Astra models to more developers and businesses, TechCrunch reported. OpenAI had said in August it would cut off Cursor after SpaceX bought it. OpenAI said the agreement puts stronger protections around how its models and their outputs can be used."
+      "duration": 39.48,
+      "text": "OpenAI said Wednesday it reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build, formerly Cursor, and will expand access to its Astra models to more developers and businesses, TechCrunch reported. OpenAI had said in August it would cut off Cursor after SpaceX bought it. OpenAI said the agreement puts stronger protections around how its models and their outputs can be used. The reversal ends a standoff that began after SpaceX bought Cursor for sixty billion dollars; OpenAI first extended its November twelfth cutoff date, then dropped it altogether. Musk co-founded OpenAI, left, and later sued the company and lost, after a bitter court fight earlier this year, TechCrunch noted."
     },
     {
       "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "EU Force Boards Suspected Russian 'Shadow Fleet' Tanker Off Oman",
+      "file": "12-story-11.mp3",
+      "duration": 37.87,
+      "text": "Elsewhere, Spanish troops from the E U's Operation Atalanta boarded the tanker Soufia one about one hundred kilometers (sixty-two miles) off Oman on Tuesday, in what the E U calls its first operation of its kind in the region, the BBC reported. The ship, sanctioned by the U K, U S and E U, was found to be flagless, carrying no cargo and twenty-four crew. BBC Verify said the twenty-three year-old tanker has carried nearly three million barrels of Iranian crude and two.two million barrels of Russian crude since twenty twenty-one, mainly to China, under at least eight names. \"The E U is tightening the net around Moscow's shadow fleet,\" E U foreign policy chief Kaja Kallas posted on X."
+    },
+    {
+      "num": 13,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "12-weather.mp3",
+      "file": "13-weather.mp3",
       "duration": 41.18,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Mostly cloudy, with a low around forty-one. South wind around five miles per hour. Thursday: Mostly cloudy, with a high near fifty-eight. Southwest wind five to ten miles per hour. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, a chance of light rain, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, cloudy, low around forty-four. On Sunday, light rain, high near fifty-four. Sunday Night, light rain, low around thirty-eight. On Monday, a chance of light rain, high near forty-five. Monday Night, a slight chance of light rain then mostly cloudy, low around twenty-nine.",
       "periods": [
@@ -175,11 +184,11 @@
       ]
     },
     {
-      "num": 13,
+      "num": 14,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "13-signoff.mp3",
+      "file": "14-signoff.mp3",
       "duration": 2.78,
       "text": "That's the latest from S B R News."
     }
