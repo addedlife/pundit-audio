@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-03",
+  "date_display": "Thursday, December 3, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 412.99,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.59,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-03.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Russia Steps Up Strikes on Ukraine’s Cities; Kyiv Mall Hit on Third Day of Daylight Attacks",
+      "file": "02-story-01.mp3",
+      "duration": 43.75,
+      "text": "Russian attacks in the cities of Kyiv and Kharkiv killed a total of fourteen people, as Moscow intensified its strikes on Ukraine’s urban centers. A third straight day of daytime Russian aerial attacks killed four people in a direct hit on a Kyiv shopping mall on Thursday, the Associated Press reported, bringing the number of civilians killed over three days this week to at least thirty-three. The BBC said the roof of the Oasis shopping center in the Obolon district was struck minutes after an all-clear was given; Kyiv police reported twenty-six wounded. In Wednesday’s attacks a drone hit Ukraine’s National Opera House during a rehearsal, killing an eighty year-old double-bass player, and the front of the German Embassy was damaged. Germany summoned Russia’s ambassador on Thursday, the BBC reported. Six people were killed at Kharkiv’s main bus station."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Nvidia’s Top Lawyer Contradicted Huang, Lawmakers Say, as CEO Faces Public Senate Hearing Today",
+      "file": "03-story-02.mp3",
+      "duration": 54.89,
+      "text": "Nvidia’s general counsel provided a deeper picture of the company’s national security vulnerabilities in testimony that at times contradicted what CEO Huang had said. Tim Teter told the House Foreign Affairs and China select committees in a daylong closed-door interview Wednesday that he was surprised to learn of Jensen Huang’s affair with a businesswoman believed to be a Chinese spy, the Associated Press reported. Asked whether Teter contradicted Huang, select committee chairman Representative John Moolenaar said: “Yes.” Huang appears Thursday at ten o'clock in the morning Eastern Time before the Senate Banking Committee, his first public questioning since he was reinstated as CEO. In a written statement he said he believes Nvidia “has not sold restricted chips to any customer it believed was diverting or would divert chips to China,” CNBC reported. Commerce Secretary Howard Lutnick is to sit for a closed-door, transcribed interview with the committee on December seventeenth, CBS News reported."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Justices Weigh Right to Own AR-15s; Barrett and Roberts Seen as Swing Votes",
+      "file": "04-story-03.mp3",
+      "duration": 38.57,
+      "text": "Some Supreme Court justices expressed hesitancy to fully extend Second Amendment protections to AR-15s, with two key conservatives voicing concerns about the role the semiautomatic rifle has played in mass shootings. The case challenges bans on AR-fifteen style rifles in Cook County, Illinois, and Connecticut that affect about a dozen states. Four conservative justices appeared inclined to find the bans unconstitutional and the three liberals ready to uphold them, leaving the outcome to Justice Amy Coney Barrett and Chief Justice John Roberts, the Associated Press reported. Barrett suggested outright bans might fall while strict regulations could survive, AP said."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Russian Experts Help Iran Build ICBM Parts That Could Reach U.S. and Europe",
+      "file": "05-story-04.mp3",
+      "duration": 33.05,
+      "text": "Russian missile experts are helping Iran build key components of ICBMs that could eventually put the U S and all of Europe within range, Western officials said. The Journal reported that engineers from Russia’s leading state-owned space firm, its rocket-making units and its arms-export agency are working with Iranian officials, and that Russia has also given Iran drone technology and satellite imagery for targeting. The help includes technology behind the RD-two hundred fifty engine, which powers some of the Kremlin’s ICBMs; North Korea uses RD-250s to power its ICBMs as well."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Ra’am’s Abbas Says Eisenkot Government Still Close Despite Bennett’s Balk",
+      "file": "06-story-05.mp3",
+      "duration": 39.62,
+      "text": "Mansour Abbas said Thursday that Gadi Ayzenkot can still form a government soon, despite Naftali Bennett’s Wednesday-night statement ruling out a minority government that relies on the Joint List. “It’s still possible to finish the job with a few last steps,” the Ra’am leader told Army Radio, the Times of Israel reported, adding it could be done “in a short time.” Abbas noted that Bennett ruled out relying on the Joint List but not on Ra’am. Bennett also appeared to reject compromises on the draft seen as needed for a coalition with United Toerah Judaism; his remarks led to late-night talks among the would-be partners, TOI said. Ayzenkot’s mandate expires Sunday, and President Isaac Herzog can grant up to fourteen more days."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Pope Leo Condemns Settler Attacks on West Bank Churches",
+      "file": "07-story-06.mp3",
+      "duration": 33.41,
+      "text": "Pope Leo XIV condemned attacks by Israeli settlers on churches in Taybeh and Aboud and on the Chariton Monastery as “racist and anti-Christian” at his general audience on Wednesday, the Associated Press and Vatican News reported, and urged religious freedom for Palestinian Christians. The Times of Israel reported that Israel will give NIS one million to repair the Taybeh church, and that AIPAC and the Orthodox Union issued rare condemnations of settler violence after the church attacks. Security forces this week dismantled eight West Bank outposts in a crackdown."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "UTJ–Yashar Draft Formula Awaits Gedolei Yisrael as Rav Nadel Reportedly Pulls Back",
+      "file": "08-story-07.mp3",
+      "duration": 59.78,
+      "text": "Legal teams for United Toerah Judaism and Yahshar drafted an agreed formula overnight into Thursday on the status of bnei yesheevoes, and it now awaits the approval of the Gedolei Yisrael, The yesheeva World reported. “If they approve, there will be a signing and a government next week. If not, we will look for a new framework,” a senior U T J official said. Under the framework, anyone who wants to learn Toerah full-time could continue without quotas or personal sanctions, with enlistment targets like those in the Bismuth bill and stricter oversight of those who declare Toerah their occupation. i24NEWS reported that Ayzenkot agreed to a “Basic Law: Toerah Study” with a target of fifty percent of each ha-ray-dee cohort enlisting within several years, though his legal adviser called it “absurd.” The Times of Israel, citing reports, said Rahv Yechiel Nadel, the dayan representing Degel Ha Toerah’s spiritual leadership in the talks, withdrew because he believes the framework would not survive the High Court. JFeed, citing Mako, said U T J asked for changes Thursday morning."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Musk: ‘Upgrade Your Cryptography’ After NSA Warning on AI Advances",
+      "file": "09-story-08.mp3",
+      "duration": 31.06,
+      "text": "Elon Musk urged people early Thursday to upgrade their encryption, posting on X that “older protocols are no longer secure,” after the NSA called on agencies and businesses to speed the move to post-quantum cryptography following private warnings from A I companies, which Axios and CNBC reported Wednesday. Musk later replied “Ur btc is safe (for now)” to a Grok post saying today’s computers can’t break Bitcoin’s protections. In another post he said the first Neuralink Blindsight implant is “coming soon,” without giving a date."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "IRGC Says Tanker Hit Mine in Hormuz, Claims U.S. Drone Downed; Not Confirmed",
+      "file": "10-story-09.mp3",
+      "duration": 27.91,
+      "text": "Elsewhere, Iran’s Revolutionary Guards said Thursday that an oil tanker exploded and caught fire after hitting a sea mine while trying to leave the Strait of Hormuz by what Iran considers an unauthorized southern route, under the protection of U S military aircraft, Reuters reported. The Guards did not identify the vessel. Iranian state media also said the army downed a U S reconnaissance drone west of the strait. Both are Iranian claims that were not independently confirmed."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 42.58,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Mostly cloudy, with a high near fifty-eight. Southwest wind five to ten miles per hour. Tonight: A chance of rain after four o'clock in the morning. Mostly cloudy, with a low around forty-three. Southeast wind zero to five miles per hour. Chance of precipitation is thirty percent. On Friday, light rain, high near sixty. Friday Night, a slight chance of light rain, low around forty-eight. On Saturday, cloudy, high near fifty-six. Saturday Night, cloudy, low around forty-four. On Sunday, light rain, high near fifty-five. Sunday Night, light rain, low around thirty-nine. On Monday, a chance of light rain, high near forty-five. Monday Night, partly cloudy, low around twenty-nine. On Tuesday, sunny, high near forty-four.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "58F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tonight",
+          "temp": "43F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "60F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "48F",
+          "short": "Slight Chance Light Rain"
+        },
+        {
+          "name": "Saturday",
+          "temp": "56F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "44F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "55F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "39F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "29F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Sunny"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.78,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
