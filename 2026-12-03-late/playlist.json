@@ -6,7 +6,7 @@
   "label": "Late Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 764.48,
+  "total_duration": 741.46,
   "tracks": [
     {
       "num": 1,
@@ -128,19 +128,10 @@
     },
     {
       "num": 14,
-      "id": "story-13",
-      "section": "Other Notable",
-      "title": "Senegal's President: Nearly 200 Migrants Dead or Missing Off Mauritania",
-      "file": "14-story-13.mp3",
-      "duration": 23.02,
-      "text": "Nearly two hundred Senegalese migrants have died or are believed missing in maritime incidents off the coast of Mauritania, Senegalese President Bassirou Diomaye Faye said Wednesday, according to Xinhua. Faye, speaking at the opening of the fifth MSGBC Oil, Gas & Power conference in Diamniadio, near Dakar, referred to several migrant boats that had departed from Bargny and Kayar in Senegal, as well as from the Gambia."
-    },
-    {
-      "num": 15,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "15-weather.mp3",
+      "file": "14-weather.mp3",
       "duration": 41.21,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Mostly cloudy, with a low around forty-one. South wind five to ten miles per hour. Thursday: Mostly cloudy, with a high near fifty-eight. Southwest wind five to ten miles per hour. Thursday Night, mostly cloudy then a chance of light rain, low around forty-four. On Friday, light rain, high near sixty-one. Friday Night, a chance of light rain, low around forty-eight. On Saturday, mostly cloudy, high near fifty-six. Saturday Night, cloudy, low around forty-four. On Sunday, light rain, high near fifty-four. Sunday Night, light rain, low around thirty-eight. On Monday, a chance of light rain, high near forty-five. Monday Night, a slight chance of light rain then mostly cloudy, low around twenty-nine.",
       "periods": [
@@ -202,11 +193,11 @@
       ]
     },
     {
-      "num": 16,
+      "num": 15,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "16-signoff.mp3",
+      "file": "15-signoff.mp3",
       "duration": 2.78,
       "text": "That's the latest from S B R News."
     }
