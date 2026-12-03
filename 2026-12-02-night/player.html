@@ -83,7 +83,7 @@ button.ctrl:active{opacity:.75;transform:scale(.98)}
 const TRACKS = [{"num": 1, "id": "intro", "section": "SBR News", "title": "This ... is SBR News (Night Brief)", "file": "01-intro.mp3", "duration": 5.47, "clock_intro": "after", "src": "01-intro.mp3"}, {"num": 2, "id": "story-01", "section": "Top Stories", "title": "Russian Strikes Kill 25 Across Ukraine, Damage German Embassy in Kyiv", "file": "02-story-01.mp3", "duration": 36.89, "src": "02-story-01.mp3"}, {"num": 3, "id": "story-02", "section": "Top Stories", "title": "Nvidia's Lawyer Contradicts Huang, Lawmakers Say, on Eve of Senate Hearing", "file": "03-story-02.mp3", "duration": 37.66, "src": "03-story-02.mp3"}, {"num": 4, "id": "story-03", "section": "Top Stories", "title": "Appeals Court Allows Firing-Squad Execution of Fort Hood Shooter", "file": "04-story-03.mp3", "duration": 35.9, "src": "04-story-03.mp3"}, {"num": 5, "id": "story-04", "section": "Top Stories", "title": "Shrapnel From Intercepted Houthi Missile Hits Riyadh Office Tower, Injuring Four", "file": "05-story-04.mp3", "duration": 29.04, "src": "05-story-04.mp3"}, {"num": 6, "id": "story-05", "section": "Israel", "title": "Israeli, Lebanese Military Officials to Meet Next Week as Hezbollah Unrest Hits Beirut", "file": "06-story-05.mp3", "duration": 32.33, "src": "06-story-05.mp3"}, {"num": 7, "id": "story-06", "section": "Israel", "title": "Israel Warns Chanukah Events Abroad May Be Terror Targets", "file": "07-story-06.mp3", "duration": 24.74, "src": "07-story-06.mp3"}, {"num": 8, "id": "story-07", "section": "Chareidi World", "title": "Asher Blasts Bennett Over Draft Stance; Eisenkot Vows to Press On", "file": "08-story-07.mp3", "duration": 32.9, "src": "08-story-07.mp3"}, {"num": 9, "id": "story-08", "section": "Chareidi World", "title": "Netanyahu and Saar Meet UTJ's Shtark as Rebbes Balk at Eisenkot Deal", "file": "09-story-08.mp3", "duration": 32.59, "src": "09-story-08.mp3"}, {"num": 10, "id": "story-09", "section": "Region", "title": "NYPD Arrests Four Over Queens Swastika Spree on Jewish Homes and Shul", "file": "10-story-09.mp3", "duration": 32.38, "src": "10-story-09.mp3"}, {"num": 11, "id": "story-10", "section": "Tech", "title": "OpenAI Keeps Its Models in Grok Build After New SpaceX Deal", "file": "11-story-10.mp3", "duration": 35.57, "src": "11-story-10.mp3"}, {"num": 12, "id": "story-11", "section": "Other Notable", "title": "EU Force Boards Suspected Russian 'Shadow Fleet' Tanker Off Oman", "file": "12-story-11.mp3", "duration": 37.87, "src": "12-story-11.mp3"}, {"num": 13, "id": "weather", "section": "Weather", "title": "South Bend, IN Forecast & 5-Day Outlook", "file": "13-weather.mp3", "duration": 41.18, "src": "13-weather.mp3"}, {"num": 14, "id": "signoff", "section": "SBR News", "title": "That's the latest from SBR News", "file": "14-signoff.mp3", "duration": 2.78, "src": "14-signoff.mp3"}];
 const CLOCK_ABS = "https://addedlife.github.io/pundit-audio/clock/";
 const CLOCK_BASE = false ? CLOCK_ABS : (location.protocol === 'file:' ? CLOCK_ABS : '../clock/');
-const CLOCK_VER = '2026-12-03-fable';
+const CLOCK_VER = '2026-12-03-natural';
 const TIME_CHECK_EVERY = 3;
 const SILENT_WAV = 'data:audio/wav;base64,UklGRmQBAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==';
 
@@ -102,8 +102,9 @@ const spdEl = document.getElementById('spd');
 let idx = 0, rate = 1.0, playing = false;
 let phase = 'track'; // 'track' | 'intro-clock' | 'timecheck' | 'outro-clock'
 function applyAuRate(){
-  const _t1x = phase === 'intro-clock' || phase === 'outro-clock' || phase === 'timecheck' || (phase === 'track' && TRACKS[idx] && (TRACKS[idx].id === 'intro' || TRACKS[idx].id === 'signoff'));
-  const r = (phase === 'sleep' || phase === 'sleep-done' || _t1x) ? 1 : rate; // intros/outros/clock always true 1x
+  // Clock, station line, stories and signoff all use the same baked-in news speed,
+  // so they follow the listener's rate together. Only sleep music stays at true 1x.
+  const r = (phase === 'sleep' || phase === 'sleep-done') ? 1 : rate;
   try { au.defaultPlaybackRate = r; } catch (e) {}
   try { if (Math.abs((au.playbackRate || 0) - r) > 0.001) au.playbackRate = r; } catch (e) {}
 }
@@ -168,7 +169,17 @@ function timeKeys(d){
   const spokenCore = (pr.key === 'noon' || pr.key === 'midnight') ? ("twelve o'clock " + pr.spoken) : (hourW + ' ' + minW + ' ' + pr.spoken);
   const spoken = "It's " + spokenCore;
   const label = spokenCore;
-  return { key: hKey + '_' + mKey + '_' + pr.key, hKey, mKey, ampm, periodKey: pr.key, spoken, label, nextMKey: 'm-' + String((m + 1) % 60).padStart(2, '0') };
+  const suffix = String(h12).padStart(2, '0') + '-' + String(m).padStart(2, '0') + '-' + pr.key;
+  const openKey = 'open-' + suffix;
+  const tKey = 't-' + suffix;
+  const nextDate = new Date(d.getTime());
+  nextDate.setMinutes(m + 1);
+  const nh24 = nextDate.getHours();
+  const nm = nextDate.getMinutes();
+  const n12 = (nh24 % 12) || 12;
+  const npr = periodInfo(nh24, nm);
+  const nextSuffix = String(n12).padStart(2, '0') + '-' + String(nm).padStart(2, '0') + '-' + npr.key;
+  return { key: hKey + '_' + mKey + '_' + pr.key, hKey, mKey, ampm, periodKey: pr.key, spoken, label, openKey, tKey, nextOpenKey: 'open-' + nextSuffix, nextTKey: 't-' + nextSuffix };
 }
 
 async function fetchClipBuffer(name){
@@ -255,15 +266,17 @@ function encodeWav(parts, gapsSec, sr){
 async function buildClockBlob(kind, d){
   const tk = timeKeys(d || new Date());
   let seq, gaps;
+  // Intro is one utterance (station line + time) so it has the same pace as a story.
+  // Time checks and the closer use the matching full time sentence.
   if (kind === 'intro') {
-    seq = ['sbr-intro', 'its-' + tk.hKey, tk.mKey, tk.periodKey];
-    gaps = [0.22, 0.02, 0.03];
+    seq = [tk.openKey];
+    gaps = [];
   } else if (kind === 'outro') {
-    seq = ['its-' + tk.hKey, tk.mKey, tk.periodKey, 'sbr-intro'];
-    gaps = [0.02, 0.03, 0.45];
+    seq = [tk.tKey, 'sbr-intro'];
+    gaps = [0.20];
   } else {
-    seq = ['its-' + tk.hKey, tk.mKey, tk.periodKey];
-    gaps = [0.02, 0.03];
+    seq = [tk.tKey];
+    gaps = [];
   }
   const bufs = await Promise.all(seq.map(fetchClipBuffer));
   const sr = bufs[0].sampleRate;
@@ -275,7 +288,7 @@ async function buildClockBlob(kind, d){
 function prewarmMinute(){
   if (!liveClock || !AC) return;
   const tk = timeKeys(new Date());
-  ['sbr-intro', 'its-' + tk.hKey, 'morning', 'afternoon', 'evening', 'night', 'noon', 'midnight', tk.hKey, tk.mKey, tk.nextMKey, tk.periodKey].forEach(k => {
+  [tk.openKey, tk.tKey, tk.nextOpenKey, tk.nextTKey, 'sbr-intro'].forEach(k => {
     fetchClipBuffer(k).catch(() => {});
   });
 }
