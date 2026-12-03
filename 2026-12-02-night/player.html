@@ -738,8 +738,18 @@ function renderSleepUI(){
   }
 }
 function shuffleOrder(n){
+  const tl = sleepTracks();
   const a = Array.from({length: n}, (_, i) => i);
-  for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  if (sleepList === 'lively' && tl.length === n) {
+    // Weighted shuffle (Efraimidis–Spirakis): higher excitement_score is more likely to appear earlier.
+    a.sort(function(i, j){
+      const wi = Math.max(0.2, Number(tl[i].excitement_score) || 0.5);
+      const wj = Math.max(0.2, Number(tl[j].excitement_score) || 0.5);
+      return Math.pow(Math.random(), 1 / wj) - Math.pow(Math.random(), 1 / wi);
+    });
+  } else {
+    for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  }
   const last = parseInt(lsGet('sbr_sleep_first_' + sleepList, '-1'), 10);
   if (n > 1 && a[0] === last) { const j = 1 + Math.floor(Math.random() * (n - 1)); const t = a[0]; a[0] = a[j]; a[j] = t; }
   lsSet('sbr_sleep_first_' + sleepList, String(a[0]));
