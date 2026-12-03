@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-03",
+  "date_display": "Thursday, December 3, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 507.17,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.5,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-03.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Huang Tells Senators Computers With Nvidia Chips Are Being Smuggled to China; Warren: ‘You Lied’",
+      "file": "02-story-01.mp3",
+      "duration": 62.26,
+      "text": "Nvidia CEO Jensen Huang told the Senate Banking Committee on Thursday that he believes computers containing Nvidia chips are being smuggled into China, while maintaining that the company “has not sold restricted chips to any customer it believed was diverting or would divert chips to China,” Reuters reported. It was his first-ever public congressional hearing. Chairman Tim Scott (R., South Carolina) told Nvidia to preserve all relevant records. “I don’t care how rich you are or how indispensable you or others think you are,” Scott said. Ranking Democrat Elizabeth Warren of Massachusetts called it “a huge national security scandal and a huge corruption scandal” and said, “You lied to the public and you lied to investors.” Huang replied, “It was not a lie,” Axios reported. Publicly acknowledging for the first time his affair with Alice Huang, a former Megaspeed executive whom U S officials accuse of links to Chinese intelligence, Huang said he did not believe he gave her sensitive information or that she was a spy. Pressed by Senator Mike Crapo (R., Idaho), he said the one diversion case he knew of involved employees of an unnamed system maker, CNBC reported."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Justice Department Urges Supreme Court to Let Hasan Execution Go Ahead Saturday",
+      "file": "03-story-02.mp3",
+      "duration": 52.92,
+      "text": "Solicitor General D. John Sauer urged the Supreme Court on Thursday morning to deny Fort Hood shooter Nidal Hasan’s request to halt his firing-squad execution, calling the late bid an “abuse of the judicial process,” SCOTUSblog reported. The government’s filing says the execution is set for one o'clock in the afternoon Central time Saturday, December fifth, at Fort Hood, Texas. Hasan asked the justices Wednesday night to step in after a unanimous tenth Circuit panel lifted a district judge’s stay. He argued he would be the first federal or military prisoner of the modern era executed without a counseled first habeas review. Sauer noted the court denied Hasan’s direct appeal on March thirty-first, twenty twenty-five, and that he sought a stay only nine days before the original December third date. Hasan killed thirteen people and wounded more than thirty in the two thousand nine attack. How quickly the court will rule is unclear, the Associated Press said."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Bitcoin Sinks to Lowest Since 2024 as Encryption Warnings Rattle Crypto",
+      "file": "04-story-03.mp3",
+      "duration": 59.47,
+      "text": "Bitcoin fell as low as fifty thousand nine hundred ten dollars on Thursday, its lowest level since August twenty twenty-four, and was last down eight percent at about fifty-four thousand three hundred fifty-eight dollars, CNBC reported, citing Coin Metrics, after the NSA warned that frontier A I models have shown abilities with “real implications” for the cryptography that secures digital infrastructure. Ether, XRP and Solana also fell sharply. Anthropic, Apple and Google issued a joint statement Thursday backing the NSA’s call to upgrade security, and cybersecurity and quantum-computing stocks including CrowdStrike, Palo Alto Networks, IBM and IonQ rose six percent to ten percent in premarket trading. The agencies said the advances “do not present an immediate and widespread threat” to today’s cryptography. Forced liquidations topped two point two billion dollars in twenty-four hours, per Coinglass. The U S stock market swung with Nvidia as its CEO faced senators, and the sharp drop for bitcoin made Wall Street more unsettled, the Associated Press reported."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Trump Denies Post Report He Is Seeking to Replace Hegseth",
+      "file": "05-story-04.mp3",
+      "duration": 35.26,
+      "text": "President Trump on Thursday called a Washington Post report that he is looking to replace Defense Secretary Pete Hegseth “FALSE AND COMPLETELY WITHOUT MERIT,” writing on Truth Social, “I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING!” the Guardian reported. The Post reported Wednesday that Trump polled friends and advisers over Thanksgiving at Mar-a-Lago about possible successors, with Florida Governor Ron DeSantis, CIA Director John Ratcliffe and Senator Dan Sullivan of Alaska among the names suggested. In another post, Trump said the U S is “kicking the hell out of Iran” with “the best Blockade in Naval history,” CBS News reported."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Six Bennett MKs Break Ranks to Back Eisenkot Government; Bennett: ‘I’m Staying’",
+      "file": "06-story-05.mp3",
+      "duration": 50.95,
+      "text": "All six of Naftali Bennett’s own M Ks in the Buh-yah-khad faction announced Thursday that they would continue coalition talks with Gah-dee Ayzenkot’s Yahshar party on their own, defying Bennett’s Wednesday-night refusal to back a minority government relying on the Joint List, the Jerusalem Post reported. Yair Lapid, number two in Buh-yah-khad, praised their “steadfast and courageous stance.” Amid reports he might quit, Bennett posted on X, “I’m staying,” adding, “I’m standing with those who serve and will fight for them with all my strength.” The Times of Israel and Why-net reported Bennett told bloc leaders he would not vote against an Ayzenkot-led government. Ayzenkot’s mandate runs out Sunday, December sixth; he can ask President Isaac Herzog for a fourteen day extension and is reportedly weighing it. Under Kuh-nesset law, a third of a faction, four of Buh-yah-khad’s twelve M Ks, can split off without the penalties for defectors."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "U.S. General: Up to 500 International Troops Could Deploy to Gaza Within 60 Days",
+      "file": "07-story-06.mp3",
+      "duration": 34.13,
+      "text": "Major General Jasper Jeffers, the U S general leading the International Stabilization Force, said Thursday that roughly five hundred troops could deploy to Gaza within the next sixty days, citing new agreements with Morocco, Kosovo and Albania, the Associated Press reported. At the force’s first news conference since the October twenty twenty-five ceasefire, Jeffers said the rules of engagement would require troops to operate defensively and avoid conflict with Israel’s military, which is still active in the territory. He gave few details on how the force would operate, where, or what Israel had agreed to."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "UTJ and Yashar Close Draft Framework; ‘Basic Law: Those Who Serve’ Goes to Gedolei Yisrael, No Answer Today",
+      "file": "08-story-07.mp3",
+      "duration": 69.6,
+      "text": "After marathon talks Thursday at the offices of attorney Boaz Ben Tsoor, United Toe-ruh Judaism and Gah-dee Ayzenkot’s Yahshar reached an agreed framework on the status of bnei yuh-shee-vohs whose Toe-ruh is their full-time occupation, including guarantees for carrying it out, The yuh-shee-vuh World reported. The status would be enshrined in a new Basic Law titled “Basic Law: Those Who Serve.” M K Yitz-khak Goldknopf went straight to the Geh-rer reb-uh to present the details. “There are strong proposals and good ideas here, but now we need to go and hear what the geh-doh-lay Yissroel say,” he said, noting, “There are lomdei Toe-ruh in prison.” Asked if U T J would answer Ayzenkot Thursday, he said, “Not today,” the Times of Israel reported. M K Yitz-khak Pindrus: “I am not setting a stopwatch for anyone.” The agreement came after Dayan Rahv Yeh-khee-el Nah-del, who had represented the rah-boh-nim, withdrew from the talks earlier Thursday over the legal framework. VIN News said the outline includes recruitment targets modeled on the twenty twenty-five Bismuth bill while sparing genuine Toe-ruh learners quotas or sanctions, with stricter supervision. Per Bechadrei ha-ray-deem, senior U T J officials think a decision may not come until Moh-tzay Shah-biss, about a day before Ayzenkot’s mandate expires."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Tesla and SpaceX Aim to Announce Merger by Christmas, CNBC Reports",
+      "file": "09-story-08.mp3",
+      "duration": 53.76,
+      "text": "Tesla and SpaceX are rushing to agree on terms for a merger of Elon Musk’s companies before Christmas, with special committees in “heated negotiations,” people close to the situation told CNBC’s David Faber on Thursday. Neither company immediately commented. SpaceX, which merged with xAI and its Grok products earlier this year, has a market value of one point nine trillion dollars and Tesla one point seven trillion dollars; a deal would be the largest merger ever. Musk, who holds eighty percent voting control of SpaceX and about twenty percent of Tesla’s shares, has said he is not involved in the talks as a “conflicted party.” Tesla holds its annual shareholder meeting Thursday in Austin, Texas. Hurdles include national-security concerns, CNBC said, since Tesla has a large manufacturing footprint in China and SpaceX earns much of its revenue from U S defense contracts. Investors will focus on the exchange ratio in the stock swap."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Houthi Strike Kills Syria’s Navy Commander at Saudi Base, Syrian Officials Say",
+      "file": "10-story-09.mp3",
+      "duration": 35.06,
+      "text": "Elsewhere, a Houthi strike on a Saudi naval base Thursday killed Brig. General Mohammed al-Saud, commander of Syria’s naval forces, and other senior Syrian officers deployed on a mission to the kingdom, four Syrian officials told Reuters. Syrian Defense Minister Murhaf Abu Qasra said four officers were among the dead. Syria’s Defense Ministry and Saudi officials first described the deaths as an accident during a joint training exercise and formed a joint investigation committee; the Houthis did not immediately comment. Reuters said it appeared to be the first time Syrian troops were hit by the wider regional conflict."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 45.48,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Partly sunny, with a high near fifty-eight. Southwest wind five to ten miles per hour. Tonight: Rain likely after two o'clock in the morning. Mostly cloudy, with a low around forty-five. Southeast wind around five miles per hour. Chance of precipitation is seventy percent. New rainfall amounts between a tenth and quarter of an inch possible. On Friday, light rain, high near sixty-one. Friday Night, a slight chance of light rain then mostly cloudy, low around forty-eight. On Saturday, mostly cloudy, high near fifty-four. Saturday Night, cloudy, low around forty-four. On Sunday, rain, high near fifty-four. Sunday Night, rain, low around thirty-nine. On Monday, a chance of light rain, high near forty-five. Monday Night, partly cloudy, low around twenty-nine. On Tuesday, sunny, high near forty-four.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "58F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "45F",
+          "short": "Mostly Cloudy then Light Rain Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "61F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "48F",
+          "short": "Slight Chance Light Rain then Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "54F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "44F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "54F",
+          "short": "Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "39F",
+          "short": "Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "29F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Sunny"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.78,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
