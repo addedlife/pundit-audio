@@ -181,6 +181,20 @@
    "mode": "evening",
    "label": "Evening",
    "front": "2026-12-02-evening/front.html"
+  },
+  {
+   "slug": "2026-12-02-night",
+   "date": "2026-12-02",
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-12-02-night/front.html"
+  },
+  {
+   "slug": "2026-12-02-morning-shade-demo",
+   "date": "2026-12-02",
+   "mode": "morning-shade-demo",
+   "label": "Morning Shade Demo",
+   "front": "2026-12-02-morning-shade-demo/front.html"
   }
  ]
 }
