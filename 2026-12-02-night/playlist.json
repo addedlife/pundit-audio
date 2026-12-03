@@ -6,7 +6,7 @@
   "label": "Night Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 424.91,
+  "total_duration": 417.3,
   "tracks": [
     {
       "num": 1,
@@ -78,8 +78,8 @@
       "section": "Chareidi World",
       "title": "Asher Blasts Bennett Over Draft Stance; Eisenkot Vows to Press On",
       "file": "08-story-07.mp3",
-      "duration": 36.6,
-      "text": "U T J chairman M K Yahahkov Asher sharply criticized Naftali Bennett Wednesday night over his opposition to the emerging agreements on the status of bnei yesheevoes. \"If this is the unity you are talking about, I would be happy to know what exactly remains of the word 'faith-based,'\" Asher wrote, YWN reported. Ayzenkot answered: \"Patience and composure. Change and correction are on the way,\" saying he is still talking with future partners. Ynet said he now appears likely to seek an extension from the president. Matzahv reported any framework still needs the approval of Rahv Duv Landau, Rahv Moshe Hillel Hirsch, the Gerrer Rehbeh and the Belzer Rehbeh."
+      "duration": 32.9,
+      "text": "U T J chairman M K Yahahkov Asher sharply criticized Naftali Bennett Wednesday night over his opposition to the emerging agreements on the status of bnei yesheevoes. \"If this is the unity you are talking about, I would be happy to know what exactly remains of the word 'faith-based,'\" Asher wrote, YWN reported. Ayzenkot answered: \"Patience and composure. Change and correction are on the way.\" Ynet said he now appears likely to seek an extension. Matzahv said any framework needs approval from Rahv Duv Landau, Rahv Moshe Hillel Hirsch and the Gerrer and Belzer Rebbes."
     },
     {
       "num": 9,
@@ -105,8 +105,8 @@
       "section": "Tech",
       "title": "OpenAI Keeps Its Models in Grok Build After New SpaceX Deal",
       "file": "11-story-10.mp3",
-      "duration": 39.48,
-      "text": "OpenAI said Wednesday it reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build, formerly Cursor, and will expand access to its Astra models to more developers and businesses, TechCrunch reported. OpenAI had said in August it would cut off Cursor after SpaceX bought it. OpenAI said the agreement puts stronger protections around how its models and their outputs can be used. The reversal ends a standoff that began after SpaceX bought Cursor for sixty billion dollars; OpenAI first extended its November twelfth cutoff date, then dropped it altogether. Musk co-founded OpenAI, left, and later sued the company and lost, after a bitter court fight earlier this year, TechCrunch noted."
+      "duration": 35.57,
+      "text": "OpenAI said Wednesday it reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build, formerly Cursor, and will expand access to its Astra models to more developers and businesses, TechCrunch reported. OpenAI had said in August it would cut off Cursor after SpaceX bought it. OpenAI said the agreement puts stronger protections around how its models and their outputs can be used. The reversal ends a standoff that began after SpaceX bought Cursor for sixty billion dollars; OpenAI had first extended its November twelfth cutoff date. Musk co-founded OpenAI, left, and later sued it and lost."
     },
     {
       "num": 12,
