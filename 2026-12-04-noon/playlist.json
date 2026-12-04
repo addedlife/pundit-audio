@@ -1,0 +1,151 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-04",
+  "date_display": "Friday, December 4, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 313.17,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.87,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-04.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Nvidia Said to Delay Quarterly Filing; Shares Plunge 8%",
+      "file": "02-story-01.mp3",
+      "duration": 48.07,
+      "text": "Nvidia is expected to delay filing its quarterly report with the Securities and Exchange Commission, Semafor reporter Rohan Goswami said Friday, citing sources; the reason was not known. Reuters reported the shares fell about eight percent, erasing more than two hundred fifty billion dollars in market value, and that Nvidia did not respond to a request for comment. The report came a day after Jensen Huang faced bipartisan criticism at his first public congressional hearing, and days after finance chief Colette Kress said the filing was nearly complete. Reuters noted companies can notify the SEC of a delay and get five more days. Analyst Gil Luria said the delay was most likely to add disclosures after Huang's testimony and would not be material. President Trump said Friday: \"Nvidia is all about Jensen. Without him, I don't think there would be an Nvidia.\""
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Nasdaq Slides 2% as AI Stocks Fall; Fed Still Seen Hiking Next Week",
+      "file": "03-story-02.mp3",
+      "duration": 49.1,
+      "text": "Reuters reported the Nasdaq was down two point zero seven percent and the S and P five hundred down zero point nine nine percent at ten o'clock in the morning Eastern Time, with the Dow roughly flat, as chipmakers slid and the Philadelphia chip index fell about six percent. Stocks were also hit by the Journal's report that OpenAI is behind its internal fourth-quarter revenue targets. Yahoo Finance had the Nasdaq down one point nine percent and the S and P five hundred down one point one percent near midday. After the November jobs report showed a six thousand drop, traders still bet on a quarter-point Fed hike at the December eighth-nine meeting, which would lift the target range to four point zero zero percent-four point two five percent. They all but erased bets on a half-point move and now price two further quarter-point hikes in twenty twenty-seven, down from three before the report."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Iran's President Says Tehran Ready for Dialogue as Pakistan Offers Islamabad Talks",
+      "file": "04-story-03.mp3",
+      "duration": 36.55,
+      "text": "President Masoud Pezeshkian said Friday that Iran is ready for dialogue and insists on a peaceful resolution of its conflict with the United States while stressing its right to self-defense, Reuters reported from a summit of the Economic Cooperation Organization in Tehran. He said that \"those who claim to be in favor of dialogue attacked us three times\" during past talks. Pakistani Prime Minister Shehbaz Sharif renewed an offer to host U S-Iran talks in Islamabad. Reuters noted mediation has largely stalled in recent weeks, and Iran has set preconditions including guarantees against repeated attacks and compensation for damage."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Netanyahu Offers Oct. 7 Inquiry, Judicial Freeze in Renewed Unity Bid",
+      "file": "05-story-04.mp3",
+      "duration": 41.09,
+      "text": "Prime Minister Benjamin Netanyahu said Friday he is prepared to agree, for the first time, to a state commission of inquiry into the October seventh, twenty twenty-three attack headed by a mutually agreed judge, Ynet reported. He also offered to freeze the judicial overhaul and to reach a conscription law that survives High Court review, and said he would serve second in a rotation with Gadi Ayzenkot. The offer came two days before Ayzenkot's mandate to form a government expires Sunday, though President Herzog could grant up to fourteen days more. Religious Zionist chairman Bezalel Smotrich urged right-leaning Yahshar M Ks to rebel against Ayzenkot, and Ayzenkot is still awaiting U T J's rabbinic decision on the conscription framework, JNS reported."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "IDF Kills Six Gunmen in Southern Syria; Iranian Link Suspected",
+      "file": "06-story-05.mp3",
+      "duration": 35.76,
+      "text": "Israeli Air Force Apache helicopters killed six heavily armed gunmen who approached the buffer zone in southern Syria near the village of Abdin on Friday afternoon, the Times of Israel reported. A senior military official said the men, armed with assault rifles, machine guns and RPGs, likely planned a major attack in the Golan Heights, possibly under Iranian guidance; the army is also checking a jihadist link. One helicopter was hit by light-arms fire and landed safely. Syria's foreign ministry told SANA that Damascus opened urgent contacts with the United States and mediators and will not tolerate violations of the truce."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Yashar-UTJ Deal Could Move NIS 8-12 Billion a Year in Chareidi Funding, Israel Hayom Says",
+      "file": "07-story-06.mp3",
+      "duration": 40.13,
+      "text": "An Israel Hayom analysis published Friday and reported by JFeed estimated that a Yahshar-U T J coalition deal could affect NIS eight billion to NIS twelve billion a year in funds going to the ha-ray-dee community, or NIS thirty-two billion to NIS forty-eight billion over a four-year term, a mix of existing budgets and benefits a deal could preserve, expand or restore. The outline is not final. ha-ray-dee officials told the paper that Rahv Duv Landau leans toward approving it, with reservations and corrections still open. U T J said \"all kinds of things and half-things are being published\" and urged taking such reports \"with a grain of salt\"; M K Yahahkov Asher said no agreement will be signed before Saturday night."
+    },
+    {
+      "num": 8,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "08-weather.mp3",
+      "duration": 54.91,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: A chance of rain before five o'clock in the afternoon. Cloudy, with a high near fifty-eight. Southwest wind five to ten miles per hour, with gusts as high as twenty-five miles per hour. Chance of precipitation is forty percent. New rainfall amounts between a quarter and half of an inch possible. Tonight: Patchy fog after three o'clock in the morning. Mostly cloudy, with a low around fifty. Southwest wind zero to five miles per hour. On Saturday, patchy fog then cloudy, high near fifty-eight. Saturday Night, cloudy then a slight chance of light rain, low around forty-eight. On Sunday, light rain, high near fifty-nine. Sunday Night, light rain, low around thirty-seven. On Monday, a slight chance of light rain then mostly sunny, high near forty-three. Monday Night, mostly clear, low around twenty-seven. On Tuesday, sunny, high near forty-three. Tuesday Night, mostly clear, low around twenty-eight. On Wednesday, mostly sunny, high near forty-four.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "58F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Tonight",
+          "temp": "50F",
+          "short": "Mostly Cloudy then Patchy Fog"
+        },
+        {
+          "name": "Saturday",
+          "temp": "58F",
+          "short": "Patchy Fog then Cloudy"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "48F",
+          "short": "Cloudy then Slight Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "59F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "37F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "43F",
+          "short": "Slight Chance Light Rain then Mostly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "27F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "43F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "28F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "09-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
