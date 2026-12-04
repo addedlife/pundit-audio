@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#d6d3cb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Pundit · Morning Brief</title>
+<style>
+:root{--paper:#EDECE8;--desk:#d6d3cb;--ink:#1d1b19}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--desk);color:var(--ink)}
+html.zoomed,html.zoomed body{overflow:hidden;touch-action:none;overscroll-behavior:none}
+html.zoomed body{position:fixed;inset:0;width:100%;height:100%}
+.sheet{position:relative;width:100%;max-width:1100px;margin:0 auto;padding:max(10px,env(safe-area-inset-top)) 6px 18px}
+.pagebox{position:relative;width:100%;aspect-ratio:var(--ar);margin:0 auto 14px;filter:drop-shadow(0 2px 6px rgba(40,34,26,.18))}
+.pagebox.narrow{max-width:560px}
+.pagebox img.page.alt{display:none}
+.pagebox.flipped img.page.alt{display:block}
+.pagebox.flipped img.page.main{visibility:hidden}
+.pagebox.flipped .blk,.pagebox.flipped a.lk:not(.tgb){display:none}
+a.lk.tg{z-index:6;cursor:pointer}
+a.lk.tgb{display:none;z-index:6;cursor:pointer}
+.pagebox.flipped a.lk.tgb{display:block}
+.pagebox img.page{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.blk{position:absolute;cursor:zoom-in;touch-action:manipulation;transition:background .18s}
+.blk:active,.blk.press{background:rgba(29,27,25,.06)}
+.blk.src{visibility:hidden}
+a.lk{position:absolute;display:block;z-index:3;touch-action:none}
+a.lk.pg{z-index:4;touch-action:manipulation}
+a.lk:active{background:rgba(15,126,200,.14);border-radius:2px}
+.foot{text-align:center;font:12px/1.4 Georgia,'Times New Roman',serif;letter-spacing:.06em;text-transform:uppercase;color:#5a554e;padding:6px 0 0}
+.foot a{color:inherit}
+#dim{position:fixed;inset:0;background:rgba(24,21,17,.62);opacity:0;pointer-events:none;transition:opacity .34s ease;z-index:20}
+html.zoomed #dim{opacity:1;pointer-events:auto}
+#stage{position:fixed;inset:0;overflow:hidden;z-index:21;display:none;touch-action:none;overscroll-behavior:none}
+html.zoomed #stage,html.closing #stage{display:block}
+#card{position:absolute;left:0;top:0;background:var(--paper);touch-action:none;cursor:grab;
+  transform-origin:0 0;
+  box-shadow:0 18px 50px rgba(0,0,0,.35),0 2px 8px rgba(0,0,0,.2)}
+#card.panning{cursor:grabbing}
+#card.live{will-change:transform}
+#card .lo,#card .hi,#card #cl{position:absolute;display:block;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#card .lo{background-repeat:no-repeat;pointer-events:none}
+#card .hi{pointer-events:none;opacity:0;transition:opacity .2s}
+#card .hi.ok{opacity:1}
+#vec{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none;display:none;overflow:hidden}
+#vec svg{display:block;width:100%;height:100%}
+#x{position:fixed;width:34px;height:34px;border-radius:50%;z-index:22;border:1px solid rgba(29,27,25,.45);
+  background:rgba(237,236,232,.97);display:none;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 6px rgba(0,0,0,.22);padding:0;touch-action:manipulation}
+html.zoomed.settled #x{display:flex}
+#x svg{width:12px;height:12px}
+.ednav{position:absolute;z-index:5;display:flex;align-items:center;justify-content:center;pointer-events:none;height:0;white-space:nowrap}
+.ednav.prev{justify-content:flex-end}
+.ednav.next{justify-content:flex-start}
+.ednav a{pointer-events:auto;color:#1d1b19;text-decoration:none;font-family:Georgia,'Times New Roman',serif;
+  font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;
+  display:inline-flex;align-items:center;justify-content:center;min-height:32px;min-width:32px;padding:0 7px;
+  -webkit-tap-highlight-color:transparent}
+.ednav a:active{opacity:.55}
+.ednav .dot{color:#1d1b19;font-size:9.5px;padding:0 1px;line-height:32px;pointer-events:none}
+/* Rev ps (Nov 29, 2026): previous stories from the last two briefs, set as a plain newspaper list on paper */
+.prevst{max-width:760px;margin:4px auto 10px;background:var(--paper);color:var(--ink);padding:16px 20px 12px;
+  font-family:Georgia,'Times New Roman',serif;filter:drop-shadow(0 2px 6px rgba(40,34,26,.18))}
+.prevst h2{margin:0 0 2px;font-size:20px;font-weight:700;letter-spacing:.01em;border-bottom:1px solid #231f20;padding-bottom:6px}
+.prevst .prevnote{margin:6px 0 4px;font-size:12px;font-style:italic;color:#5a554e}
+.prevst h3{margin:14px 0 4px;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;border-bottom:1px solid rgba(35,31,32,.35);padding-bottom:3px}
+.prevst h3 a{color:inherit;text-decoration:none}
+.prevst ul{list-style:none;margin:0;padding:0}
+.prevst li{border-bottom:1px dotted rgba(35,31,32,.28)}
+.prevst li:last-child{border-bottom:0}
+.prevst li a{display:block;position:relative;padding:9px 0 9px 14px;min-height:44px;color:#231f20;text-decoration:none;font-size:15px;line-height:1.3;touch-action:manipulation}
+.prevst li a::before{content:"";position:absolute;left:1px;top:16px;width:5px;height:5px;background:#231f20;transform:rotate(45deg)}
+.prevst li a:active{background:rgba(29,27,25,.07)}
+.prevst .sec{display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#5a554e;margin-bottom:1px}
+</style></head>
+<body>
+<div class="sheet">
+  <div id="pages"></div>
+
+  <div class="foot"><a href="brief.pdf" target="_blank" rel="noopener">PDF edition</a></div>
+</div>
+<div id="dim"></div>
+<div id="stage"><div id="card">
+  <div class="lo" id="lo"></div><img class="hi" id="hi" alt="" draggable="false">
+  <div id="vec"></div><div id="cl"></div>
+</div></div>
+<button id="x" aria-label="Close"><svg viewBox="0 0 12 12"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9" stroke="#1d1b19" stroke-width="1.3" stroke-linecap="round"/></svg></button>
+<script>
+const D = {"w": 813.0, "h": 1567.800048828125, "slug": "2026-12-04-morning", "pages": [{"w": 813.0, "h": 1567.800048828125, "img": "front/page.jpg", "links": [[163.6, 626.4, 484.8, 179.6, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [163.6, 536.14, 484.8, 47.0, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20story%20from%20today%27s%20morning%20brief"], [163.6, 579.4, 484.8, 47.0, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20story%20from%20today%27s%20morning%20brief"], [658.0, 170.0, 114.0, 2.64, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [735.92, 207.94, 36.08, 27.12, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [735.92, 235.06, 36.08, 4.09, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [731.86, 239.15, 40.14, 27.11, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [738.59, 301.56, 33.41, 31.21, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [658.0, 332.77, 114.0, 5.17, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [747.31, 337.94, 24.69, 14.4, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [740.96, 384.34, 31.04, 14.4, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [658.0, 172.64, 114.0, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [658.0, 203.85, 77.92, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [658.0, 235.06, 73.86, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [658.0, 266.26, 114.0, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [658.0, 297.47, 80.59, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [658.0, 337.94, 89.31, 17.6, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [658.0, 352.34, 114.0, 17.6, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [658.0, 366.74, 114.0, 17.6, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [658.0, 381.14, 82.96, 17.6, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [39.0, 282.28, 9.25, 11.4, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [107.97, 282.28, 42.03, 11.4, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [48.25, 282.28, 59.72, 11.4, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [39.0, 363.88, 9.4, 11.4, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [138.9, 363.88, 11.1, 11.4, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [48.4, 363.88, 90.5, 11.4, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20story%20from%20today%27s%20morning%20brief"], [39.0, 512.4, 9.7, 11.83, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [137.56, 512.4, 12.44, 11.83, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [48.7, 512.4, 7.48, 11.83, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [54.68, 512.4, 66.8, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [119.98, 512.4, 17.58, 11.83, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [39.0, 587.6, 9.7, 11.83, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [118.67, 587.6, 31.33, 11.83, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [39.0, 599.62, 111.0, 65.68, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [48.7, 587.6, 64.03, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [111.23, 587.6, 7.44, 11.83, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [39.0, 672.4, 9.7, 12.02, "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"], [89.68, 672.4, 60.32, 12.02, "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"], [39.0, 684.42, 111.0, 27.28, "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"], [48.7, 672.4, 40.98, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [39.0, 718.8, 9.7, 11.83, "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"], [136.82, 718.8, 13.18, 11.83, "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"], [48.7, 718.8, 58.68, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [105.88, 718.8, 9.95, 11.83, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [114.33, 718.8, 22.49, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [163.6, 816.71, 114.0, 148.43, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20story%20from%20today%27s%20morning%20brief"], [287.0, 816.33, 361.4, 67.57, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20story%20from%20today%27s%20morning%20brief"], [39.0, 861.27, 111.0, 59.4, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [39.0, 933.27, 111.0, 59.4, "https://www.investing.com/news/world-news/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say-5065624"], [534.4, 1059.0, 237.6, 7.46, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [287.0, 1279.0, 238.1, 8.15, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [150.0, 20.0, 530.0, 90.0, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"]], "alt": "front/alt.jpg", "tg": [39.7, 1440.08, 109.45, 54.52], "tgb": [39.7, 1440.08, 109.45, 54.52]}, {"w": 400.0799865722656, "h": 3349.919921875, "img": "front/p1.jpg", "links": [[162.75, 15.75, 60.75, 19.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20the%20December%204%2C%202026%20morning%20brief%20aloud%20as%20voice%20memos%2C%20one%20per%20story%2C%20in%20order."], [273.75, 41.25, 64.5, 9.0, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [105.0, 80.25, 175.5, 56.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [125.25, 135.0, 135.75, 56.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [241.5, 196.5, 79.5, 9.0, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [174.75, 344.25, 16.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [195.0, 347.25, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [225.75, 347.25, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20tumbled%20story%20from%20today%27s%20morning%20brief"], [249.0, 351.0, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Bitcoin%20tumbled%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [102.0, 402.0, 15.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [120.75, 404.25, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [151.5, 404.25, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20OpenAI%20is%20falling%20behind%20story%20from%20today%27s%20morning%20brief"], [175.5, 408.75, 9.75, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20OpenAI%20is%20falling%20behind%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [127.5, 476.25, 15.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [147.0, 478.5, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [177.75, 478.5, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20The%20organization%20story%20from%20today%27s%20morning%20brief"], [201.0, 483.0, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20The%20organization%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [54.0, 533.25, 15.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [73.5, 536.25, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [104.25, 536.25, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20STMicroelectronics%20story%20from%20today%27s%20morning%20brief"], [127.5, 540.75, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20STMicroelectronics%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [336.75, 591.0, 16.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [20.25, 610.5, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [51.0, 610.5, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Mistral%20plans%20to%20release%20story%20from%20today%27s%20morning%20brief"], [74.25, 614.25, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Mistral%20plans%20to%20release%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [282.75, 665.25, 18.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [305.25, 667.5, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [335.25, 667.5, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Chinese%20automaker%20BYD%20story%20from%20today%27s%20morning%20brief"], [57.0, 739.5, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [79.5, 741.75, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [110.25, 741.75, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Hershey%20has%20agreed%20story%20from%20today%27s%20morning%20brief"], [134.25, 746.25, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Hershey%20has%20agreed%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [166.5, 796.5, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [189.0, 799.5, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [219.75, 799.5, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Safran%20agreed%20to%20buy%20story%20from%20today%27s%20morning%20brief"], [243.75, 804.0, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Safran%20agreed%20to%20buy%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 854.25, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [42.75, 857.25, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [73.5, 857.25, 18.75, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Novo%20Nordisk%20said%20story%20from%20today%27s%20morning%20brief"], [97.5, 861.0, 9.75, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Novo%20Nordisk%20said%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [255.75, 911.25, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [278.25, 914.25, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [309.0, 914.25, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Meta%20Platforms%20story%20from%20today%27s%20morning%20brief"], [333.0, 918.75, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Meta%20Platforms%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [322.5, 1043.25, 20.25, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [20.25, 1060.5, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [43.5, 1062.75, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [73.5, 1062.75, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Nvidia%E2%80%99s%20Huang%20story%20from%20today%27s%20morning%20brief"], [97.5, 1067.25, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Nvidia%E2%80%99s%20Huang%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 1151.25, 16.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [39.75, 1154.25, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [70.5, 1154.25, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Secretary%20of%20State%20story%20from%20today%27s%20morning%20brief"], [94.5, 1158.0, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Secretary%20of%20State%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 1225.5, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [42.75, 1228.5, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [73.5, 1228.5, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bipartisan%20lawmakers%20story%20from%20today%27s%20morning%20brief"], [97.5, 1232.25, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Bipartisan%20lawmakers%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [88.5, 1299.75, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [111.75, 1302.75, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [142.5, 1302.75, 18.75, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Trump%20signed%20story%20from%20today%27s%20morning%20brief"], [165.75, 1306.5, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Trump%20signed%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [198.0, 1390.5, 20.25, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [221.25, 1393.5, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [252.0, 1393.5, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Moscow%20accused%20story%20from%20today%27s%20morning%20brief"], [275.25, 1398.0, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Moscow%20accused%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [210.75, 1448.25, 18.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [232.5, 1451.25, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [263.25, 1451.25, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Hezbollah%20supporters%20story%20from%20today%27s%20morning%20brief"], [287.25, 1455.0, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Hezbollah%20supporters%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [78.75, 1506.0, 18.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [101.25, 1508.25, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [131.25, 1508.25, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20The%20head%20of%20Syria%E2%80%99s%20navy%20story%20from%20today%27s%20morning%20brief"], [155.25, 1512.75, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20The%20head%20of%20Syria%E2%80%99s%20navy%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [139.5, 1579.5, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [162.75, 1582.5, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [193.5, 1582.5, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20A%20secretive%20team%20story%20from%20today%27s%20morning%20brief"], [216.75, 1587.0, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20A%20secretive%20team%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 1794.0, 36.0, 14.25, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [99.75, 1794.0, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [123.75, 1798.5, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [50.25, 1885.5, 18.75, 13.5, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [113.25, 1885.5, 18.75, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20story%20from%20today%27s%20morning%20brief"], [136.5, 1889.25, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [113.25, 1959.75, 36.0, 13.5, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [192.75, 1959.75, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [216.75, 1963.5, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 2050.5, 66.75, 14.25, "https://www.investing.com/news/world-news/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say-5065624"], [130.5, 2050.5, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Rubio%20Privately%20Doubts%20Russia%20Wants%20Peace%3B%20Kyiv%20Mall%20Strike%20Kills%20Four%20story%20from%20today%27s%20morning%20brief"], [154.5, 2055.0, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Rubio%20Privately%20Doubts%20Russia%20Wants%20Peace%3B%20Kyiv%20Mall%20Strike%20Kills%20Four%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 2141.25, 18.75, 14.25, "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc"], [82.5, 2141.25, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Iran%27s%20Guard%20Says%20Three%20Tankers%20Hit%20Mines%20in%20Hormuz%20story%20from%20today%27s%20morning%20brief"], [106.5, 2145.75, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Iran%27s%20Guard%20Says%20Three%20Tankers%20Hit%20Mines%20in%20Hormuz%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [220.5, 2273.25, 21.75, 14.25, "https://www.timesofisrael.com/liveblog_entry/amid-marathon-coalition-negotiations-eisenkot-meets-with-herzog-for-update/"], [286.5, 2273.25, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20story%20from%20today%27s%20morning%20brief"], [310.5, 2277.75, 9.75, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 2364.75, 36.75, 13.5, "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"], [100.5, 2364.75, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20story%20from%20today%27s%20morning%20brief"], [124.5, 2368.5, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 2455.5, 22.5, 14.25, "https://www.timesofisrael.com/liveblog-december-04-2026"], [86.25, 2455.5, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Man%20Indicted%20on%20Terror%20Charges%20for%20Kafr%20Qasim%20Ramming%20story%20from%20today%27s%20morning%20brief"], [110.25, 2460.0, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Man%20Indicted%20on%20Terror%20Charges%20for%20Kafr%20Qasim%20Ramming%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 2604.75, 30.75, 13.5, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [94.5, 2604.75, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20story%20from%20today%27s%20morning%20brief"], [118.5, 2608.5, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 2695.5, 30.75, 14.25, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [94.5, 2695.5, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Six%20Bennett%20MKs%20Break%20Away%20to%20Keep%20Talking%20With%20Eisenkot%20story%20from%20today%27s%20morning%20brief"], [118.5, 2699.25, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Six%20Bennett%20MKs%20Break%20Away%20to%20Keep%20Talking%20With%20Eisenkot%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [186.75, 2827.5, 24.0, 14.25, "https://www.jns.org/news/u-s-news/mamdani-admin-visibly-silent-after-suspect-charged-with-brooklyn-menorah-vandalism-city-council-member-says"], [255.0, 2827.5, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Brooklyn%20Menorah%20Vandalism%20Suspect%20Charged%3B%20Jews%20Were%2045%25%20of%20November%20Hate-Crime%20Targets%20story%20from%20today%27s%20morning%20brief"], [279.0, 2831.25, 9.75, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Brooklyn%20Menorah%20Vandalism%20Suspect%20Charged%3B%20Jews%20Were%2045%25%20of%20November%20Hate-Crime%20Targets%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 2976.0, 36.0, 14.25, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [99.75, 2976.0, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [123.75, 2980.5, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [20.25, 3050.25, 43.5, 14.25, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [107.25, 3050.25, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20story%20from%20today%27s%20morning%20brief"], [131.25, 3054.75, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [65.25, 3182.25, 18.0, 14.25, "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c"], [127.5, 3182.25, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Second%20Judge%20Blocks%20Trump%27s%20Memorial%20Arch%20story%20from%20today%27s%20morning%20brief"], [151.5, 3186.75, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Second%20Judge%20Blocks%20Trump%27s%20Memorial%20Arch%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [247.5, 3256.5, 22.5, 14.25, "https://www.timesofisrael.com/australian-security-service-warns-of-risks-of-attack-on-anniversary-of-bondi-massacre/amp/"], [314.25, 3256.5, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Australia%20Warns%20Jewish%20Groups%20of%20Copycat-Attack%20Risk%20story%20from%20today%27s%20morning%20brief"], [337.5, 3261.0, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Australia%20Warns%20Jewish%20Groups%20of%20Copycat-Attack%20Risk%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [290.25, 3290.25, 16.5, 8.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [20.25, 688.5, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Chinese%20automaker%20BYD%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p2.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 240.75, 25.5, 10.5, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [90.0, 240.75, 23.25, 10.5, "https://www.axios.com/2026/12/04/jobs-november-federal-reserve-trump"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p3.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [213.0, 269.25, 167.25, 8.25, "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"], [58.5, 489.75, 12.0, 10.5, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [77.25, 489.75, 33.0, 10.5, "https://www.reuters.com/5f374b32b07b/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p4.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 226.5, 25.5, 10.5, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [90.0, 226.5, 33.0, 10.5, "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p5.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 226.5, 33.0, 10.5, "https://www.investing.com/news/world-news/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say-5065624"], [97.5, 226.5, 57.75, 10.5, "https://www.investing.com/news/world-news/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks-5063696"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Rubio%20Privately%20Doubts%20Russia%20Wants%20Peace%3B%20Kyiv%20Mall%20Strike%20Kills%20Four%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Rubio%20Privately%20Doubts%20Russia%20Wants%20Peace%3B%20Kyiv%20Mall%20Strike%20Kills%20Four%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p6.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 191.25, 12.0, 10.5, "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Iran%27s%20Guard%20Says%20Three%20Tankers%20Hit%20Mines%20in%20Hormuz%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Iran%27s%20Guard%20Says%20Three%20Tankers%20Hit%20Mines%20in%20Hormuz%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p7.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [162.75, 269.25, 217.5, 8.25, "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped1).jpg"], [58.5, 461.25, 61.5, 10.5, "https://www.timesofisrael.com/liveblog_entry/amid-marathon-coalition-negotiations-eisenkot-meets-with-herzog-for-update/"], [126.0, 461.25, 102.75, 10.5, "https://www.timesofisrael.com/yashar-utj-law-would-have-to-significantly-boost-haredi-enlistment-to-win-over-high-court/"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p8.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 212.25, 70.5, 10.5, "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"], [135.75, 212.25, 32.25, 10.5, "https://www.brecorder.com/news/40452004"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p9.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 177.0, 61.5, 10.5, "https://www.timesofisrael.com/liveblog-december-04-2026"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Man%20Indicted%20on%20Terror%20Charges%20for%20Kafr%20Qasim%20Ramming%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Man%20Indicted%20on%20Terror%20Charges%20for%20Kafr%20Qasim%20Ramming%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p10.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 249.0, 83.25, 10.5, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [148.5, 249.0, 151.5, 10.5, "https://lakewoodjournal.com/harav-dov-lando-leans-toward-approving-draft-deal-no-signing-before-motzei-shabbos-shas/"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p11.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 191.25, 84.0, 10.5, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Six%20Bennett%20MKs%20Break%20Away%20to%20Keep%20Talking%20With%20Eisenkot%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Six%20Bennett%20MKs%20Break%20Away%20to%20Keep%20Talking%20With%20Eisenkot%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p12.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 220.5, 16.5, 10.5, "https://www.jns.org/news/u-s-news/mamdani-admin-visibly-silent-after-suspect-charged-with-brooklyn-menorah-vandalism-city-council-member-says"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Brooklyn%20Menorah%20Vandalism%20Suspect%20Charged%3B%20Jews%20Were%2045%25%20of%20November%20Hate-Crime%20Targets%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Brooklyn%20Menorah%20Vandalism%20Suspect%20Charged%3B%20Jews%20Were%2045%25%20of%20November%20Hate-Crime%20Targets%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p13.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [241.5, 269.25, 138.75, 8.25, "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg"], [58.5, 432.0, 25.5, 10.5, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [90.0, 432.0, 23.25, 10.5, "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p14.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 162.75, 60.75, 10.5, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p15.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 148.5, 12.0, 10.5, "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Second%20Judge%20Blocks%20Trump%27s%20Memorial%20Arch%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Second%20Judge%20Blocks%20Trump%27s%20Memorial%20Arch%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"w": 400.0799865722656, "h": 640.0799560546875, "img": "front/p16.jpg", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 162.75, 61.5, 10.5, "https://www.timesofisrael.com/australian-security-service-warns-of-risks-of-attack-on-anniversary-of-bondi-massacre/amp/"], [126.0, 162.75, 90.0, 10.5, "https://www.abc.net.au/news/2026-12-03/asio-warns-copycat-bondi-terror-attack-risk/107459306"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Australia%20Warns%20Jewish%20Groups%20of%20Copycat-Attack%20Risk%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Australia%20Warns%20Jewish%20Groups%20of%20Copycat-Attack%20Risk%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}], "blocks": [{"pg": 0, "r": [160.6, 174.9, 490.8, 634.1], "img": "front/b00.jpg", "svg": "front/b00.svg", "label": "", "links": [[3.0, 3.0, 484.8, 360.9, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [3.0, 451.5, 484.8, 179.6, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [3.0, 361.24, 484.8, 47.0, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20story%20from%20today%27s%20morning%20brief"], [3.0, 404.5, 484.8, 47.0, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [655.0, 169.64, 120.0, 881.36], "img": "front/b01.jpg", "svg": "front/b01.svg", "label": "", "links": [[3.0, 0.36, 114.0, 2.64, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [80.92, 38.3, 36.08, 27.12, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [80.92, 65.42, 36.08, 4.09, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [76.86, 69.51, 40.14, 27.11, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [83.59, 131.92, 33.41, 31.21, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [3.0, 163.13, 114.0, 5.17, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [92.31, 168.3, 24.69, 14.4, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [85.96, 214.7, 31.04, 14.4, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [3.0, 229.1, 114.0, 649.26, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [3.0, 3.0, 114.0, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [3.0, 34.21, 77.92, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [3.0, 65.42, 73.86, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [3.0, 96.63, 114.0, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [3.0, 127.84, 80.59, 35.3, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [3.0, 168.3, 89.31, 17.6, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [3.0, 182.7, 114.0, 17.6, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [3.0, 197.1, 114.0, 17.6, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [3.0, 211.5, 82.96, 17.6, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [48.22, 183.59, 92.46, 86.09], "img": "front/b02.jpg", "svg": "front/b02.svg", "label": "", "links": []}, {"pg": 0, "r": [36.0, 279.28, 117.0, 65.4], "img": "front/b03.jpg", "svg": "front/b03.svg", "label": "", "links": [[3.0, 3.0, 9.25, 11.4, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [71.97, 3.0, 42.03, 11.4, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [3.0, 14.4, 111.0, 48.0, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [12.25, 3.0, 59.72, 11.4, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [36.0, 360.88, 117.0, 65.4], "img": "front/b04.jpg", "svg": "front/b04.svg", "label": "", "links": [[3.0, 3.0, 9.4, 11.4, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [102.9, 3.0, 11.1, 11.4, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [3.0, 14.4, 111.0, 48.0, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [12.4, 3.0, 90.5, 11.4, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [37.0, 405.08, 115.52, 62.4], "img": "front/b05.jpg", "svg": "front/b05.svg", "label": "", "links": []}, {"pg": 0, "r": [36.0, 467.48, 117.0, 116.02], "img": "front/b06.jpg", "svg": "front/b06.svg", "label": "", "links": [[3.0, 44.92, 9.7, 11.83, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [101.56, 44.92, 12.44, 11.83, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [3.0, 56.94, 111.0, 56.08, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [12.7, 44.92, 7.48, 11.83, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [18.68, 44.92, 66.8, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [83.98, 44.92, 17.58, 11.83, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [36.0, 584.6, 117.0, 224.5], "img": "front/b07.jpg", "svg": "front/b07.svg", "label": "", "links": [[3.0, 3.0, 9.7, 11.83, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [82.67, 3.0, 31.33, 11.83, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [3.0, 15.02, 111.0, 65.68, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [12.7, 3.0, 64.03, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [75.23, 3.0, 7.44, 11.83, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [3.0, 87.8, 9.7, 12.02, "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"], [53.68, 87.8, 60.32, 12.02, "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"], [3.0, 99.82, 111.0, 27.28, "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"], [12.7, 87.8, 40.98, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [3.0, 134.2, 9.7, 11.83, "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"], [100.82, 134.2, 13.18, 11.83, "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"], [3.0, 146.22, 111.0, 75.28, "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"], [12.7, 134.2, 58.68, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [69.88, 134.2, 9.95, 11.83, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [78.33, 134.2, 22.49, 12.02, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [160.6, 813.71, 120.0, 688.29], "img": "front/b08.jpg", "svg": "front/b08.svg", "label": "", "links": [[3.0, 151.43, 114.0, 533.86, "https://www.timesofisrael.com/liveblog_entry/amid-marathon-coalition-negotiations-eisenkot-meets-with-herzog-for-update/"], [3.0, 3.0, 114.0, 148.43, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [284.0, 802.15, 370.72, 257.85], "img": "front/b09.jpg", "svg": "front/b09.svg", "label": "", "links": [[3.0, 81.75, 361.4, 173.1, "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"], [3.0, 14.17, 361.4, 67.57, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [36.0, 858.27, 117.0, 509.8], "img": "front/b10.jpg", "svg": "front/b10.svg", "label": "", "links": [[3.0, 3.0, 111.0, 59.4, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [3.0, 75.0, 111.0, 59.4, "https://www.investing.com/news/world-news/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say-5065624"]]}, {"pg": 0, "r": [531.4, 1056.0, 243.6, 446.0], "img": "front/b11.jpg", "svg": "front/b11.svg", "label": "", "links": [[3.0, 3.0, 237.6, 7.46, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [3.0, 157.36, 237.6, 285.64, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [3.0, 10.46, 237.6, 146.9, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [289.11, 1065.36, 233.86, 130.3], "img": "front/b12.jpg", "svg": "front/b12.svg", "label": "", "links": []}, {"pg": 0, "r": [289.21, 1200.0, 109.96, 64.5], "img": "front/b13.jpg", "svg": "front/b13.svg", "label": "", "links": []}, {"pg": 0, "r": [413.28, 1200.0, 109.03, 64.5], "img": "front/b14.jpg", "svg": "front/b14.svg", "label": "", "links": []}, {"pg": 0, "r": [284.0, 1276.0, 244.1, 226.0], "img": "front/b15.jpg", "svg": "front/b15.svg", "label": "", "links": [[3.0, 3.0, 238.1, 8.15, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [3.0, 103.63, 238.1, 119.37, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [3.0, 11.15, 238.1, 92.48, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 0, "r": [37.0, 1374.1, 114.9, 57.5], "img": "front/b16.jpg", "svg": "front/b16.svg", "label": "", "links": []}, {"pg": 0, "r": [289.11, 1486.82, 109.98, 80.98], "img": "front/b17.jpg", "svg": "front/b17.svg", "label": "", "links": []}, {"pg": 0, "r": [412.61, 1486.86, 110.36, 80.94], "img": "front/b18.jpg", "svg": "front/b18.svg", "label": "", "links": []}, {"pg": 1, "r": [6.0, 12.23, 388.08, 197.57], "img": "front/b19.jpg", "svg": "front/b19.svg", "label": "", "links": [[156.75, 3.52, 60.75, 19.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20the%20December%204%2C%202026%20morning%20brief%20aloud%20as%20voice%20memos%2C%20one%20per%20story%2C%20in%20order."], [267.75, 29.02, 64.5, 9.0, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [99.0, 68.02, 175.5, 56.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [119.25, 122.77, 135.75, 56.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [235.5, 184.27, 79.5, 9.0, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"]]}, {"pg": 1, "r": [6.0, 224.53, 388.08, 461.37], "img": "front/b20.jpg", "svg": "front/b20.svg", "label": "", "links": [[168.75, 119.72, 16.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [189.0, 122.72, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [219.75, 122.72, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20tumbled%20story%20from%20today%27s%20morning%20brief"], [243.0, 126.47, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Bitcoin%20tumbled%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [96.0, 177.47, 15.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [114.75, 179.72, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [145.5, 179.72, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20OpenAI%20is%20falling%20behind%20story%20from%20today%27s%20morning%20brief"], [169.5, 184.22, 9.75, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20OpenAI%20is%20falling%20behind%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [121.5, 251.72, 15.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [141.0, 253.97, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [171.75, 253.97, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20The%20organization%20story%20from%20today%27s%20morning%20brief"], [195.0, 258.47, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20The%20organization%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [48.0, 308.72, 15.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [67.5, 311.72, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [98.25, 311.72, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20STMicroelectronics%20story%20from%20today%27s%20morning%20brief"], [121.5, 316.22, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20STMicroelectronics%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [330.75, 366.47, 16.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [14.25, 385.97, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [45.0, 385.97, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Mistral%20plans%20to%20release%20story%20from%20today%27s%20morning%20brief"], [68.25, 389.72, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Mistral%20plans%20to%20release%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [276.75, 440.72, 18.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [299.25, 442.97, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [329.25, 442.97, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Chinese%20automaker%20BYD%20story%20from%20today%27s%20morning%20brief"]]}, {"pg": 1, "r": [6.0, 701.95, 388.08, 229.94], "img": "front/b21.jpg", "svg": "front/b21.svg", "label": "", "links": [[51.0, 37.55, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [73.5, 39.8, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [104.25, 39.8, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Hershey%20has%20agreed%20story%20from%20today%27s%20morning%20brief"], [128.25, 44.3, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Hershey%20has%20agreed%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [160.5, 94.55, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [183.0, 97.55, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [213.75, 97.55, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Safran%20agreed%20to%20buy%20story%20from%20today%27s%20morning%20brief"], [237.75, 102.05, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Safran%20agreed%20to%20buy%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 152.3, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [36.75, 155.3, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [67.5, 155.3, 18.75, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Novo%20Nordisk%20said%20story%20from%20today%27s%20morning%20brief"], [91.5, 159.05, 9.75, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Novo%20Nordisk%20said%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [249.75, 209.3, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [272.25, 212.3, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [303.0, 212.3, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Meta%20Platforms%20story%20from%20today%27s%20morning%20brief"], [327.0, 216.8, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Meta%20Platforms%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 1, "r": [6.0, 940.3, 388.08, 659.85], "img": "front/b22.jpg", "svg": "front/b22.svg", "label": "", "links": [[316.5, 102.95, 20.25, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [14.25, 120.2, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [37.5, 122.45, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [67.5, 122.45, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Nvidia%E2%80%99s%20Huang%20story%20from%20today%27s%20morning%20brief"], [91.5, 126.95, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Nvidia%E2%80%99s%20Huang%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 210.95, 16.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [33.75, 213.95, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [64.5, 213.95, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Secretary%20of%20State%20story%20from%20today%27s%20morning%20brief"], [88.5, 217.7, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Secretary%20of%20State%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 285.2, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [36.75, 288.2, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [67.5, 288.2, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bipartisan%20lawmakers%20story%20from%20today%27s%20morning%20brief"], [91.5, 291.95, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Bipartisan%20lawmakers%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [82.5, 359.45, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [105.75, 362.45, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [136.5, 362.45, 18.75, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Trump%20signed%20story%20from%20today%27s%20morning%20brief"], [159.75, 366.2, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Trump%20signed%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [192.0, 450.2, 20.25, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [215.25, 453.2, 26.25, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [246.0, 453.2, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Moscow%20accused%20story%20from%20today%27s%20morning%20brief"], [269.25, 457.7, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Moscow%20accused%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [204.75, 507.95, 18.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [226.5, 510.95, 26.25, 13.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [257.25, 510.95, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Hezbollah%20supporters%20story%20from%20today%27s%20morning%20brief"], [281.25, 514.7, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Hezbollah%20supporters%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [72.75, 565.7, 18.75, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [95.25, 567.95, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [125.25, 567.95, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20The%20head%20of%20Syria%E2%80%99s%20navy%20story%20from%20today%27s%20morning%20brief"], [149.25, 572.45, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20The%20head%20of%20Syria%E2%80%99s%20navy%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [133.5, 639.2, 19.5, 16.5, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [156.75, 642.2, 25.5, 14.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"], [187.5, 642.2, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20A%20secretive%20team%20story%20from%20today%27s%20morning%20brief"], [210.75, 646.7, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20A%20secretive%20team%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 1, "r": [6.0, 1628.17, 388.08, 79.98], "img": "front/b23.jpg", "svg": "front/b23.svg", "label": "", "links": []}, {"pg": 1, "r": [6.0, 1720.45, 388.08, 438.52], "img": "front/b24.jpg", "svg": "front/b24.svg", "label": "", "links": [[14.25, 73.55, 36.0, 14.25, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [93.75, 73.55, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [117.75, 78.05, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [44.25, 165.05, 18.75, 13.5, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [107.25, 165.05, 18.75, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20story%20from%20today%27s%20morning%20brief"], [130.5, 168.8, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [107.25, 239.3, 36.0, 13.5, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [186.75, 239.3, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [210.75, 243.05, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 330.05, 66.75, 14.25, "https://www.investing.com/news/world-news/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say-5065624"], [124.5, 330.05, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Rubio%20Privately%20Doubts%20Russia%20Wants%20Peace%3B%20Kyiv%20Mall%20Strike%20Kills%20Four%20story%20from%20today%27s%20morning%20brief"], [148.5, 334.55, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Rubio%20Privately%20Doubts%20Russia%20Wants%20Peace%3B%20Kyiv%20Mall%20Strike%20Kills%20Four%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 420.8, 18.75, 14.25, "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc"], [76.5, 420.8, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Iran%27s%20Guard%20Says%20Three%20Tankers%20Hit%20Mines%20in%20Hormuz%20story%20from%20today%27s%20morning%20brief"], [100.5, 425.3, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Iran%27s%20Guard%20Says%20Three%20Tankers%20Hit%20Mines%20in%20Hormuz%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 1, "r": [6.0, 2168.05, 388.08, 304.67], "img": "front/b25.jpg", "svg": "front/b25.svg", "label": "", "links": [[214.5, 105.2, 21.75, 14.25, "https://www.timesofisrael.com/liveblog_entry/amid-marathon-coalition-negotiations-eisenkot-meets-with-herzog-for-update/"], [280.5, 105.2, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20story%20from%20today%27s%20morning%20brief"], [304.5, 109.7, 9.75, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 196.7, 36.75, 13.5, "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"], [94.5, 196.7, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20story%20from%20today%27s%20morning%20brief"], [118.5, 200.45, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 287.45, 22.5, 14.25, "https://www.timesofisrael.com/liveblog-december-04-2026"], [80.25, 287.45, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Man%20Indicted%20on%20Terror%20Charges%20for%20Kafr%20Qasim%20Ramming%20story%20from%20today%27s%20morning%20brief"], [104.25, 291.95, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Man%20Indicted%20on%20Terror%20Charges%20for%20Kafr%20Qasim%20Ramming%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 1, "r": [6.0, 2482.3, 388.08, 230.42], "img": "front/b26.jpg", "svg": "front/b26.svg", "label": "", "links": [[14.25, 122.45, 30.75, 13.5, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [88.5, 122.45, 19.5, 13.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20story%20from%20today%27s%20morning%20brief"], [112.5, 126.2, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 213.2, 30.75, 14.25, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [88.5, 213.2, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Six%20Bennett%20MKs%20Break%20Away%20to%20Keep%20Talking%20With%20Eisenkot%20story%20from%20today%27s%20morning%20brief"], [112.5, 216.95, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Six%20Bennett%20MKs%20Break%20Away%20to%20Keep%20Talking%20With%20Eisenkot%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 1, "r": [6.0, 2721.55, 388.08, 123.6], "img": "front/b27.jpg", "svg": "front/b27.svg", "label": "", "links": [[180.75, 105.95, 24.0, 14.25, "https://www.jns.org/news/u-s-news/mamdani-admin-visibly-silent-after-suspect-charged-with-brooklyn-menorah-vandalism-city-council-member-says"], [249.0, 105.95, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Brooklyn%20Menorah%20Vandalism%20Suspect%20Charged%3B%20Jews%20Were%2045%25%20of%20November%20Hate-Crime%20Targets%20story%20from%20today%27s%20morning%20brief"], [273.0, 109.7, 9.75, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Brooklyn%20Menorah%20Vandalism%20Suspect%20Charged%3B%20Jews%20Were%2045%25%20of%20November%20Hate-Crime%20Targets%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 1, "r": [6.0, 2853.55, 388.08, 214.42], "img": "front/b28.jpg", "svg": "front/b28.svg", "label": "", "links": [[14.25, 122.45, 36.0, 14.25, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [93.75, 122.45, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [117.75, 126.95, 10.5, 8.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [14.25, 196.7, 43.5, 14.25, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [101.25, 196.7, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20story%20from%20today%27s%20morning%20brief"], [125.25, 201.2, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 1, "r": [6.0, 3077.05, 388.08, 197.85], "img": "front/b29.jpg", "svg": "front/b29.svg", "label": "", "links": [[59.25, 105.2, 18.0, 14.25, "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c"], [121.5, 105.2, 19.5, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Second%20Judge%20Blocks%20Trump%27s%20Memorial%20Arch%20story%20from%20today%27s%20morning%20brief"], [145.5, 109.7, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Second%20Judge%20Blocks%20Trump%27s%20Memorial%20Arch%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."], [241.5, 179.45, 22.5, 14.25, "https://www.timesofisrael.com/australian-security-service-warns-of-risks-of-attack-on-anniversary-of-bondi-massacre/amp/"], [308.25, 179.45, 18.75, 14.25, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Australia%20Warns%20Jewish%20Groups%20of%20Copycat-Attack%20Risk%20story%20from%20today%27s%20morning%20brief"], [331.5, 183.95, 10.5, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Australia%20Warns%20Jewish%20Groups%20of%20Copycat-Attack%20Risk%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 1, "r": [6.0, 3285.78, 388.08, 47.68], "img": "front/b30.jpg", "svg": "front/b30.svg", "label": "", "links": [[284.25, 4.47, 16.5, 8.25, "https://cdn.freedomforum.org/dfp/pdf4/WSJ.pdf"]]}, {"pg": 2, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b31.jpg", "svg": "front/b31.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 240.75, 25.5, 10.5, "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"], [90.0, 240.75, 23.25, 10.5, "https://www.axios.com/2026/12/04/jobs-november-federal-reserve-trump"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Economy%20Unexpectedly%20Shed%206%2C000%20Jobs%20in%20November%3B%20Unemployment%20Dips%20to%204%25%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 3, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b32.jpg", "svg": "front/b32.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [213.0, 269.25, 167.25, 8.25, "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"], [58.5, 489.75, 12.0, 10.5, "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"], [77.25, 489.75, 33.0, 10.5, "https://www.reuters.com/5f374b32b07b/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Senators%20of%20Both%20Parties%20Batter%20Huang%20Over%20Chips%20and%20China%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 4, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b33.jpg", "svg": "front/b33.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 226.5, 25.5, 10.5, "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"], [90.0, 226.5, 33.0, 10.5, "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Bitcoin%20Plunges%2012%25%20on%20Fears%20AI%20Could%20Crack%20Encryption%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 5, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b34.jpg", "svg": "front/b34.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 226.5, 33.0, 10.5, "https://www.investing.com/news/world-news/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say-5065624"], [97.5, 226.5, 57.75, 10.5, "https://www.investing.com/news/world-news/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks-5063696"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Rubio%20Privately%20Doubts%20Russia%20Wants%20Peace%3B%20Kyiv%20Mall%20Strike%20Kills%20Four%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Rubio%20Privately%20Doubts%20Russia%20Wants%20Peace%3B%20Kyiv%20Mall%20Strike%20Kills%20Four%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 6, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b35.jpg", "svg": "front/b35.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 191.25, 12.0, 10.5, "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Iran%27s%20Guard%20Says%20Three%20Tankers%20Hit%20Mines%20in%20Hormuz%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Iran%27s%20Guard%20Says%20Three%20Tankers%20Hit%20Mines%20in%20Hormuz%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 7, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b36.jpg", "svg": "front/b36.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [162.75, 269.25, 217.5, 8.25, "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped1).jpg"], [58.5, 461.25, 61.5, 10.5, "https://www.timesofisrael.com/liveblog_entry/amid-marathon-coalition-negotiations-eisenkot-meets-with-herzog-for-update/"], [126.0, 461.25, 102.75, 10.5, "https://www.timesofisrael.com/yashar-utj-law-would-have-to-significantly-boost-haredi-enlistment-to-win-over-high-court/"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Eisenkot%20Meets%20Herzog%20as%20Mandate%20Nears%20Sunday%20Deadline%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 8, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b37.jpg", "svg": "front/b37.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 212.25, 70.5, 10.5, "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"], [135.75, 212.25, 32.25, 10.5, "https://www.brecorder.com/news/40452004"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Stabilization%20Force%20to%20Enter%20Gaza%20Within%2060%20Days%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 9, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b38.jpg", "svg": "front/b38.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 177.0, 61.5, 10.5, "https://www.timesofisrael.com/liveblog-december-04-2026"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Man%20Indicted%20on%20Terror%20Charges%20for%20Kafr%20Qasim%20Ramming%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Man%20Indicted%20on%20Terror%20Charges%20for%20Kafr%20Qasim%20Ramming%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 10, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b39.jpg", "svg": "front/b39.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 249.0, 83.25, 10.5, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [148.5, 249.0, 151.5, 10.5, "https://lakewoodjournal.com/harav-dov-lando-leans-toward-approving-draft-deal-no-signing-before-motzei-shabbos-shas/"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Gedolei%20Yisrael%20Weigh%20UTJ-Yashar%20Framework%3B%20No%20Signing%20Before%20Motzei%20Shabbos%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 11, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b40.jpg", "svg": "front/b40.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 191.25, 84.0, 10.5, "https://www.theyeshivaworld.com/news/israel-news/2632475/ywn-exclusive-inside-the-chareidi-coalition-negotiations-as-gedolei-yisrael-face-historic-decision-on-joining-eisenkot-government.html"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Six%20Bennett%20MKs%20Break%20Away%20to%20Keep%20Talking%20With%20Eisenkot%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Six%20Bennett%20MKs%20Break%20Away%20to%20Keep%20Talking%20With%20Eisenkot%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 12, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b41.jpg", "svg": "front/b41.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 220.5, 16.5, 10.5, "https://www.jns.org/news/u-s-news/mamdani-admin-visibly-silent-after-suspect-charged-with-brooklyn-menorah-vandalism-city-council-member-says"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Brooklyn%20Menorah%20Vandalism%20Suspect%20Charged%3B%20Jews%20Were%2045%25%20of%20November%20Hate-Crime%20Targets%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Brooklyn%20Menorah%20Vandalism%20Suspect%20Charged%3B%20Jews%20Were%2045%25%20of%20November%20Hate-Crime%20Targets%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 13, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b42.jpg", "svg": "front/b42.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [241.5, 269.25, 138.75, 8.25, "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg"], [58.5, 432.0, 25.5, 10.5, "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"], [90.0, 432.0, 23.25, 10.5, "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Tesla%20and%20SpaceX%20Aim%20for%20Merger%20Deal%20by%20Christmas%2C%20but%20No%20Agreement%20Yet%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 14, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b43.jpg", "svg": "front/b43.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 162.75, 60.75, 10.5, "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20OpenAI%20Said%20to%20Trail%20Its%20Internal%20Revenue%20Targets%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 15, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b44.jpg", "svg": "front/b44.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 148.5, 12.0, 10.5, "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Second%20Judge%20Blocks%20Trump%27s%20Memorial%20Arch%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Second%20Judge%20Blocks%20Trump%27s%20Memorial%20Arch%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}, {"pg": 16, "r": [0.0, 0.0, 400.08, 640.08], "img": "front/b45.jpg", "svg": "front/b45.svg", "label": "Story card", "links": [[274.5, 15.0, 60.0, 8.25, "grokbot://app/v1/agent?id=2b386266-46b2-4ac1-a152-aa1d695adc5a"], [58.5, 162.75, 61.5, 10.5, "https://www.timesofisrael.com/australian-security-service-warns-of-risks-of-attack-on-anniversary-of-bondi-massacre/amp/"], [126.0, 162.75, 90.0, 10.5, "https://www.abc.net.au/news/2026-12-03/asio-warns-copycat-bondi-terror-attack-risk/107459306"], [345.75, 615.0, 12.75, 10.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Show%20me%20the%20Australia%20Warns%20Jewish%20Groups%20of%20Copycat-Attack%20Risk%20story%20from%20today%27s%20morning%20brief"], [370.5, 616.5, 9.75, 7.5, "grokbot://app/v1/prompt?id=2b386266-46b2-4ac1-a152-aa1d695adc5a&text=Read%20me%20this%20story%20aloud%20as%20a%20voice%20memo%3A%20Australia%20Warns%20Jewish%20Groups%20of%20Copycat-Attack%20Risk%20%28from%20the%20December%204%2C%202026%20morning%20brief%29."]]}], "nav": {"prev": [190, 260], "next": [500, 290], "top": 11}};
+const root = document.documentElement;
+const PG = D.pages || [{ w: D.w, h: D.h, img: 'front/page.jpg', links: D.links || [] }];
+const pbs = PG.map((P, k) => {
+  const el = document.createElement('div');
+  el.className = 'pagebox' + (P.w < 500 && PG.length > 1 ? ' narrow' : '');
+  el.style.setProperty('--ar', P.w + ' / ' + P.h);
+  el.innerHTML = '<img class="page main" src="' + P.img + '" alt="' + (k === 0 ? 'Front page' : 'Page ' + (k + 1)) + '" draggable="false"' + (k > 1 ? ' loading="lazy"' : '') + '>' +
+    (P.alt ? '<img class="page alt" alt="Printed page" draggable="false">' : '') +
+    (k === 0 ? '<div class="ednav prev" id="edprev" hidden></div><div class="ednav next" id="ednext" hidden></div>' : '');
+  document.getElementById('pages').appendChild(el); return el;
+});
+const pb = pbs[0];
+let curP = PG[0];
+const stage = document.getElementById('stage');
+const card = document.getElementById('card'), lo = document.getElementById('lo'), hi = document.getElementById('hi');
+const vec = document.getElementById('vec'), cl = document.getElementById('cl');
+const xb = document.getElementById('x');
+const pct = (v, t) => (100 * v / t) + '%';
+const TAP_MS = 350, TAP_PX = 10, MAX_Z = 4, DBL_Z = 2.5;
+function mkLink(l, w, h, cls) {
+  const a = document.createElement('a');
+  a.className = 'lk ' + cls; a.href = l[4];
+  if (/^https?:/.test(l[4])) { a.target = '_blank'; a.rel = 'noopener'; }
+  a.style.left = pct(l[0], w); a.style.top = pct(l[1], h); a.style.width = pct(l[2], w); a.style.height = pct(l[3], h);
+  a.addEventListener('click', e => {
+    if (cls === 'cz' && (moved || pinching || suppressClick)) { e.preventDefault(); e.stopPropagation(); }
+    else e.stopPropagation();
+  });
+  return a;
+}
+function papercut(seed) {
+  let s = seed * 9301 + 49297; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+  const pts = [], n = 22, j = () => (rnd() * 0.5).toFixed(3);
+  for (let i = 0; i <= n; i++) pts.push(`${(100 * i / n).toFixed(2)}% ${j()}%`);
+  for (let i = 0; i <= n; i++) pts.push(`calc(100% - ${j()}%) ${(100 * i / n).toFixed(2)}%`);
+  for (let i = n; i >= 0; i--) pts.push(`${(100 * i / n).toFixed(2)}% calc(100% - ${j()}%)`);
+  for (let i = n; i >= 0; i--) pts.push(`${j()}% ${(100 * i / n).toFixed(2)}%`);
+  return `polygon(${pts.join(',')})`;
+}
+const blkEls = D.blocks.map((b, i) => {
+  const d = document.createElement('div');
+  d.className = 'blk'; d.setAttribute('role', 'button'); d.setAttribute('aria-label', b.label || 'Story');
+  const P = PG[b.pg || 0];
+  d.style.left = pct(b.r[0], P.w); d.style.top = pct(b.r[1], P.h); d.style.width = pct(b.r[2], P.w); d.style.height = pct(b.r[3], P.h);
+  d.addEventListener('click', e => {
+    // A link overlay always wins: if one sits under the pointer, open it instead of zooming.
+    const under = document.elementsFromPoint(e.clientX, e.clientY).find(n => n.matches && n.matches('a.lk.pg'));
+    if (under) { e.preventDefault(); under.click(); return; }
+    openBlk(i);
+  });
+  d.addEventListener('pointerdown', () => loadVec(i));   // start the vector fetch ~100ms before the click
+  pbs[b.pg || 0].appendChild(d); return d;
+});
+PG.forEach((P, k) => (P.links || []).forEach(l => pbs[k].appendChild(mkLink(l, P.w, P.h, 'pg'))));
+/* barcode toggle: flip the edited front page to the real printed page (and back) */
+PG.forEach((P, k) => {
+  if (!P.alt || !P.tg) return;
+  const box = pbs[k], altImg = box.querySelector('img.alt');
+  const mk = (r, cls) => {
+    const a = document.createElement('a'); a.href = '#'; a.className = 'lk pg ' + cls; a.setAttribute('role', 'button');
+    a.setAttribute('aria-label', 'Flip between the edited front page and the printed page');
+    a.style.left = pct(r[0], P.w); a.style.top = pct(r[1], P.h); a.style.width = pct(r[2], P.w); a.style.height = pct(r[3], P.h);
+    a.addEventListener('click', e => {
+      e.preventDefault(); e.stopPropagation();
+      if (!altImg.getAttribute('src')) altImg.src = P.alt;
+      box.classList.toggle('flipped');
+    });
+    box.appendChild(a);
+  };
+  mk(P.tg, 'tg'); mk(P.tgb || P.tg, 'tgb');
+});
+
+/* ---- geometry: card = paper with padding; content (bw x bh pdf units) sits inside the padding ---- */
+let cur = -1, busy = false, cardLinks = [], savedY = 0, cpath = '';
+let fitS = 1, startS = 1, minS = 1, maxS = 4, x = 0, y = 0, s = 1, sb = 1;  // sb: scale the DOM is laid out at (crisp)
+let bw = 1, bh = 1, padX = 0, padT = 0, padB = 0, CW = 1, CH = 1;
+let moved = false, pinching = false, gesturePinch = false, suppressClick = false;
+const DUR = 420;
+const ease = t => 1 - Math.pow(1 - t, 3.2);
+
+function margin() { return innerWidth < 700 ? 14 : 36; }
+function planGeometry(b) {
+  const vw = innerWidth, vh = innerHeight, m = margin();
+  bw = b.r[2]; bh = b.r[3];
+  let f = (vw - 2 * m) / (bw * 1.1);
+  for (let k = 0; k < 4; k++) {            // pad = 5% of width (min 16 css px at fit; top band holds the X)
+    padX = Math.max(0.05 * bw, 16 / f);
+    padT = Math.max(padX, 44 / f);
+    padB = padX;
+    f = (vw - 2 * m) / (bw + 2 * padX);
+  }
+  CW = bw + 2 * padX; CH = padT + bh + padB;
+  const phone = vw < 700;
+  let st = Math.min(f, phone ? 2.6 : 2.45);                // start: padded width fits the screen (capped for small blocks)
+  if (CH * st > vh - 2 * m && CW * st < vw * 0.55) st = Math.max(Math.min(st, (vh - 2 * m) / CH), phone ? 1.9 : 1.75);
+  if (phone) st = Math.max(st, Math.min(1.15, f * 2));     // phones: start readable and pan sideways for wide clippings
+  startS = st; fitS = st;
+  minS = Math.min(st, f, (vh - 2 * m) / CH);               // pinch out to see the whole clipping
+  maxS = Math.max(minS * MAX_Z, st * 3);
+}
+function layout() {                       // real pixel size at the base scale sb (WebKit rasterizes at layout size)
+  card.style.width = CW * sb + 'px'; card.style.height = CH * sb + 'px';
+  for (const e of [lo, hi, cl]) { e.style.left = padX * sb + 'px'; e.style.top = padT * sb + 'px'; e.style.width = bw * sb + 'px'; e.style.height = bh * sb + 'px'; }
+  lo.style.backgroundSize = `${100 * curP.w / bw}% ${100 * curP.h / bh}%`;
+  const b = D.blocks[cur]; if (b) lo.style.backgroundPosition = `${100 * b.r[0] / (curP.w - bw || 1)}% ${100 * b.r[1] / (curP.h - bh || 1)}%`;
+  if (vst) { vec.style.left = vst.lx * sb + 'px'; vec.style.top = vst.ly * sb + 'px'; vec.style.width = vst.w * sb + 'px'; vec.style.height = vst.h * sb + 'px'; }
+}
+function gestureActive() { return fingers.size > 0 || gliding || mouseDown; }
+function settle() {                       // bake the zoom into layout: no scale() left, no will-change -> crisp re-raster
+  if (cur < 0) return;
+  if (Math.abs(s - sb) > 1e-6) { sb = s; layout(); }
+  if (!gestureActive()) card.classList.remove('live');
+  apply();
+}
+const svgCache = new Map(), svgPending = new Map();
+function loadVec(i) {
+  if (svgCache.has(i) || svgPending.has(i) || !D.blocks[i].svg) return;
+  const pr = fetch(D.blocks[i].svg).then(r => r.ok ? r.text() : Promise.reject()).then(t => {
+    svgCache.set(i, t.replace(/<\?xml[^>]*>/, '')); svgPending.delete(i);
+    if (cur === i && !busy) mountVec();
+  }).catch(() => svgPending.delete(i));
+  svgPending.set(i, pr);
+}
+let vst = null, vecFor = -1, commitRaf = 0, commitTimer = 0, vecLive = false, unveilT = 0;
+function mountVec() {
+  if (cur < 0 || !svgCache.has(cur)) return;
+  if (vecFor !== cur) { vec.innerHTML = svgCache.get(cur); vecFor = cur; const sv = vec.firstElementChild; if (sv) { sv.removeAttribute('width'); sv.removeAttribute('height'); sv.setAttribute('preserveAspectRatio', 'none'); } }
+  commit();
+}
+function commit() {                         // window the vector to what's on screen (+25%); not every pan frame
+  commitRaf = 0; clearTimeout(commitTimer); commitTimer = 0;
+  if (cur < 0 || busy || !isFinite(x + y + s)) return;
+  settle();
+  if (vecFor !== cur) return;
+  const sv = vec.firstElementChild; if (!sv) return;
+  const vw = innerWidth, vh = innerHeight;
+  const cx = x + padX * s, cy = y + padT * s, cw = bw * s, ch = bh * s;
+  const X0 = Math.max(cx, -0.25 * vw), Y0 = Math.max(cy, -0.25 * vh), X1 = Math.min(cx + cw, 1.25 * vw), Y1 = Math.min(cy + ch, 1.25 * vh);
+  if (X1 <= X0 || Y1 <= Y0) return;
+  const vbX = (X0 - cx) / s, vbY = (Y0 - cy) / s, vbW = (X1 - X0) / s, vbH = (Y1 - Y0) / s;
+  sv.setAttribute('viewBox', `${vbX} ${vbY} ${vbW} ${vbH}`);
+  vst = { lx: padX + vbX, ly: padT + vbY, w: vbW, h: vbH };
+  vec.style.left = vst.lx * sb + 'px'; vec.style.top = vst.ly * sb + 'px';
+  vec.style.width = vst.w * sb + 'px'; vec.style.height = vst.h * sb + 'px';
+  vec.style.transform = 'none'; vec.style.display = 'block';
+  if (!vecLive) {                           // keep the raster visible a moment: a big SVG can take a few hundred ms to paint (WebKit)
+    vecLive = true; clearTimeout(unveilT);
+    unveilT = setTimeout(() => { if (cur >= 0 && vecLive) { hi.classList.remove('ok'); lo.style.visibility = 'hidden'; } }, 700);
+  }
+}
+function liveVec() {                         // the card's scale already zooms the vector; only recommit if the window is missed
+  if (!vst || vecFor !== cur) return;
+  const vw = innerWidth, vh = innerHeight;
+  const r0 = x + vst.lx * s, r1 = r0 + vst.w * s, t0 = y + vst.ly * s, t1 = t0 + vst.h * s;
+  const cx = x + padX * s, cy = y + padT * s;
+  const vx0 = Math.max(0, cx), vx1 = Math.min(vw, cx + bw * s), vy0 = Math.max(0, cy), vy1 = Math.min(vh, cy + bh * s);
+  const miss = r0 > vx0 + 0.5 || r1 < vx1 - 0.5 || t0 > vy0 + 0.5 || t1 < vy1 - 0.5;
+  if (!miss) return;
+  const delay = gliding ? 140 : 80;
+  if (!commitTimer) commitTimer = setTimeout(() => { commitTimer = 0; commit(); }, delay);
+}
+function apply() {
+  const k = s / sb;
+  if (Math.abs(k - 1) < 1e-6) {               // settled: whole-pixel translate only, so WebKit paints text/SVG at full res
+    card.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px)`;
+  } else {                                     // mid-gesture: cheap GPU scale of the last crisp raster
+    card.classList.add('live');
+    card.style.transform = `translate3d(${x}px,${y}px,0) scale(${k})`;
+  }
+  const clip = (s / fitS) < 1.7 ? cpath : 'none';
+  if (card.dataset.clip !== clip) { card.style.clipPath = card.style.webkitClipPath = clip; card.dataset.clip = clip; }
+  card.dataset.scale = String(+(s / fitS).toFixed(3));
+  liveVec();
+  placeX();
+}
+function placeX() {
+  if (cur < 0 || !root.classList.contains('settled')) return;
+  const sz = 34, pad = 5;
+  const left = Math.min(Math.max(x + CW * s - pad - sz, 8), innerWidth - 8 - sz);
+  const top = Math.min(Math.max(y + pad, 8), innerHeight - 8 - sz);
+  xb.style.left = left + 'px'; xb.style.top = top + 'px';
+}
+function bounds() {
+  const m = margin(), vw = innerWidth, vh = innerHeight, cw = CW * s, ch = CH * s;
+  const midX = (vw - cw) / 2, midY = (vh - ch) / 2;
+  return {
+    minX: cw >= vw - 2 * m ? vw - m - cw : midX,
+    maxX: cw >= vw - 2 * m ? m : midX,
+    minY: ch >= vh - 2 * m ? vh - m - ch : midY,
+    maxY: ch >= vh - 2 * m ? m : midY,
+  };
+}
+function rubberDelta(over) { return over * 0.55 / (1 + over / 240); }
+function rubberAxis(v, lo, hi) {
+  if (v < lo) return lo - rubberDelta(lo - v);
+  if (v > hi) return hi + rubberDelta(v - hi);
+  return v;
+}
+function rubberXY() { const b = bounds(); x = rubberAxis(x, b.minX, b.maxX); y = rubberAxis(y, b.minY, b.maxY); }
+function rubberScale(sc) {
+  if (sc < minS) return minS - rubberDelta((minS - sc) * 180) / 180;
+  if (sc > maxS) return maxS + rubberDelta((sc - maxS) * 180) / 180;
+  return sc;
+}
+function clampPan() { const b = bounds(); x = Math.min(b.maxX, Math.max(b.minX, x)); y = Math.min(b.maxY, Math.max(b.minY, y)); }
+
+const TAU = 325, FLICK_MIN = 0.28;
+let gliding = false, vx = 0, vy = 0, samples = [];
+function stopGlide() {
+  if (gliding || vx || vy) { animId++; gliding = false; vx = 0; vy = 0; }
+}
+function noteSample() {
+  const t = performance.now();
+  samples.push({ t, x, y });
+  while (samples.length && t - samples[0].t > 100) samples.shift();
+}
+function sampleVelocity() {
+  if (samples.length < 2) return { vx: 0, vy: 0 };
+  const a = samples[0], b = samples[samples.length - 1], dt = Math.max(8, b.t - a.t);
+  return { vx: (b.x - a.x) / dt, vy: (b.y - a.y) / dt };
+}
+function startGlide(ivx, ivy) {
+  const b0 = bounds();
+  const out = x < b0.minX - 0.4 || x > b0.maxX + 0.4 || y < b0.minY - 0.4 || y > b0.maxY + 0.4
+    || s < minS - 1e-3 || s > maxS + 1e-3;
+  const spd = Math.hypot(ivx, ivy);
+  if (spd < FLICK_MIN && !out) { clampPan(); apply(); commit(); return; }
+  if (spd > 6) { const k = 6 / spd; ivx *= k; ivy *= k; }
+  animId++; vx = ivx; vy = ivy; gliding = true;
+  const id = animId;
+  let last = performance.now();
+  function step(now) {
+    if (id !== animId) { gliding = false; return; }
+    const dt = Math.min(32, Math.max(0, now - last)); last = now;
+    const decay = Math.exp(-dt / TAU);
+    x += vx * TAU * (1 - decay); y += vy * TAU * (1 - decay);
+    vx *= decay; vy *= decay;
+    const b = bounds();
+    const spring = (pos, vel, lo, hi) => {
+      let target = null;
+      if (pos < lo) target = lo; else if (pos > hi) target = hi;
+      if (target === null) return [pos, vel];
+      const K = 0.00028, C = 0.034;
+      vel += (-K * (pos - target) - C * vel) * dt;
+      pos += vel * dt;
+      if (Math.abs(pos - target) < 0.6 && Math.abs(vel) < 0.025) return [target, 0];
+      return [pos, vel];
+    };
+    [x, vx] = spring(x, vx, b.minX, b.maxX);
+    [y, vy] = spring(y, vy, b.minY, b.maxY);
+    if (s < minS || s > maxS) {
+      const target = s < minS ? minS : maxS;
+      s += (target - s) * (1 - Math.exp(-dt / 180));
+      if (Math.abs(s - target) < 0.002) s = target;
+    }
+    apply();
+    const inside = x >= b.minX - 0.5 && x <= b.maxX + 0.5 && y >= b.minY - 0.5 && y <= b.maxY + 0.5
+      && s >= minS - 1e-3 && s <= maxS + 1e-3;
+    if (inside && Math.hypot(vx, vy) < 0.02) {
+      clampPan(); apply(); gliding = false; vx = vy = 0; commit(); return;
+    }
+    requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+function setScaleAt(newS, fx, fy, withAnim) {
+  const raw = newS, clamped = Math.max(minS, Math.min(maxS, newS));
+  newS = withAnim ? clamped : rubberScale(raw);
+  const k = newS / s;
+  const nx0 = fx - (fx - x) * k, ny0 = fy - (fy - y) * k;
+  if (withAnim) { x = nx0; y = ny0; s = newS; clampPan(); animate(x, y, s, 260, true); return; }
+  s = newS; x = nx0; y = ny0; rubberXY(); apply();
+}
+let animId = 0;
+function animate(x1, y1, s1, dur, clampEnd, done) {
+  const x0 = x, y0 = y, s0 = s, t0 = performance.now(), id = ++animId;
+  gliding = false; vx = vy = 0;
+  (function step(now) {
+    if (id !== animId) return;
+    const t = Math.min(1, (now - t0) / dur), e = ease(t);
+    s = s0 + (s1 - s0) * e; x = x0 + (x1 - x0) * e; y = y0 + (y1 - y0) * e;
+    if (clampEnd && t === 1) clampPan();
+    apply();
+    if (t < 1) requestAnimationFrame(step); else { if (done) done(); else if (clampEnd) commit(); }
+  })(performance.now());
+}
+
+window.__pan = () => ({ x, y, s, gliding, vx, vy, bounds: bounds() });
+
+function openBlk(i) {
+  if (busy || cur >= 0) return; busy = true; cur = i;
+  const b = D.blocks[i], el = blkEls[i];
+  savedY = window.scrollY || 0;
+  curP = PG[b.pg || 0];
+  stopGlide(); planGeometry(b); sb = startS; vst = null; layout();
+  cpath = papercut(i + 3);
+  hi.classList.remove('ok'); hi.onload = () => { if (!vst) hi.classList.add('ok'); }; hi.src = b.img;
+  if (hi.complete && hi.naturalWidth) hi.classList.add('ok');
+  lo.style.backgroundImage = 'url(' + curP.img + ')'; lo.style.visibility = 'visible';
+  vec.style.display = 'none'; vec.style.transform = 'none'; vst = null; vecFor = -1; vec.innerHTML = ''; vecLive = false; clearTimeout(unveilT);
+  cardLinks.forEach(a => a.remove());
+  cardLinks = b.links.map(l => cl.appendChild(mkLink(l, bw, bh, 'cz')));
+  document.body.style.top = `-${savedY}px`;
+  root.classList.add('zoomed'); root.classList.remove('settled', 'closing');
+  loadVec(i);
+  const x1 = startS * 0 + ((startS * CW >= innerWidth - 2 * margin()) ? margin() : (innerWidth - CW * startS) / 2);
+  const y1 = Math.max(margin(), (innerHeight - CH * startS) / 2);
+  const src = el.getBoundingClientRect();
+  s = src.width / bw; x = src.left - padX * s; y = src.top - padT * s;
+  el.classList.add('src');
+  apply();
+  requestAnimationFrame(() => animate(x1, y1, startS, DUR, false, () => {
+    clampPan(); apply();
+    busy = false; root.classList.add('settled'); settle(); placeX(); mountVec();
+  }));
+}
+function closeBlk() {
+  if (busy || cur < 0) return; busy = true;
+  const el = blkEls[cur];
+  stopGlide(); animId++;
+  root.classList.remove('settled'); root.classList.add('closing');
+  vec.style.display = 'none'; lo.style.visibility = 'visible'; hi.classList.add('ok');
+  const src = el.getBoundingClientRect();
+  const s1 = src.width / bw;
+  root.classList.remove('zoomed');
+  document.body.style.top = '';
+  window.scrollTo(0, savedY);
+  const src2 = el.getBoundingClientRect();
+  animate(src2.left - padX * s1, src2.top - padT * s1, s1, DUR - 40, false, () => {
+    el.classList.remove('src'); root.classList.remove('closing');
+    cur = -1; busy = false; moved = pinching = gesturePinch = false;
+    card.dataset.scale = ''; vst = null; vecFor = -1; vec.innerHTML = ''; vecLive = false; clearTimeout(unveilT);
+  });
+}
+
+/* ---------- gestures on the open clipping ---------- */
+let lastCardTap = 0, lastCardX = 0, lastCardY = 0;
+const fingers = new Map();
+let pinchStartDist = 0, pinchStartS = 1, pinchMidX = 0, pinchMidY = 0;
+let panLastX = 0, panLastY = 0, startX = 0, startY = 0, startT = 0, startOnCard = false;
+
+function onCard(el) { return el && (el === card || card.contains(el)); }
+function dist(a, b) { const dx = a.x - b.x, dy = a.y - b.y; return Math.hypot(dx, dy); }
+function pts() { return [...fingers.values()]; }
+
+function zoomAround(newS, fx, fy, anim) { setScaleAt(newS, fx, fy, anim); }
+
+function maybeOutsideClose() {
+  // A single tap on the dim area closes. A finger-up that ends a pinch or drag
+  // is not a tap (see wasMoved / wasPinch in the touch/mouse handlers).
+  closeBlk(); return true;
+}
+function maybeCardDouble(fx, fy) {
+  const now = performance.now();
+  if (now - lastCardTap < TAP_MS && Math.hypot(fx - lastCardX, fy - lastCardY) < 40) {
+    lastCardTap = 0;
+    zoomAround((s > startS * 1.4 ? startS : Math.min(maxS, startS * DBL_Z)), fx, fy, true);
+    return true;
+  }
+  lastCardTap = now; lastCardX = fx; lastCardY = fy; return false;
+}
+function fireLink(a) {
+  if (!a || !a.href) return;
+  // Don't trip the drag-suppression on the synthetic click; block only the trailing native one.
+  a.click();
+  suppressClick = true;
+  setTimeout(() => { suppressClick = false; }, 400);
+}
+
+function touchList(e) {
+  // Trust e.touches (current set). Empty touchEnd payloads otherwise leave stale fingers.
+  fingers.clear();
+  const live = e.touches || [];
+  for (const t of live) fingers.set(t.identifier, { x: t.clientX, y: t.clientY, id: t.identifier });
+}
+
+function onTouchStart(e) {
+  if (cur < 0) return;
+  e.preventDefault();
+  stopGlide();
+  if (busy) return;
+  touchList(e);
+  const t0 = e.changedTouches[0];
+  if (fingers.size === 1) {
+    startX = panLastX = t0.clientX; startY = panLastY = t0.clientY; startT = performance.now();
+    startOnCard = onCard(e.target) && e.target !== xb && !xb.contains(e.target);
+    moved = pinching = gesturePinch = false;
+    samples = [{ t: startT, x, y }];
+  }
+  if (fingers.size >= 2) {
+    const p = pts();
+    pinching = true; gesturePinch = true; moved = true;
+    pinchStartDist = dist(p[0], p[1]) || 1;
+    pinchStartS = s;
+    pinchMidX = (p[0].x + p[1].x) / 2; pinchMidY = (p[0].y + p[1].y) / 2;
+  }
+}
+function onTouchMove(e) {
+  if (cur < 0) return;
+  e.preventDefault();
+  if (busy) return;
+  touchList(e);
+  if (fingers.size >= 2) {
+    const p = pts();
+    pinching = true; gesturePinch = true; moved = true;
+    const d = dist(p[0], p[1]) || 1;
+    const midX = (p[0].x + p[1].x) / 2, midY = (p[0].y + p[1].y) / 2;
+    const newS = rubberScale(pinchStartS * (d / pinchStartDist));
+    const k = newS / s;
+    x = midX - (midX - x) * k; y = midY - (midY - y) * k; s = newS;
+    x += midX - pinchMidX; y += midY - pinchMidY;
+    pinchMidX = midX; pinchMidY = midY;
+    rubberXY(); noteSample(); apply();
+  } else if (fingers.size === 1 && !pinching) {
+    const t = pts()[0];
+    const dx = t.x - startX, dy = t.y - startY;
+    if (Math.hypot(dx, dy) > TAP_PX) moved = true;
+    if (moved && startOnCard) {
+      x += t.x - panLastX; y += t.y - panLastY;
+      panLastX = t.x; panLastY = t.y;
+      card.classList.add('panning');
+      rubberXY(); noteSample(); apply();
+    }
+  }
+}
+function onTouchEnd(e) {
+  if (cur < 0) return;
+  e.preventDefault();
+  const wasPinch = pinching || gesturePinch, wasMoved = moved, wasOnCard = startOnCard;
+  const sx = startX, sy = startY;
+  const tgt = e.target;
+  touchList(e);
+  if (fingers.size >= 2) {
+    const p = pts();
+    pinchStartDist = dist(p[0], p[1]) || 1; pinchStartS = s;
+    pinchMidX = (p[0].x + p[1].x) / 2; pinchMidY = (p[0].y + p[1].y) / 2;
+    return;
+  }
+  if (fingers.size === 1) {
+    const t = pts()[0];
+    panLastX = t.x; panLastY = t.y; pinching = false;
+    card.classList.remove('panning');
+    return;
+  }
+  pinching = false; card.classList.remove('panning');
+  if (busy) return;
+  if (tgt === xb || xb.contains(tgt)) { closeBlk(); return; }
+  const tap = !wasMoved && !wasPinch && (performance.now() - startT < 500);
+  if (!tap) {
+    const v = sampleVelocity();
+    if (wasOnCard || wasPinch) startGlide(v.vx, v.vy);
+    else { rubberXY(); apply(); startGlide(0, 0); }
+    return;
+  }
+  startGlide(0, 0);
+  if (!wasOnCard) { maybeOutsideClose(); return; }
+  if (maybeCardDouble(sx, sy)) return;
+  const top = document.elementFromPoint(sx, sy);
+  const a = top && top.closest && top.closest('a.lk.cz');
+  if (a) fireLink(a);
+}
+
+stage.addEventListener('touchstart', onTouchStart, { passive: false });
+stage.addEventListener('touchmove', onTouchMove, { passive: false });
+stage.addEventListener('touchend', onTouchEnd, { passive: false });
+stage.addEventListener('touchcancel', onTouchEnd, { passive: false });
+
+// Keep the page itself from pinch-zooming or scrolling while a clipping is open.
+function lockPage(e) { if (cur >= 0) e.preventDefault(); }
+document.addEventListener('touchmove', lockPage, { passive: false });
+document.addEventListener('gesturestart', lockPage, { passive: false });
+document.addEventListener('gesturechange', lockPage, { passive: false });
+document.addEventListener('gestureend', lockPage, { passive: false });
+
+/* mouse / trackpad */
+let mouseDown = false, wheelTimer = 0;
+stage.addEventListener('mousedown', e => {
+  if (cur < 0 || busy || e.button !== 0) return;
+  if (e.target === xb || xb.contains(e.target)) return;
+  stopGlide();
+  mouseDown = true; startOnCard = onCard(e.target);
+  startX = panLastX = e.clientX; startY = panLastY = e.clientY; startT = performance.now();
+  moved = false; samples = [{ t: startT, x, y }];
+});
+window.addEventListener('mousemove', e => {
+  if (!mouseDown || cur < 0) return;
+  if (Math.hypot(e.clientX - startX, e.clientY - startY) > TAP_PX) moved = true;
+  if (moved && startOnCard) {
+    x += e.clientX - panLastX; y += e.clientY - panLastY;
+    panLastX = e.clientX; panLastY = e.clientY;
+    card.classList.add('panning');
+    rubberXY(); noteSample(); apply();
+  }
+});
+window.addEventListener('mouseup', e => {
+  if (!mouseDown) return;
+  mouseDown = false; card.classList.remove('panning');
+  if (cur < 0 || busy) return;
+  const tap = !moved && (performance.now() - startT < 500);
+  if (!tap) {
+    suppressClick = true; setTimeout(() => { suppressClick = false; }, 400);
+    const v = sampleVelocity();
+    startGlide(startOnCard ? v.vx : 0, startOnCard ? v.vy : 0);
+    return;
+  }
+  if (!startOnCard) { maybeOutsideClose(); return; }
+  if (maybeCardDouble(e.clientX, e.clientY)) return;
+  const top = document.elementFromPoint(e.clientX, e.clientY);
+  const a = top && top.closest && top.closest('a.lk.cz');
+  if (a) fireLink(a);
+});
+stage.addEventListener('wheel', e => {
+  if (cur < 0 || busy) return;
+  e.preventDefault();
+  if (e.ctrlKey || e.metaKey) {
+    const factor = Math.exp(-e.deltaY * 0.01);
+    setScaleAt(s * factor, e.clientX, e.clientY, false);
+    noteSample();
+    clearTimeout(wheelTimer); wheelTimer = setTimeout(() => startGlide(0, 0), 160);
+  } else {
+    x -= e.deltaX; y -= e.deltaY;
+    rubberXY(); noteSample(); apply();
+  }
+}, { passive: false });
+
+xb.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); closeBlk(); });
+xb.addEventListener('touchend', e => { e.stopPropagation(); e.preventDefault(); if (!busy) closeBlk(); }, { passive: false });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBlk(); });
+window.addEventListener('resize', () => {
+  if (cur < 0 || busy) return;
+  const z = s / startS;
+  planGeometry(D.blocks[cur]);
+  s = Math.max(minS, Math.min(maxS, startS * z));
+  clampPan(); apply(); commit();
+});
+window.addEventListener('load', () => setTimeout(() => D.blocks.filter(b => !b.pg).forEach(b => { const im = new Image(); im.src = b.img; }), 600));
+
+/* ---------- edition navigation (from ../editions.json, so older pages gain 'next' as new briefs publish) ---------- */
+(function () {
+  const prevEl = document.getElementById('edprev'), nextEl = document.getElementById('ednext');
+  if (!prevEl) return;
+  const SLUG = D.slug || (location.pathname.split('/').filter(Boolean).slice(-2)[0] || '');
+  function place() {
+    if (D.nav) {                              // explicit placement (pdf units on page 1), e.g. the WSJ front page
+      prevEl.style.left = (D.nav.prev[0] / D.w * 100) + '%'; prevEl.style.width = (D.nav.prev[1] / D.w * 100) + '%'; prevEl.style.justifyContent = 'flex-start';
+      nextEl.style.left = (D.nav.next[0] / D.w * 100) + '%'; nextEl.style.width = (D.nav.next[1] / D.w * 100) + '%'; nextEl.style.justifyContent = 'flex-end';
+      prevEl.style.top = nextEl.style.top = (D.nav.top / D.h * 100) + '%';
+    } else if (D.w > 500) {                   // top margin of the sheet, right of LISTEN ALL and left of the right edge
+      prevEl.style.left = (178 / D.w * 100) + '%';
+      prevEl.style.width = (260 / D.w * 100) + '%';
+      prevEl.style.justifyContent = 'flex-start';
+      nextEl.style.left = (500 / D.w * 100) + '%';
+      nextEl.style.width = (272 / D.w * 100) + '%';
+      nextEl.style.justifyContent = 'flex-end';
+      prevEl.style.top = nextEl.style.top = (24 / D.h * 100) + '%';
+    } else {                                  // narrow What's News column: a slim strip under the top edge
+      prevEl.style.left = '2%'; prevEl.style.width = '46%'; prevEl.style.justifyContent = 'flex-start';
+      nextEl.style.left = '52%'; nextEl.style.width = '46%'; nextEl.style.justifyContent = 'flex-end';
+      prevEl.style.top = nextEl.style.top = '18px';
+    }
+  }
+  function link(e, dir) {
+    const href = '../' + (e.front || (e.slug + '/front.html'));
+    const label = dir < 0 ? '‹ ' + e.label : e.label + ' ›';
+    return '<a href="' + href + '">' + label + '</a>';
+  }
+  place();
+  fetch('../editions.json').then(r => r.ok ? r.json() : Promise.reject()).then(data => {
+    const list = (data && data.editions) || [];
+    const i = list.findIndex(e => e.slug === SLUG);
+    if (i < 0) return;
+    const prev = list.slice(Math.max(0, i - 2), i);
+    const next = list.slice(i + 1, i + 3);
+    if (prev.length) { prevEl.innerHTML = prev.map(e => link(e, -1)).join('<span class="dot"> · </span>'); prevEl.hidden = false; }
+    if (next.length) { nextEl.innerHTML = next.map(e => link(e, 1)).join('<span class="dot"> · </span>'); nextEl.hidden = false; }
+  }).catch(() => {});
+})();
+
+</script>
+</body></html>
