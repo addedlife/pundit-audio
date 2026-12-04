@@ -6,80 +6,88 @@
   "label": "Mai Chanukah - Shabbos 21b-23b, an audio synopsis",
   "voice": "Kokoro bm_fable",
   "arad_delivery": "off",
-  "total_duration": 2285.47,
+  "total_duration": 2278.57,
   "tracks": [
     {
       "num": 1,
       "id": "intro",
       "section": "Introduction",
-      "title": "Mai Chanukah: Shabbos 21b to 23b",
-      "file": "01-intro.mp3",
-      "duration": 41.54,
-      "text": "This is S B R News, with a special edition for Shabbos Chanukah preparation. Mai Chanukah. An audio synopsis of the mareh mekomos on the sugya in Maseches Shabbos, daf chof alef amud beis through daf chof gimmel amud beis. You will hear the Gemara itself, then Rashi and Tosfos, the Maharsha in his Chiddushei Aggados, the Derashos HaRan, the Ben Yehoyada, the Maharal in Ner Mitzvah, the Sfas Emes, the Bnei Yissaschar, the Pri Tzaddik, the Shem MiShmuel, and finally a short look at the Rishonim and poskim. This is a summary of what the seforim say, to learn from and to be inspired by. It is not halacha l'maaseh; for practical questions, ask your Rav. Let's begin.",
-      "clock_intro": "after"
+      "title": "What is Hanukkah: Tractate Shabbat 21b to 23b",
+      "file": "01-intro-v3.mp3",
+      "duration": 43.03,
+      "text": "This is S B R News, with a special edition to help you prepare for the Sabbath of Hanukkah. What is Hanukkah. An audio synopsis of the source texts on the discussion in the Talmud, Tractate Shabbat, from page 21b through page 23b. You will hear the Talmud itself, then Rashi's commentary and the Tosafists, the Maharsha in his Novellae on the Aggadah, the Discourses of the Ran, the Ben Yehoyada, the Maharal of Prague in his work Ner Mitzvah, The Lamp of the Commandment, the Sfas Emes, the Bnei Yissaschar, the Pri Tzaddik, the Shem MiShmuel, and finally a short look at the early and later legal authorities. This is a summary of what the books say, to learn from and to be inspired by. It is not practical law; for practical questions, ask your rabbi. Let's begin.",
+      "clock_intro": "after",
+      "src": "01-intro-v3.mp3"
     },
     {
       "num": 2,
       "id": "g1",
-      "section": "Gemara",
-      "title": "Ner Ish U'Veiso, and the Mehadrin",
-      "file": "02-g1.mp3",
-      "duration": 35.66,
-      "text": "The Gemara opens with a braisa. The mitzvah of Chanukah is one light for a man and his household. Those who beautify the mitzvah, the mehadrin, light one light for each and every member of the household. And the mehadrin min hamehadrin? Here Beis Shammai and Beis Hillel disagree. Beis Shammai say: on the first day you light eight, and from then on you go down, one less each night. Beis Hillel say: on the first day you light one, and from then on you add, one more each night. The basic mitzvah is tiny: one flame for an entire home. Yet Chazal built into this mitzvah layer upon layer of hiddur, of beautifying. Chanukah is a Yom Tov that invites a Yid to reach past the minimum."
+      "section": "The Talmud",
+      "title": "A Lamp for a Man and His Household",
+      "file": "02-g1-v3.mp3",
+      "duration": 36.22,
+      "text": "The Talmud opens with a teaching of the sages. The commandment of Hanukkah is one light for a man and his household. Those who beautify the commandment light one light for each and every member of the household. And those who beautify it still further? Here the School of Shammai and the School of Hillel disagree. The School of Shammai say: on the first day you light eight, and from then on you go down, one less each night. The School of Hillel say: on the first day you light one, and from then on you add, one more each night. The basic commandment is small: one flame for an entire home. Yet the sages built into this commandment layer upon layer of beautifying it. Hanukkah is a festival that invites a Jew to reach past the minimum.",
+      "src": "02-g1-v3.mp3"
     },
     {
       "num": 3,
       "id": "g2",
-      "section": "Gemara",
-      "title": "Two Elders in Tzidon",
-      "file": "03-g2.mp3",
-      "duration": 31.37,
-      "text": "Rabbah bar bar Chana said in the name of Rabbi Yochanan: there were two elders in Tzidon. One did like Beis Shammai, and one did like the words of Beis Hillel. Each gave a reason. The one who followed Beis Shammai said it corresponds to the bulls of the Yom Tov of Sukkos, which decrease day by day. The one who followed Beis Hillel said: we ascend in holiness and we do not descend, maalin bakodesh v'ein moridin. For our own lives, the lesson of Beis Hillel rings out every Chanukah night: in kedusha, you keep climbing. Each night is a little brighter than the one before."
+      "section": "The Talmud",
+      "title": "Two Elders in Sidon",
+      "file": "03-g2-v3.mp3",
+      "duration": 29.16,
+      "text": "Rabbah bar bar Hannah said in the name of Rabbi Yochanan: there were two elders in Sidon. One did as the School of Shammai, and one did as the School of Hillel. Each gave a reason. The one who followed the School of Shammai said it corresponds to the bulls of the festival of Sukkot, which decrease day by day. The one who followed the School of Hillel said: we ascend in holiness and we do not descend. For our own lives, the lesson of the School of Hillel rings out every night of Hanukkah: in holiness, you keep climbing. Each night is a little brighter than the one before.",
+      "src": "03-g2-v3.mp3"
     },
     {
       "num": 4,
       "id": "g3",
-      "section": "Gemara",
-      "title": "Mai Chanukah? The Miracle of the Oil",
-      "file": "04-g3.mp3",
-      "duration": 43.8,
-      "text": "Now the central question. Mai Chanukah, what is Chanukah? The Gemara answers with a braisa. On the twenty fifth of Kislev begin the days of Chanukah. They are eight days, on which one may not eulogize and may not fast. For when the Yevanim entered the Heichal, they defiled all the oils in the Heichal. And when the kingdom of the house of the Chashmonaim grew strong and defeated them, they searched and found only one flask of oil that lay sealed with the seal of the Kohen Gadol. It held only enough to light for one day. A miracle was done with it, and they lit from it for eight days. The following year, they established them, and made them Yamim Tovim, with Hallel and with hoda'ah, thanksgiving. Notice the Gemara's answer to what Chanukah is: it points to that small sealed flask, untouched, and to the light that came from it."
+      "section": "The Talmud",
+      "title": "What is Hanukkah? The Miracle of the Oil",
+      "file": "04-g3-v3.mp3",
+      "duration": 39.77,
+      "text": "Now the central question. What is Hanukkah? The Talmud answers with a teaching of the sages. On the twenty-fifth of Kislev begin the days of Hanukkah. They are eight days, on which one may not eulogize and may not fast. For when the Greeks entered the Sanctuary, they defiled all the oils in the Sanctuary. And when the kingdom of the house of the Hasmoneans grew strong and defeated them, they searched and found only one flask of oil that lay sealed with the seal of the High Priest. It held only enough to light for one day. A miracle was done with it, and they lit from it for eight days. The following year, they established them, and made them festive days, with the psalms of praise and with thanksgiving. Notice the Talmud's answer to what Hanukkah is: it points to that small sealed flask, untouched, and to the light that came from it.",
+      "src": "04-g3-v3.mp3"
     },
     {
       "num": 5,
       "id": "g4",
-      "section": "Gemara",
+      "section": "The Talmud",
       "title": "A Testimony to All Mankind",
-      "file": "05-g4.mp3",
-      "duration": 39.17,
-      "text": "Rav Sheishes asked on the posuk, outside the curtain of the testimony, he shall arrange it: does Hashem need its light? All forty years that the Yidden traveled in the midbar, they traveled only by His light! Rather, the light is a testimony to all who come into the world, that the Shechina rests upon Klal Yisroel. What is the testimony? Rav said: this is the western lamp, the ner maaravi, into which the Kohen put the same measure of oil as the others, yet he would light the others from it and end with it. It kept burning. The Gemara then continues with a question about the details of lighting, one lamp from another. But the heart of the passage is this: a small steady light in the Mikdash was itself a sign to the whole world that Hashem dwells among His people."
+      "file": "05-g4-v3.mp3",
+      "duration": 37.3,
+      "text": "Rav Sheshet asked on the verse, outside the curtain of the testimony, he shall arrange it: does God need its light? All forty years that the Jewish people traveled in the wilderness, they traveled only by His light! Rather, the light is a testimony to all who come into the world, that the Divine Presence rests upon Israel. What is the testimony? Rav said: this is the western lamp, into which the priest put the same measure of oil as the others, yet he would light the others from it and end with it. It kept burning. The Talmud then continues with a question about the details of lighting, one lamp from another. But the heart of the passage is this: a small steady light in the Temple was itself a sign to the whole world that God dwells among His people.",
+      "src": "05-g4-v3.mp3"
     },
     {
       "num": 6,
       "id": "g5",
-      "section": "Gemara",
+      "section": "The Talmud",
       "title": "Where Did He Command Us?",
-      "file": "06-g5.mp3",
-      "duration": 51.12,
-      "text": "Rav Chiya bar Ashi said in the name of Rav: one who lights the Chanukah light must make a bracha. And Rabbi Yirmiyah said: one who sees a Chanukah light must make a bracha. Rav Yehuda said: on the first day, one who sees makes two brachos and one who lights makes three. After that, one who lights makes two and one who sees makes one. What is left out? Shehecheyanu. Then let him leave out She'asa nissim! No: the miracle applies every day. And what bracha does one make? Asher kideshanu b'mitzvosav v'tzivanu l'hadlik ner shel Chanukah. But where did He command us? This is a mitzvah of Chazal! Rav Avya said: from the posuk, lo sasur, do not turn away from what they tell you. Rav Nechemya said: from the posuk, sh'al avicha v'yagedcha, z'kenecha v'yomru lach, ask your father and he will tell you, your elders and they will say it to you. So when you say v'tzivanu over a Chanukah light, you are declaring that the words of Chazal are themselves the command of Hashem."
+      "file": "06-g5-v3.mp3",
+      "duration": 50.74,
+      "text": "Rav Hiyya bar Ashi said in the name of Rav: one who lights the Hanukkah light must recite a blessing. And Rabbi Jeremiah said: one who sees a Hanukkah light must recite a blessing. Rav Judah said: on the first day, one who sees recites two blessings and one who lights recites three. After that, one who lights recites two and one who sees recites one. What is left out? The blessing, Who has kept us alive. Then let him leave out, Who performed miracles! No: the miracle applies every day. And what blessing does one make? Who has sanctified us with His commandments and commanded us to light the Hanukkah lamp. But where did He command us? This is a commandment of the sages! Rav Avya said: from the verse, do not turn aside from what they tell you. Rav Nehemiah said: from the verse, ask your father and he will tell you, your elders and they will say it to you. So when you say, and commanded us, over a Hanukkah light, you are declaring that the words of the sages are themselves the command of God.",
+      "src": "06-g5-v3.mp3"
     },
     {
       "num": 7,
       "id": "g6",
-      "section": "Gemara",
-      "title": "Children Who Are Talmidei Chachamim",
-      "file": "07-g6.mp3",
-      "duration": 64.27,
-      "text": "Rav Huna said: one who is regular with the light will have children who are talmidei chachamim. One who is careful with mezuza merits a beautiful home. One who is careful with tzitzis merits a beautiful garment. One who is careful with Kiddush merits barrels filled with wine. Rav Huna used to pass by the doorway of Rabbi Avin the carpenter. He saw that he was regular with many lights, and said: two great men will come out of here. And out of that home came Rav Idi bar Avin and Rav Chiya bar Avin. Rav Chisda used to pass the doorway of the family of Rav Shizvi. He saw they were regular with many lights, and said: a great man will come out of here. And Rav Shizvi came out of them. The Gemara then tells of Rav Yosef's household, who would light Friday late, and later wanted to light early; an elder told them, it was taught, only that one should neither be too early nor too late. And Rava said: one who loves talmidei chachamim will have sons who are talmidei chachamim. One who honors talmidei chachamim will have sons in law who are talmidei chachamim. One who stands in awe of talmidei chachamim will himself become a talmid chacham. And if he is not fit for that, his words will be heeded like those of a talmid chacham. The light in the home becomes the light of Torah in the next generation."
+      "section": "The Talmud",
+      "title": "Children Who Become Torah Scholars",
+      "file": "07-g6-v3.mp3",
+      "duration": 62.81,
+      "text": "Rav Huna said: one who is regular with the light will have children who are Torah scholars. One who is careful with the doorpost scroll merits a beautiful home. One who is careful with the fringes on the garment merits a beautiful garment. One who is careful with the sanctification of the day merits barrels filled with wine. Rav Huna used to pass by the doorway of Rabbi Avin the carpenter. He saw that he was regular with many lights, and said: two great men will come out of here. And out of that home came Rav Idi bar Avin and Rav Hiyya bar Avin. Rav Hisda used to pass the doorway of the family of Rav Shizvi. He saw they were regular with many lights, and said: a great man will come out of here. And Rav Shizvi came out of them. The Talmud then tells of Rav Yosef's household, who would light late on Friday, and later wanted to light early; an elder told them, it was taught, only that one should neither be too early nor too late. And Rava said: one who loves Torah scholars will have sons who are Torah scholars. One who honors Torah scholars will have sons-in-law who are Torah scholars. One who stands in awe of Torah scholars will himself become a Torah scholar. And if he is not fit for that, his words will be heeded like those of a Torah scholar. The light in the home becomes the light of Torah in the next generation.",
+      "src": "07-g6-v3.mp3"
     },
     {
       "num": 8,
       "id": "rt",
-      "section": "Rashi and Tosfos",
-      "title": "Rashi and Tosfos on Mai Chanukah",
-      "file": "08-rt.mp3",
-      "duration": 41.62,
-      "text": "Rashi explains the question, mai Chanukah: for which miracle did they establish it? On the words, sealed with the seal of the Kohen Gadol, Rashi says: it was hidden away and stamped with his ring, and they could recognize that no one had touched it. And on the words, they made them Yamim Tovim with Hallel and thanksgiving, Rashi says: not that work is forbidden. They were established only to say Hallel and to say Al Hanissim in thanksgiving. Tosfos asks: if Chazal had already decreed that gentiles are treated as tamei like a zav, then even a sealed flask, if moved by them, would be tamei. Tosfos answers that we must say the flask lay sealed, set into the ground, so that they never moved the vessel. The purity of that flask was hidden, protected, and untouched, even while the Yevanim were inside the Heichal."
+      "section": "Rashi and the Tosafists",
+      "title": "Rashi and the Tosafists on What is Hanukkah",
+      "file": "08-rt-v3.mp3",
+      "duration": 42.62,
+      "text": "Rashi explains the question, What is Hanukkah: for which miracle did they establish it? On the words, sealed with the seal of the High Priest, Rashi says: it was hidden away and stamped with his ring, and they could recognize that no one had touched it. And on the words, they made them festive days with the psalms of praise and thanksgiving, Rashi says: not that work is forbidden. They were established only to recite the psalms of praise and to say On the Miracles in thanksgiving. The Tosafists ask: if the sages had already decreed that gentiles convey ritual impurity by moving a vessel, then even a sealed flask, if moved by them, would be impure. The Tosafists answer that we must say the flask lay sealed, set into the ground, so that they never moved the vessel. The purity of that flask was hidden, protected, and untouched, even while the Greeks were inside the Sanctuary.",
+      "src": "08-rt-v3.mp3"
     },
     {
       "num": 9,
