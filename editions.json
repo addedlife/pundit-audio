@@ -141,13 +141,6 @@
    "front": "2026-12-01-night/front.html"
   },
   {
-   "slug": "2026-12-02-late",
-   "date": "2026-12-02",
-   "mode": "late",
-   "label": "Late",
-   "front": "2026-12-02-late/front.html"
-  },
-  {
    "slug": "2026-12-02-morning",
    "date": "2026-12-02",
    "mode": "morning",
@@ -160,20 +153,6 @@
    "mode": "noon",
    "label": "Noon",
    "front": "2026-12-02-noon/front.html"
-  },
-  {
-   "slug": "2026-12-02-midday",
-   "date": "2026-12-02",
-   "mode": "midday",
-   "label": "Midday",
-   "front": "2026-12-02-midday/front.html"
-  },
-  {
-   "slug": "2026-12-02-afternoon",
-   "date": "2026-12-02",
-   "mode": "afternoon",
-   "label": "Afternoon",
-   "front": "2026-12-02-afternoon/front.html"
   },
   {
    "slug": "2026-12-02-evening",
@@ -190,18 +169,32 @@
    "front": "2026-12-02-night/front.html"
   },
   {
+   "slug": "2026-12-02-afternoon",
+   "date": "2026-12-02",
+   "mode": "afternoon",
+   "label": "Afternoon",
+   "front": "2026-12-02-afternoon/front.html"
+  },
+  {
+   "slug": "2026-12-02-late",
+   "date": "2026-12-02",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-02-late/front.html"
+  },
+  {
+   "slug": "2026-12-02-midday",
+   "date": "2026-12-02",
+   "mode": "midday",
+   "label": "Midday",
+   "front": "2026-12-02-midday/front.html"
+  },
+  {
    "slug": "2026-12-02-morning-shade-demo",
    "date": "2026-12-02",
    "mode": "morning-shade-demo",
    "label": "Morning Shade Demo",
    "front": "2026-12-02-morning-shade-demo/front.html"
-  },
-  {
-   "slug": "2026-12-03-late",
-   "date": "2026-12-03",
-   "mode": "late",
-   "label": "Late",
-   "front": "2026-12-03-late/front.html"
   },
   {
    "slug": "2026-12-03-morning",
@@ -218,6 +211,13 @@
    "front": "2026-12-03-noon/front.html"
   },
   {
+   "slug": "2026-12-03-late",
+   "date": "2026-12-03",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-03-late/front.html"
+  },
+  {
    "slug": "2026-12-04-morning",
    "date": "2026-12-04",
    "mode": "morning",
@@ -230,6 +230,13 @@
    "mode": "noon",
    "label": "Noon",
    "front": "2026-12-04-noon/front.html"
+  },
+  {
+   "slug": "2026-12-05-motzei",
+   "date": "2026-12-05",
+   "mode": "motzei",
+   "label": "Motzei",
+   "front": "2026-12-05-motzei/front.html"
   }
  ]
 }
