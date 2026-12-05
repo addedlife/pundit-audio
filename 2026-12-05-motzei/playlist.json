@@ -1,0 +1,232 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-05",
+  "date_display": "Saturday, December 5, 2026",
+  "slot": "motzei",
+  "label": "Motzei Shabbos Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 538.15,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Motzei Shabbos Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.5,
+      "text": "This ... is SBR News. Your Motzei Shabbos Brief for 2026-12-05.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Nvidia Says It Cannot File Quarterly Report, Citing ‘Material Weaknesses’ After Huang Conduct",
+      "file": "02-story-01.mp3",
+      "duration": 29.18,
+      "text": "Nvidia said it was unable to file its quarterly report with the SEC by the deadline because the conduct of CEO Jensen Huang and another senior executive had exposed “material weaknesses” in its internal controls. The disclosure confirmed the Semafor report earlier Friday, carried in the noon brief, that the filing would be delayed. Reuters reported that Nvidia admitted its executives failed to set the right tone at the top; shares fell about eight percent Friday, according to Motley Fool market coverage."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "AI Fears Drag Down Stocks; Nasdaq Falls 2.4%, Bitcoin Slips Below $50,000",
+      "file": "03-story-02.mp3",
+      "duration": 21.79,
+      "text": "Fears about A I investments dragged down the market. The Nasdaq fell two point four percent to erase almost all of its weekly gains. The Dow fell zero point eight percent while the S and P five hundred slid one point five percent. Bitcoin declined seven point two percent to fall below fifty thousand dollars amid growing concerns over the security of the cryptography underpinning digital assets."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "US F-16 Goes Down Near Hormuz; Pilot Rescued by Drone Boat as Iran Claims Friendly Fire",
+      "file": "04-story-03.mp3",
+      "duration": 40.3,
+      "text": "A U S F-sixteen jet fighter went down on a mission near the Strait of Hormuz, and the pilot was rescued by an American drone boat. Central Command said the pilot was rescued after an emergency ejection near the coast of Oman and is in good condition, with the cause under investigation. President Trump said he did not know whether the jet was hit. On Saturday Iran's military said the jet was mistakenly shot down by another American F-sixteen, and Reuters reported that the Mehr news agency retracted its earlier claim that Iran had downed the plane. Separately, Iran's Revolutionary Guard navy said five oil tankers exploded and caught fire trying to cross the strait; the Associated Press said it could not independently verify the account."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Army Executes Fort Hood Shooter Nidal Hasan by Firing Squad, First Military Execution Since 1961",
+      "file": "05-story-04.mp3",
+      "duration": 35.66,
+      "text": "The U S Army executed former Major Nidal Hasan by firing squad at Fort Hood, Texas, on Saturday, the same base where he killed thirteen people in two thousand nine. It was the first U S military execution since nineteen sixty-one, and more than fifty people watched, including the wounded and victims' families, the Associated Press reported. The Supreme Court had refused Friday to halt the execution and a federal court denied a stay early Saturday. Trump called it an “act of justice” on Truth Social, writing that “under my leadership, the United States will never be a safe haven for terrorists who brutally murder and attack innocent Americans.”"
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Top Stories",
+      "title": "Trump Names UN Envoy Mike Waltz White House Press Secretary",
+      "file": "06-story-05.mp3",
+      "duration": 32.76,
+      "text": "President Trump announced late Friday on Truth Social that U N Ambassador Mike Waltz will be his next White House press secretary starting in January, writing that Waltz “has done a FANTASTIC job in every capacity.” The post has been vacant since mid-October, CBS News reported. Waltz, a former Army officer and congressman, left his post as national security adviser in May twenty twenty-five after setting up a Signal chat about strikes on Houthi targets that mistakenly included a journalist. He said Saturday that he has “plenty of work to do at the UN before the end of the year.”"
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Top Stories",
+      "title": "Democrats See Leverage on Iran War as Funding Deadline Nears",
+      "file": "07-story-06.mp3",
+      "duration": 15.84,
+      "text": "After months of trying, Democrats believe they finally have leverage to rein in President Trump's war in Iran as they negotiate with Republicans before next week's government funding deadline, the Associated Press reported Saturday, with a possible government shutdown looming."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Israel",
+      "title": "All Six Breakaway Bennett Lawmakers Join Eisenkot's Yashar, Matching Likud at 27 Seats",
+      "file": "08-story-07.mp3",
+      "duration": 37.7,
+      "text": "Yahshar announced that all six lawmakers who broke with Naftali Bennett's Bee Yahkhad are joining its ranks, bringing it to twenty-seven seats, even with Benjamin Netanyahu's Leekood, The Times of Israel reported. Bennett has vowed to remain in the Kuh-nesset as a lone member, and Yesh Atid is returning to being an independent party. Ayzenkot's mandate expires at the end of Sunday, and Hebrew media reported he would declare before then that he can form a government. If U T J rejects the proposal or has not answered, he would declare it with forty-seven seats and keep negotiating with the ha-ray-dee party. Hebrew outlets also reported that Liran Avisar Ben Horin would be finance minister."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Israel",
+      "title": "Board of Peace Envoy: It Took ‘Massive’ US Pressure to Get Israel to Address Gaza Aid Crisis",
+      "file": "09-story-08.mp3",
+      "duration": 27.6,
+      "text": "Board of Peace envoy Nickolay Mladenov said in Doha that the Gaza oversight panel and the White House had to exert “massive pressure” on Israel to get it to take steps to alleviate the humanitarian crisis in Gaza, The Times of Israel reported, citing an Associated Press interview. At the same Doha Forum, Syrian President Ahmed al-Sharaa said he hopes to sign a security agreement with the next Israeli government and urged it to “correct the mistakes” of the outgoing one."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Chareidi World",
+      "title": "UTJ Rabbinic Leaders Meet on Eisenkot Conscription Bill; No Immediate Word on a Decision",
+      "file": "10-story-09.mp3",
+      "duration": 41.4,
+      "text": "Rahv Duv Landau and Rahv Moshe Hillel Hirsch, the Degel Ha Toerah leaders of U T J, met in B'nay Brak to decide whether to give the party a green light to support Yahshar chair Gadi Ayzenkot's conscription legislation and join his coalition. The meeting ended with no immediate word on a decision, Times of Israel reported, citing Hebrew media. Channel twelve reported that Rahv Landau had already called U T J chair Ya'akov Asher to continue advancing the talks. The reported framework would enshrine yesheeva-student exemptions in a Basic Law, with no enlistment quotas or sanctions; Ha-ah-retz and Channel twelve reported Ayzenkot pledged to call elections if enlistment does not rise within a year. Agudas Yisrael was expected to answer separately."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Chareidi World",
+      "title": "Right-Wing Provocateur Clashes With Chareidi Youth Outside Rav Hirsch's Home; Netanyahu: ‘Respect the Rabbis’",
+      "file": "11-story-10.mp3",
+      "duration": 33.77,
+      "text": "Far-right provocateur Mordechai David was seen shoving and clashing with a crowd of ha-ray-dee youth outside the home of Rahv Moshe Hillel Hirsch, one of U T J's two top rabbis, while Rahv Hirsch was reportedly meeting U T J chair Ya'akov Asher on joining an Ayzenkot government, The Times of Israel reported. Leekood said in a statement, apparently related to the clash, that Prime Minister Benjamin Netanyahu says to respect the rabbis and not to protest in front of their homes. Separately, religious youth protested outside the home of Yahshar M K Elyasaf Peretz, calling for a unity government."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Region",
+      "title": "Bomb Threat Forces Evacuation of Park East Day School in Manhattan",
+      "file": "12-story-11.mp3",
+      "duration": 37.34,
+      "text": "A bomb threat forced the evacuation of the Park East Day School, attached to the Upper East Side's Park East Synagogue, on Friday, The Times of Israel reported. The NYPD said it received a nine hundred eleven call at ten nineteen in the morning reporting a “terrorist threat”; students and staff were moved across the street, officers found no explosives and there were no injuries. The NYPD Hate Crimes Task Force is investigating. Lessons rezoomed about ninety minutes after the call. Park East's Cantor Benny Rogosnitzky said the threat was “especially rattling just before Hah-noo-kah.” The NYPD said officers will step up protection of synagogues during the holiday with more patrols and heavy-weapons teams."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Tech",
+      "title": "Musk Admits Hardware Flaw Behind Tesla HW3 Limits; Says FSD Can Transfer to New Cars",
+      "file": "13-story-12.mp3",
+      "duration": 33.82,
+      "text": "Elon Musk said at Tesla's annual shareholder meeting Thursday that “like a hardware bug” in third-party technology in the chip's network controller leaves Hardware three with about one-eighth of the effective memory bandwidth of AI4, rather than the planned one-third, Electrek reported Friday. He did not name the supplier or say when Tesla found out. Asked whether HW3 owners who paid for FSD could transfer it to a new HW4 car at a discount, Musk answered “Yes,” without terms or a timeline, Electrek said. Electrek estimated the chip is in roughly four million Tesla vehicles."
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Tech",
+      "title": "King Charles and Tech Leaders Unveil 10 Principles for Human-Controlled AI",
+      "file": "14-story-13.mp3",
+      "duration": 24.74,
+      "text": "King Charles III and technology leaders unveiled ten principles saying A I must be “safe, honest, and transparent by design,” with humans always in control because the “stakes are ultimate,” the Associated Press reported. Reuters said the framework was developed with Nvidia, OpenAI, Google DeepMind, Anthropic and others after discussions with tech bosses in September at Dumfries House, and is not regulation but a call for prudence, safety and transparency."
+    },
+    {
+      "num": 15,
+      "id": "story-14",
+      "section": "Other Notable",
+      "title": "Pakistan Says All Attackers Dead After Mining-Camp Siege That Killed Eight Hostages",
+      "file": "15-story-14.mp3",
+      "duration": 30.84,
+      "text": "Elsewhere, an Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in Pakistan's southwestern Balochistan province, and Pakistan said all of the attackers were dead, the Associated Press reported Saturday evening. The attack on the Reko Diq project run by Canada's Barrick Mining began Friday; the separatist Balochistan Liberation Front claimed responsibility, according to Al Jazeera, and Reuters reported more than nine hundred fifty people were rescued."
+    },
+    {
+      "num": 16,
+      "id": "story-15",
+      "section": "Other Notable",
+      "title": "John Bolton Sentenced to Six Months in Prison for Mishandling Classified Information",
+      "file": "16-story-15.mp3",
+      "duration": 30.46,
+      "text": "Former national security adviser John Bolton was sentenced Friday in Greenbelt, Maryland, to six months in federal prison for sending classified information to relatives, a crime prosecutors called a reckless threat to national security, the Associated Press reported. Bolton pleaded guilty to unlawfully retaining national defense information. Prosecutors sought a five-year sentence and he asked for probation; he told the court, “I am guilty. I will accept your judgment with humility and without rancor,” Fox News reported."
+    },
+    {
+      "num": 17,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "17-weather.mp3",
+      "duration": 56.76,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Patchy fog after three o'clock in the morning. Cloudy, with a low around forty-eight. Southeast wind zero to five miles per hour. Sunday: Patchy fog and a slight chance of rain before seven o'clock in the morning, then rain and patchy fog. Cloudy, with a high near fifty-eight. Southeast wind zero to ten miles per hour, with gusts as high as twenty-five miles per hour. Chance of precipitation is one hundred percent. New rainfall amounts between a half and three quarters of an inch possible. Sunday Night, light rain likely, low around thirty-four. On Monday, partly sunny, high near forty. Monday Night, mostly clear, low around twenty-five. On Tuesday, mostly sunny, high near forty-five. Tuesday Night, mostly clear, low around twenty-seven. On Wednesday, sunny, high near forty-six. Wednesday Night, partly cloudy, low around thirty. On Thursday, partly sunny then a slight chance of light rain, high near forty-six. Thursday Night, a slight chance of light rain, low around thirty-two.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "48F",
+          "short": "Cloudy then Patchy Fog"
+        },
+        {
+          "name": "Sunday",
+          "temp": "58F",
+          "short": "Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "34F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Monday",
+          "temp": "40F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "25F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "27F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "46F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "30F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "46F",
+          "short": "Partly Sunny then Slight Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "32F",
+          "short": "Slight Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "18-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
