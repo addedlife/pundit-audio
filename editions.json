@@ -237,6 +237,13 @@
    "mode": "motzei",
    "label": "Motzei",
    "front": "2026-12-05-motzei/front.html"
+  },
+  {
+   "slug": "2026-12-06-morning",
+   "date": "2026-12-06",
+   "mode": "morning",
+   "label": "Morning",
+   "front": "2026-12-06-morning/front.html"
   }
  ]
 }
