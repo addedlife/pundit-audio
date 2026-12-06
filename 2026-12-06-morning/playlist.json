@@ -1,0 +1,151 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-06",
+  "date_display": "Sunday, December 6, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 290.78,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.94,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-06.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Schumer Says He Will Not Seek Reelection in 2028",
+      "file": "02-story-01.mp3",
+      "duration": 28.68,
+      "text": "Senator Chuck Schumer, seventy-six, told The New York Times he will not run again in twenty twenty-eight, ending a Senate career of nearly half a century, and plans to say so publicly late Sunday morning at the World Trade Center. Fox News reported that he kept the decision quiet until Senate Democrats had re-elected him as their leader over Maryland Senator Chris Van Hollen. \"It's time to pass the torch,\" he told the Times. He declined to endorse a successor for his Senate seat or his leadership post."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "U.S. Investigates Whether Friendly Fire Downed F-16 Near Hormuz",
+      "file": "03-story-02.mp3",
+      "duration": 40.25,
+      "text": "U S officials told CBS News the downing of an F-sixteen near the Strait of Hormuz on Friday is being investigated as a possible friendly-fire incident, though the military has not ruled out an Iranian surface-to-air missile. Central Command said the pilot ejected, was rescued by an unmanned surface vessel and is in good condition. Iran's Mehr news agency first claimed its air defenses shot the jet down, then withdrew the report; Iran's wartime command later said another American F-sixteen hit it by mistake, without releasing evidence. Foreign Minister Abbas Araghchi told the Doha Forum that \"perhaps the hand of God was involved.\" Gulf News quoted President Trump on Fox News: \"Nobody knows exactly what happened with the plane.\""
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "CIA Director: Iran's Oil Revenue Ends by December's End",
+      "file": "04-story-03.mp3",
+      "duration": 40.58,
+      "text": "Speaking Saturday at the Reagan National Defense Forum, CIA Director John Ratcliffe said the U S naval blockade, in place since April, will leave Iran without oil revenue by the end of December: \"the last drops of Iranian oil that were outside the blockade will be gone.\" He called President Trump's approach \"strategic patience\" and said Iran will \"run out of rope eventually,\" without giving a date for any deal. At sea, Iran's Revolutionary Guards claimed five tankers were hit by explosions and fire on Saturday; the claim could not be independently verified, though the UKMTO reported that three vessels were struck, at least two on fire near Fujairah. At the Doha Forum, Araghchi said the situation with the U S stays dangerous until some confidence is established."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Lebanon's Aoun Urges Calm After Days of Hezbollah-Backed Protests",
+      "file": "05-story-04.mp3",
+      "duration": 29.69,
+      "text": "Lebanese President Joseph Aoun warned on Sunday against escalation after days of protests by Hezbollah supporters in Beirut in which, the prime minister said, more than eighty soldiers and security personnel were injured. He said the right to protest cannot come at the expense of the nation's security and stability. The protests began after Lebanese authorities referred a case involving seized Hezbollah explosives to the judiciary. Hezbollah chief Naim Qassem said Saturday the protests would continue \"indefinitely.\""
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Expected to Tell Herzog He Has Formed a Government",
+      "file": "06-story-05.mp3",
+      "duration": 42.89,
+      "text": "The Jerusalem Post reported that Yahshar chairman Gadi Ayzenkot is expected to inform President Isaac Herzog on Sunday, or by Monday morning at the latest, that he has formed a government, whether or not United Toerah Judaism's rabbis have approved the draft framework. His mandate expires at midnight Sunday. Yahshar and Bee Yahkhad teams were finalizing a deal at the Dan Accadia Hotel after six Bee Yahkhad M Ks broke from Naftali Bennett; Liran Avisar Ben-Horin is slated to become finance minister, the post once promised to Bennett. A confidence vote would come twenty-four hours after the agreements are tabled. The Associated Press noted that even with U T J, Ayzenkot would still fall short of sixty-one seats, and he has said he would otherwise bring a national emergency government to a vote."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Rav Landau and Rav Hirsch Weigh Eisenkot Draft Framework; No Decision Yet",
+      "file": "07-story-06.mp3",
+      "duration": 41.71,
+      "text": "Ynet reported that Rahv Duv Landau and Rahv Moshe Hillel Hirsch met U T J chairman Yahahkov Asher on Saturday evening about the framework agreed with Yahshar; Degel Ha Toerah sources said both were prepared to accept it but were considering asking for further changes, and a final decision was not expected that night. U T J officials expect difficulty with several provisions, including monitoring yesheeva attendance among students registered as full-time Toerah scholars, which Yahshar says the High Court would require. The yesheeva World reported that Agudas Yisrael's Admorim were to hold further consultations Sunday, and U T J told Israel.com that conscription, education autonomy and the religious status quo remain unresolved and ministry posts have not been raised."
+    },
+    {
+      "num": 8,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "08-weather.mp3",
+      "duration": 59.35,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Rain and patchy fog. Cloudy, with a high near fifty-seven. Southeast wind zero to ten miles per hour. Chance of precipitation is one hundred percent. New rainfall amounts between three quarters and one inch possible. Tonight: Rain before two o'clock in the morning. Mostly cloudy, with a low around thirty-three. Northwest wind fifteen to twenty miles per hour, with gusts as high as thirty-five miles per hour. Chance of precipitation is eighty percent. New rainfall amounts between a tenth and quarter of an inch possible. On Monday, partly sunny, high near thirty-nine. Monday Night, mostly clear, low around twenty-five. On Tuesday, mostly sunny, high near forty-four. Tuesday Night, mostly clear, low around twenty-six. On Wednesday, sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-nine. On Thursday, partly sunny then a chance of light rain, high near forty-four. Thursday Night, a chance of rain and snow, low around thirty-one. On Friday, a slight chance of rain and snow then mostly sunny, high near forty-four.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "57F",
+          "short": "Rain"
+        },
+        {
+          "name": "Tonight",
+          "temp": "33F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday",
+          "temp": "39F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "25F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "29F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "44F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Slight Chance Rain And Snow then Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "09-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
