@@ -258,6 +258,13 @@
    "mode": "morning",
    "label": "Morning",
    "front": "2026-12-07-morning/front.html"
+  },
+  {
+   "slug": "2026-12-07-noon",
+   "date": "2026-12-07",
+   "mode": "noon",
+   "label": "Noon",
+   "front": "2026-12-07-noon/front.html"
   }
  ]
 }
