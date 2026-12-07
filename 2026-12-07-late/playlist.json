@@ -1,0 +1,142 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 277.75,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.87,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Schumer Formally Announces He Will Not Seek Reelection in 2028",
+      "file": "02-story-01.mp3",
+      "duration": 37.97,
+      "text": "Senator Chuck Schumer, seventy-six, told reporters at seven World Trade Center on Sunday that he will not run again in twenty twenty-eight. \"I'm fired up to do my part, but this is where we pass the baton,\" he said, pointing to \"an exciting new generation of political leaders\" after Democrats' wins in the November midterms. The announcement followed the New York Times report published earlier Sunday. Asked whom he favors to lead Senate Democrats, Schumer declined to pick anyone. \"There's so much talent in the Senate. There's so much talent here in New York,\" he said, adding that over the next two years candidates can \"strut their stuff.\" Democrats re-elected him as their leader last week after a challenge from Senator Chris Van Hollen."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Iran Says Two Tankers Hit Mines in Hormuz; Tehran Says U.S. Has Not Answered Its Proposal",
+      "file": "03-story-02.mp3",
+      "duration": 54.53,
+      "text": "Iran's army said a \"violating\" tanker with its tracking systems switched off caught fire and stopped after striking a naval mine in a restricted zone in the western Sea of Oman, and the Revolutionary Guards said a second tanker suffered a massive explosion after hitting a mine in the strait's eastern sector. AFP noted that Tehran has repeatedly announced ships catching fire in the strait, often blaming mines, and that the U S military recently said it cleared mines from the main routes. Separately, UKMTO reported a tanker struck by an unknown projectile at anchor thirteen nautical miles east of Khor Fakkan, with all crew safe. At the Doha Forum, Iranian Deputy Foreign Minister Saeed Khatibzadeh said Iran has received no clear U S response to a proposal, passed through Qatari and Pakistani mediators, that he said could end hostilities, lift the blockade and reopen the strait within two days. Iran International reported the account. None of the claims has been independently verified."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Fed Meets Wednesday: Rate Hike Expected Despite Weak Jobs Report",
+      "file": "04-story-03.mp3",
+      "duration": 43.75,
+      "text": "Markets are pricing near-certain odds of a quarter-point Fed rate hike at the Wednesday decision, with attention on how Chair Kevin Warsh reads Friday's jobs report, which showed the economy lost six thousand jobs against a forecast gain of ninety thousand. The Fed held its rate at three point seven five percent to four percent in October after raising it in September. Reuters reported investors expect the Fed's \"dot plot\" to show about two more hikes in twenty twenty-seven. November consumer price data arrives Thursday, expected to show prices up three point seven percent over the year, two point nine percent on a core basis. Broadcom and Adobe report Wednesday, with the A I trade still shaky after last week's Nvidia filing delay. The S and P five hundred closed Friday about seven percent below its October sixth record."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Tells Herzog He Has Formed a Government; Confidence Vote Within Seven Days",
+      "file": "05-story-04.mp3",
+      "duration": 51.98,
+      "text": "Yahshar chairman Gadi Ayzenkot told President Isaac Herzog on Sunday evening, less than three hours before his mandate was to expire, that he will bring the 38th government before the Kuh-nesset, The Times of Israel reported. It would be a minority government built on Ayzenkot's forty-seven seat bloc, relying on outside support from Ra'am and, if necessary, the Joint List, which together hold nineteen seats. \"We have no choice but to form a new government first, an emergency government, and then continue negotiations to broaden it,\" he said. The Kuh-nesset must vote within seven days and needs only a simple majority, not sixty-one seats. Israeli media reported Wednesday as the earliest likely vote, ABC News Australia said. The Times of Israel reported that Ayzenkot told his faction that if he cannot broaden the government soon, Israel could head to new elections under his premiership. Netanyahu would be ousted if the vote passes."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Ends Night Without Decision as Degel and Agudah Clash Over Coalition Draft",
+      "file": "06-story-05.mp3",
+      "duration": 38.09,
+      "text": "Matzahv reported that a five-hour meeting between United Toerah Judaism's negotiating teams on Sunday ended without agreement. M Ks Meir Pohroosh and Elyakim Stark, who retained their own lawyers at the direction of several Admorim, asked for the complete draft agreement with Yahshar; Degel Ha Toerah's representatives refused to hand over the full unedited document or leave a copy with the legal team. The dispute came as Rahv Duv Landau and Rahv Moshe Hillel Hirsch had still not issued a final ruling on joining. The Times of Israel reported that Ayzenkot is expected to keep negotiating with United Toerah Judaism after his government is sworn in, aiming to bring the party in."
+    },
+    {
+      "num": 7,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "07-weather.mp3",
+      "duration": 43.87,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Mostly cloudy, with a low around thirty-one. Northwest wind fifteen to twenty miles per hour, with gusts as high as thirty-five miles per hour. Monday: Partly sunny, with a high near thirty-eight. West wind five to fifteen miles per hour, with gusts as high as thirty miles per hour. Monday Night, mostly clear, low around twenty-six. On Tuesday, partly sunny, high near forty-three. Tuesday Night, partly cloudy, low around twenty-seven. On Wednesday, mostly sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-nine. On Thursday, partly sunny then a chance of light rain, high near forty-five. Thursday Night, a chance of light rain, low around thirty-one. On Friday, mostly sunny, high near forty-four. Friday Night, mostly clear, low around thirty-two.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "31F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "43F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "29F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "45F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "08-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
