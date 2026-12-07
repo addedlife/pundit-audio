@@ -1,0 +1,169 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 323.29,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.97,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "EF3 Tornado Tears Through Siloam Springs, Ark.",
+      "file": "02-story-01.mp3",
+      "duration": 32.43,
+      "text": "An EF3 tornado struck Siloam Springs, Arkansas, at about twelve twenty-six in the morning Sunday, injuring at least thirty-six people, damaging more than two hundred homes and businesses — many destroyed — and wrecking twenty vehicles. No deaths were reported in the town, and Governor Sarah Huckabee Sanders declared a state of emergency. The same storm system spun up possible tornadoes across Texas, Alabama, Mississippi and Louisiana, and flood watches stretched across Tennessee. More than two hundred residences, businesses and other buildings were damaged in Siloam Springs alone."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Houthi Drone Strikes Riyadh's Faisaliah Tower",
+      "file": "03-story-02.mp3",
+      "duration": 27.33,
+      "text": "A Houthi drone struck the two hundred sixty-seven meter Faisaliah Tower in central Riyadh on Sunday evening, causing minor damage and no injuries, Saudi state media said. It was the fifth Houthi attack on a Riyadh office tower since November, and the Houthis had threatened the tower and Aramco's headquarters a day earlier. Late Sunday the Houthis also struck a power plant on Farasan Island in the Red Sea, again with no injuries reported, as the fighting spilled into a second day."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Israel",
+      "title": "Eisenkot Starts the Clock on a Confidence Vote",
+      "file": "04-story-03.mp3",
+      "duration": 51.56,
+      "text": "Gadi Ayzenkot formally notified Kuh-nesset Speaker Matan Kahana on Monday that he has formed a government, starting a seven-day window in which the Kuh-nesset must hold a confidence vote, tentatively set for Wednesday, December ninth. He had told President Isaac Herzog on Sunday that he was ready to form a minority government, less than three hours before his midnight mandate expired. The emergency minority government holds forty-seven seats, one more than Benjamin Netanyahu's forty-six, and needs only a plurality of those voting, with outside support from Ra'am and the Joint List's nineteen seats. Ayzenkot said he will keep talking to United Toerah Judaism about joining, and warned he will seek another election if he cannot broaden the coalition. He also pledged a crackdown on settler violence and cooperation with President Trump's Gaza plan, and said he sees no imminent need to restart joint American-Israeli attacks on Iran."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Israel Kills Hamas Military Wing Chief in Gaza Strike",
+      "file": "05-story-04.mp3",
+      "duration": 31.7,
+      "text": "An Israeli strike overnight Sunday on an apartment in Gaza City killed Nafez Sbeih, fifty-two, the head of Hamas's military wing, the Israeli military said — the fifth or sixth senior Hamas commander killed since October seventh, twenty twenty-three. Three other commanders were also killed in the strike, which left six dead including two children and twelve wounded, according to Gaza's Health Ministry. Sbeih had led the military wing for about six months. A separate Israeli strike on Monday in the Sheikh Radwan neighborhood killed at least two more people, the Health Ministry said."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Factions Deadlocked After Five-Hour Meeting",
+      "file": "06-story-05.mp3",
+      "duration": 33.0,
+      "text": "A five-hour meeting between United Toerah Judaism's factions on Sunday ended without agreement, after Degel Ha Toerah refused to hand Agoo-das Yissroel's M Ks Meir Pohroosh and Elyakim Stark the complete unedited draft of its coalition deal — or even leave a copy with their legal team. The dispute centers on the draft's provisions on the draft of yesheeva students and the legal protections for bnei hayeshivos. Degel's side was represented by attorney Boaz Ben Tzur; the Agoo-dah legal team included attorneys Yitzchok Miron, his son Itamar, and attorney Singer."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Region",
+      "title": "Trump Grants Visas for Grieving Families After Mamdani Call",
+      "file": "07-story-06.mp3",
+      "duration": 31.19,
+      "text": "Mayor Zohran Mamdani said Sunday night that President Trump agreed in a phone call to grant visas to the families of the eight people killed in the Flatbush building collapse on November eleventh — six residents and two construction workers — and to the family and eleven year-old son of Jie Cai \"Jacky\" Liang, the forty-two year-old chef who died December fourth from a November twenty-fourth attack on a D train. Trump also offered federal help on New York City crime on Sunday evening, Mamdani said in a post shortly after ten o'clock at night. He did not say whether he accepted the offer."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "NSA Weighs Sweeping Limits on AI Crypto Research",
+      "file": "08-story-07.mp3",
+      "duration": 37.88,
+      "text": "The National Security Agency is weighing sweeping restrictions on A I-powered cryptography research, including security clearances for sensitive work, limits on commercial A I users finding weaknesses, and a first look at significant code-breaking findings, Reuters reported, citing two people familiar with the matter. Google effectively halted its crypto research in November, Anthropic has been on hold since October, and OpenAI also paused, all at the NSA's request. The rules would follow Wednesday's announcement that some crypto protocols were weaker than believed, which sent bitcoin plunging. Expert Christopher Soghoian said there is \"no way to maintain a monopoly over math.\""
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Meta Removed 1.5 Million Under-16 Accounts in Australia",
+      "file": "09-story-08.mp3",
+      "duration": 29.09,
+      "text": "Elsewhere, Meta said Monday it has removed one million five hundred thirty-six thousand accounts belonging to under-16s in Australia as of November thirtieth — one million fifty-nine thousand on Instagram and four hundred seventy-seven thousand on Facebook — up from seven hundred fifty thousand at June thirtieth, ahead of the first anniversary of the country's social-media ban on December tenth. The figures are accounts, not children, the company said, and the removals come ahead of the ban's first anniversary on December tenth."
+    },
+    {
+      "num": 10,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "10-weather.mp3",
+      "duration": 41.51,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Partly sunny, with a high near thirty-eight. West wind five to fifteen miles per hour, with gusts as high as thirty miles per hour. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. On Tuesday, partly sunny, high near forty-three. Tuesday Night, partly cloudy, low around twenty-seven. On Wednesday, mostly sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-nine. On Thursday, partly sunny then a chance of light rain, high near forty-five. Thursday Night, a chance of light rain, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-three.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "38F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "43F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "29F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "45F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "11-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
