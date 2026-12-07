@@ -1,0 +1,169 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 336.3,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.82,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "U.S. Confirms Friendly Fire Downed F-16 Near Hormuz",
+      "file": "02-story-01.mp3",
+      "duration": 42.68,
+      "text": "U S Central Command said Sunday that a preliminary assessment found the F-sixteen that crashed near the Strait of Hormuz on December fourth went down \"due to incorrect targeting by another U S aircraft,\" confirming that friendly fire brought the jet down. The pilot ejected and was rescued by an unmanned drone boat, the Saronic Corsair, and is in good condition. The Corsair, a twenty-four foot drone boat built in Texas that can travel more than thirty-five knots and over one thousand nautical miles for under one million dollars, reached the pilot after the crash. Iran's Revolutionary Guards claimed to have captured the vessel; Central Command denied it. Pentagon spokesman Sean Parnell said the Pentagon is retiring the term \"friendly fire\" in favor of \"incorrect targeting,\" and a full investigation is ongoing."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "U.S. Disables Tanker M/T Fogas in Gulf of Oman",
+      "file": "03-story-02.mp3",
+      "duration": 31.02,
+      "text": "U S forces disabled the Angola-flagged LPG carrier M/T Fogas in the Gulf of Oman on December sixth, striking it with precision munitions after it repeatedly disregarded directions while trying to breach the U S blockade of Iran, Central Command said. No crew members were injured. Central Command said one hundred sixty-six vessels have been redirected and seven disabled since the blockade began in July, and that more than thirty-five billion dollars in Iranian oil exports have been prevented in twenty twenty-six."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Schumer Formally Announces He Will Not Seek Reelection in 2028",
+      "file": "04-story-03.mp3",
+      "duration": 32.59,
+      "text": "Senator Chuck Schumer, seventy-six, formally announced Sunday at the World Trade Center that he will not seek reelection in twenty twenty-eight, ending a Senate career of nearly half a century. \"This is where we pass the baton,\" he said, tearing up beside his wife and daughters. He declined to endorse a successor for his seat or for the leadership post. Former Vice President Kamala Harris praised his service, and Hawaii Senator Brian Schatz, elected majority whip last week, is seen as his heir apparent in leadership; Representative Alexandria Ocasio-Cortez is a possible contender for the seat."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Tells Herzog He Has Formed a Government",
+      "file": "05-story-04.mp3",
+      "duration": 39.32,
+      "text": "Yahshar chairman Gadi Ayzenkot told President Isaac Herzog on Sunday that he has formed a government, less than three hours before his midnight mandate expired. \"I have decided to bring the 38th government of the State of Israel before the Kuh-nesset for approval,\" he said, and later posted \"I did it\" on X. The emergency minority government holds forty-seven seats — Yahshar's twenty-seven plus Yesh Atid, Yisrael Beitenu and the Democrats — and faces a confidence vote within seven days, likely Wednesday. United Toerah Judaism has not signed on; Ra'am's eight seats backing the government and the Joint List's eleven abstaining could give it a fifty-five–fifty-four edge. Herzog urged Ayzenkot to broaden the coalition."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Still Undecided; Warns It Will Vote Against a Minority Government",
+      "file": "06-story-05.mp3",
+      "duration": 32.63,
+      "text": "United Toerah Judaism remained undecided on the Ayzenkot draft framework and warned it will vote against a minority government brought for approval before a signed deal. Rahv Duv Landau and Rahv Moshe Hillel Hirsch met U T J chairman Yahahkov Asher on Saturday evening; no ruling came overnight. Yahshar agreed to exempt full-time Toerah students with no cap and dropped binding enlistment targets, but the rabbis' circles worry government legal advisers or the High Court could block the commitments. Ayzenkot proceeded to tell the president he had formed a government anyway."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "OpenAI and Anthropic: AI-Found Crypto Weaknesses 'Aren't an Immediate Threat'",
+      "file": "07-story-06.mp3",
+      "duration": 35.13,
+      "text": "OpenAI and Anthropic said Saturday that weaknesses in some internet cryptography found by researchers at both companies while testing unreleased models are not an immediate threat. The weaknesses are in the underlying mathematics and have always existed, the companies said in a joint statement; the NIST post-quantum standards are unaffected. Both companies said they are pulling migration to post-quantum cryptography forward to the first half of twenty twenty-seven, with critical systems moving earlier, and that the findings have been restricted and the methods not published. The statement followed U S government warnings on December second."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Musk: Humanity Already in the Singularity; Grok the Only Model on Real-Time X Data",
+      "file": "08-story-07.mp3",
+      "duration": 34.61,
+      "text": "Elon Musk said humanity is already in the singularity, in a ninety-four minute interview on the Tim Pool podcast that aired Sunday. He said recursive self-improvement cycles are rapidly shortening, and that Grok is the only A I model trained on real-time data from X. Musk predicted billions of robots within ten to fifteen years, an uncrewed Starship lunar landing by twenty twenty-eight with a crewed landing by the end of that year, and a first Mars landing in five to six years. He also said DOGE found fourteen to fifteen computers distributing money in an open loop, and that annual federal waste and fraud could reach two trillion dollars."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Congress Returns Facing Dec. 11 Funding Deadline; Iran War Funding the Sticking Point",
+      "file": "09-story-08.mp3",
+      "duration": 37.16,
+      "text": "Elsewhere, Congress returns Monday facing a December eleventh funding deadline, with federal funding expiring at the end of Friday and a shutdown beginning Saturday, December twelfth, if no deal is reached. The Senate returns at three o'clock in the afternoon Eastern Time, with test votes around five thirty in the afternoon — first on one hundred three nominations, then on H.R. 2913 as the stopgap vehicle, which needs sixty votes. Democrats want the bill to cut off money for offensive operations against Iran, and the stopgap needs at least seven Democratic Senate votes to pass. The White House wants a stopgap running through March thirty-first, twenty twenty-seven."
+    },
+    {
+      "num": 10,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "10-weather.mp3",
+      "duration": 43.71,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Mostly cloudy, with a low around thirty-one. Northwest wind fifteen to twenty miles per hour, with gusts as high as thirty-five miles per hour. Monday: Partly sunny, with a high near thirty-eight. West wind five to fifteen miles per hour, with gusts as high as thirty miles per hour. Monday Night, mostly clear, low around twenty-six. On Tuesday, partly sunny, high near forty-three. Tuesday Night, partly cloudy, low around twenty-seven. On Wednesday, mostly sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-nine. On Thursday, partly sunny then a chance of light rain, high near forty-five. Thursday Night, a chance of light rain, low around thirty-one. On Friday, mostly sunny, high near forty-four. Friday Night, mostly clear, low around thirty-two.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "31F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "43F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "29F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "45F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "11-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
