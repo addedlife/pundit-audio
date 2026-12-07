@@ -1,0 +1,160 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "afternoon",
+  "label": "Afternoon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 296.16,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Afternoon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.21,
+      "text": "This ... is SBR News. Your Afternoon Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Britain Will Send Ukraine More Storm Shadow Missiles From January",
+      "file": "02-story-01.mp3",
+      "duration": 32.11,
+      "text": "Britain will supply Kyiv with a \"significant package\" of long-range Storm Shadow cruise missiles starting in January, Prime Minister Andy Burnham said Monday as Ukrainian President Volodymyr Zelenskyy visited London and called for tougher sanctions on Russia and help with air defense. The announcement came ahead of the fifth parliamentary summit of the Crimea Platform in London. Ukraine faces a growing shortage of U S-made Patriot interceptors against Russian ballistic missiles, the Kyiv Independent reported, and the UK did not say how many Storm Shadows will be delivered."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Congress Leaders Unveil Aviation Safety Bill After the DC Midair Collision",
+      "file": "03-story-02.mp3",
+      "duration": 34.42,
+      "text": "Congress leaders announced a compromise bill Monday that would require all military and civilian aircraft flying in crowded airspace to carry systems that help pilots locate nearby aircraft, except for special high-security missions. The reforms follow National Transportation Safety Board recommendations after the collision between an American Airlines jet and an Army Black Hawk helicopter near Washington in January twenty twenty-five, which killed sixty-seven people. Leaders of the key House and Senate transportation committees said the measures are expected to ride in a large year-end legislative package."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Israel",
+      "title": "Eisenkot Bloc Eyes Thursday Swearing-In as Tropper Expected to Quit",
+      "file": "04-story-03.mp3",
+      "duration": 37.42,
+      "text": "Gadi Ayzenkot's bloc is aiming to swear in its government Thursday rather than wait until Sunday, Ynet reported, because another weekend would expose lawmakers to mounting pressure. M K Chili Tropper is widely expected to resign Tuesday morning so that he does not have to vote against the government. Yahshar M K Elisaf Peretz refuses to resign and is demanding that Ayzenkot announce elections immediately after the government is sworn in, or he will vote against it. If Tropper quits, retired Colonel Nir Hajbi, fifty-two, who lost his son Yehonatan on October seventh, would take his seat. Without U T J, Ayzenkot would need every Ra'am M K and at least one Joint List member."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Chareidi World",
+      "title": "UTJ Says a Coalition Deal Could Come by Week's End",
+      "file": "05-story-04.mp3",
+      "duration": 38.06,
+      "text": "United Toerah Judaism officials said Monday afternoon that a coalition agreement could be reached by the end of the week, Ynet reported, though a legal opinion delivered to M Ks Meir Pohroosh and Elyakim Stark is expected to complicate those efforts. Attorney Yitzhak Miron wrote that the legislation being drafted \"will not withstand Supreme Court scrutiny\" and that the framework \"enshrines ultra-Orthodox consent to sanctions against Toerah students\" and relies on guarantees with no binding force. He recommended the two remain outside the government and judge the coalition's seriousness before deciding. The opinion is to be presented to their Hasidic spiritual leaders and the rest of U T J."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Region",
+      "title": "Teen Indicted for Murder in Brooklyn Subway Beating of Chef",
+      "file": "06-story-05.mp3",
+      "duration": 34.99,
+      "text": "A seventeen year-old was indicted on murder charges Monday in the beating death of Chinese chef Liang Jie Cai, forty-two, in a Brooklyn subway station, Brooklyn District Attorney Eric Gonzalez said after a grand jury handed down the indictment. Cai was on a train in Brooklyn around eleven twenty at night on November twenty-fifth when he was approached by three children and beaten, police said. He suffered severe head trauma and died Friday, more than a week after the attack. The three young people, who were seventeen, fifteen and twelve at the time, have been charged. The charges followed demands from China's government Monday that U S authorities act."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "Nvidia Reviews Taiwan Shipments as ASUS and Compal Deny Halting Servers",
+      "file": "07-story-06.mp3",
+      "duration": 39.24,
+      "text": "Nvidia told the Securities and Exchange Commission on December fourth that it is re-evaluating certain shipments of controlled products in Taiwan for compliance with U S rules, in a late-filing notice that also disclosed material weaknesses in internal controls, TechTimes reported. The notice does not say how many shipments are under review. Taiwanese server makers ASUS and Compal publicly denied reports that Nvidia had ordered them to stop shipping its A I servers. Nvidia's Form ten Q is now due Wednesday, and Reuters noted Taiwan shares fell sharply Monday on worries about tighter U S restrictions on Nvidia chips and that prediction markets see almost a fifty percent chance Jensen Huang is out next year."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "Guardians Pitcher Emmanuel Clase Convicted in Gambling Conspiracy",
+      "file": "08-story-07.mp3",
+      "duration": 31.51,
+      "text": "Elsewhere, Cleveland Guardians pitcher Emmanuel Clase was convicted Monday of conspiring with sports gamblers and helping them win bets by purposely throwing certain pitches outside the strike zone, the Associated Press reported from Brooklyn federal court. Pitcher Luis Ortiz was convicted of a money laundering conspiracy count but acquitted of three other conspiracy charges. The verdict capped a one-month trial that revealed the influence gamblers can have over athletes as Major League Baseball embraces sports betting. Both face possible prison sentences."
+    },
+    {
+      "num": 9,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "09-weather.mp3",
+      "duration": 40.51,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near forty. West wind five to ten miles per hour. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. On Tuesday, mostly sunny, high near forty-four. Tuesday Night, partly cloudy, low around twenty-six. On Wednesday, mostly sunny, high near forty-four. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, partly sunny then a chance of light rain, high near forty-three. Thursday Night, a chance of rain and snow, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, partly cloudy, low around thirty-one. On Saturday, sunny, high near fifty-two.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "40F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "52F",
+          "short": "Sunny"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
