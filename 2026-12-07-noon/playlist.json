@@ -1,0 +1,151 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 317.38,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.9,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Nvidia and Chip Stocks Drag Wall Street Lower Ahead of Fed",
+      "file": "02-story-01.mp3",
+      "duration": 59.23,
+      "text": "Stocks fell on Wall Street Monday as Nvidia, Tesla and big technology stocks weighed down the market. As of eleven twenty-two in the morning Eastern time the S and P five hundred was down one percent, the Dow Jones Industrial Average was down two hundred forty-five points, or zero point five percent, and the Nasdaq composite was down one point five percent, AP reported. Nvidia fell about five percent after delaying its quarterly report on Friday, saying the conduct of CEO Jensen Huang and a former executive showed \"material weaknesses\" in its internal control over financial reporting. Other chipmakers were also hit: Micron was down about eight percent and AMD and Intel more than five percent, Investopedia reported. American exchanges began twenty-three hour-a-day trading late Sunday. Traders are overwhelmingly pricing in a quarter-point rate hike when the Fed's two-day meeting ends Wednesday, which would lift the benchmark rate to a range of four point zero zero percent to four point two five percent, according to CME FedWatch, with a consumer price report due Thursday."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Israel",
+      "title": "Confidence Vote Not Expected Before Thursday as Eisenkot Holds Out for UTJ",
+      "file": "03-story-02.mp3",
+      "duration": 56.4,
+      "text": "Kuh-nesset Speaker Matan Kahana formally informed the plenum on Monday of Gadi Ayzenkot's intention to swear in a government, and the Kuh-nesset said the session must be held no later than Monday, December fourteenth. Multiple Hebrew reports said Ayzenkot is unlikely to schedule the vote before Thursday and might wait as late as next Sunday, as he seeks a coalition deal with United Toerah Judaism and faces possible dissent within his own bloc over relying on the Joint List, the Times of Israel reported. Israel Hayom published a document of U T J demands that would give the party veto power over changes to the religion-and-state status quo, covering Shabbat public transportation, Passover chametz rules in public institutions and the Western Wall. U T J called it \"an internal working document\" leaked before it was presented to Yahshar, which said it had not received it; U T J sources pointed to further progress in the talks, the Jerusalem Post reported."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Chareidi World",
+      "title": "Agudah's Attorney Urges Rebbes to Reject Draft Framework",
+      "file": "04-story-03.mp3",
+      "duration": 50.23,
+      "text": "Attorney Yitzkhak Miron submitted his legal opinion to Agoo-das Yissroel M Ks Meir Pohroosh and Elyakim Stark on Monday, recommending that the party reject the proposed giyus framework negotiated with Yahshar. The opinion is now being presented to the Rebbes of Agoo-das Yissroel's Moetzes Gedolei HaTorah, YWN reported, citing Bechadrei ha-ray-deem. \"The proposed framework, in its vague and partial form as presented in the summaries, does not resolve the distress but rather exacerbates it,\" the opinion states, warning it relies on guarantees with no binding value. Miron suggested Agoo-dah \"perhaps wait outside the government\" until actual legislation is drafted. Earlier Monday, Yahted Ne'eman's front page said weighty issues, including the status of Toerah students and the independence of ha-ray-dee education, remain unresolved, Israel National News reported."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Tech",
+      "title": "Tesla Tumbles After SpaceX Merger Talks Collapse",
+      "file": "05-story-04.mp3",
+      "duration": 29.74,
+      "text": "Tesla shares fell about ten percent Monday after Tesla and SpaceX called off talks on what the Wall Street Journal called the largest merger in history. The two Musk-run companies, which had been working for weeks on a potential combination, were \"unable to reach agreement on the terms,\" according to SEC filings; SpaceX shares were down about one percent. Reuters said the collapse dents Musk's A I plans. Tesla's slide helped pull the Nasdaq lower, alongside Nvidia, as investors looked ahead to Wednesday's Federal Reserve decision."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Other Notable",
+      "title": "China Opens Its Biggest Air Show as U.S. Officers Look On",
+      "file": "06-story-05.mp3",
+      "duration": 38.98,
+      "text": "Elsewhere, China's biggest air show opened on Monday in Zhuhai, showcasing stealth fighters, drones, robotics and other advanced weaponry to visitors including U S Air Force officials, Reuters reported. \"China's air force has entered a new era of capability,\" said Air Force Commander Wang Gang. Pentagon-based Brig. General Tad Clark was among the attendees, a sign of thawing working-level ties. State-owned planemaker COMAC announced orders for more than two hundred C919 and C909 jets from airlines including Air China and Sichuan Airlines and Chinese lessors. A J-35A stealth fighter made its first static appearance. The show runs until December thirteenth."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Other Notable",
+      "title": "Supreme Court Turns Away Intel, Google Patent-Review Challenge",
+      "file": "07-story-06.mp3",
+      "duration": 32.54,
+      "text": "The Supreme Court on Monday declined to hear an appeal by Intel and Google challenging a Patent and Trademark Office policy that has reduced the number of patent-validity reviews the agency conducts, Reuters reported. Justices Sonia Sotomayor and Brett Kavanaugh indicated they would have granted the appeal. The share of inter partes review petitions the patent board takes up fell to thirty-seven percent in twenty twenty-six under Director John Squires, from sixty-five percent under his predecessor. The Federal Circuit had upheld the dismissal of the companies' lawsuit in February."
+    },
+    {
+      "num": 8,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "08-weather.mp3",
+      "duration": 42.67,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Partly sunny, with a high near thirty-eight. West wind five to fifteen miles per hour, with gusts as high as twenty-five miles per hour. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. On Tuesday, mostly sunny, high near forty-four. Tuesday Night, partly cloudy, low around twenty-six. On Wednesday, mostly sunny, high near forty-four. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, partly sunny then a chance of light rain, high near forty-three. Thursday Night, a chance of rain and snow, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-three.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "38F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "09-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
