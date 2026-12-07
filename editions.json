@@ -260,6 +260,13 @@
    "front": "2026-12-07-noon/front.html"
   },
   {
+   "slug": "2026-12-07-evening",
+   "date": "2026-12-07",
+   "mode": "evening",
+   "label": "Evening",
+   "front": "2026-12-07-evening/front.html"
+  },
+  {
    "slug": "2026-12-07-afternoon",
    "date": "2026-12-07",
    "mode": "afternoon",
