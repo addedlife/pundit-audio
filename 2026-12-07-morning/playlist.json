@@ -1,0 +1,142 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 261.76,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.04,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "U.S. Concludes Friendly Fire Downed F-16 Near Strait of Hormuz",
+      "file": "02-story-01.mp3",
+      "duration": 21.02,
+      "text": "The U S concluded that friendly fire downed an F-sixteen jet fighter that crashed near the Strait of Hormuz on Friday, military officials said. U S Central Command's preliminary assessment found the jet went down after \"incorrect targeting\" by another U S aircraft. The pilot ejected, was rescued and is in good condition, and a full investigation is continuing, AP reported."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Army Executes Fort Hood Shooter Nidal Hasan by Firing Squad",
+      "file": "03-story-02.mp3",
+      "duration": 18.02,
+      "text": "Nidal Hasan, the former U S Army major convicted of killing thirteen people in two thousand nine at Fort Hood, Texas, was executed, marking the first time a U S servicemember has faced a firing squad since World War II. The execution was carried out Saturday at Fort Hood, Stars and Stripes and AP reported."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Israel",
+      "title": "Eisenkot Notifies Knesset He Formed a Government; Swearing-In Not Before Thursday",
+      "file": "04-story-03.mp3",
+      "duration": 51.12,
+      "text": "Kuh-nesset Speaker Matan Kahana's office said Monday morning it had received Gadi Ayzenkot's formal notification that he succeeded in forming a government, ynet reported. Kahana was to inform the plenum later Monday, starting a seven-day period in which the confidence vote must be held, and ynet said that vote must now take place by Monday, December fourteenth. The government will not be sworn in before Thursday. Prime Minister Benjamin Netanyahu stays caretaker prime minister until then. On Sunday night, after informing President Herzog, Ayzenkot said in a video statement that he would swear in an \"emergency government\" with or without United Toerah Judaism and then keep negotiating to broaden it, JNS reported. JFeed said political estimates put his guaranteed support at forty-seven Kuh-nesset members, and that a minority government would depend on abstention by the Joint List and outside support from Ra'am."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Chareidi World",
+      "title": "UTJ Rabbis Not Expected to Decide Monday on Joining Eisenkot's Government",
+      "file": "05-story-04.mp3",
+      "duration": 95.23,
+      "text": "Preparations for the swearing-in of Gadi Ayzenkot's government do not currently include United Toerah Judaism, Israel National News reported Monday, and party officials estimated that the rabbis will not reach a final decision today on whether to sign an agreement or support the coalition from outside. Yahted Ne'eman, the Degel Ha Toerah paper, ran the dampening message on its front page: weighty issues, including the status of Toerah students, the independence of ha-ray-dee education and preservation of the status quo, have yet to be resolved. M Ks Meir Pohroosh and Eliakim Stark said attorney Yitzhak Miron, whom the rabbis trust, was retained to set out the yesheeva students' status in a structured document, and that, contrary to reports, no comprehensive document had been prepared and Miron had not finished his legal opinion. The Times of Israel, citing Channel twelve, reported Sunday that Yahshar's demands include a public call by rabbis for yesheeva students not actually learning to enlist and biometric monitoring at yesheevas, and that Rahv Duv Landau reportedly supported joining while Rahv Moshe Hillel Hirsch reportedly opposed it. Bechadrei ha-ray-deem, via yesheeva World News, reported that Miron met the Gerrer Rehbeh for over an hour on Mo-tzay Shah-biss to urge against joining. Ayzenkot said his invitation to Leekood to join a government under his leadership remains on the table, JNS reported, and that talks with the ha-ray-dee parties would continue before the Kuh-nesset confidence vote. JFeed reported that the alternative to a U T J deal is a minority government dependent on the Joint List and Ra’am, which has drawn opposition in the change bloc."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Tech",
+      "title": "Musk Says SpaceX Wants to Rent Compute for Grok Inference",
+      "file": "06-story-05.mp3",
+      "duration": 27.0,
+      "text": "Elon Musk said Saturday on X that SpaceX \"desperately\" wants to rent A I compute for Grok inference so it can focus all of its unrented Colossus two data center on training, Investing.com reported, citing Reuters. He said SpaceX is seeing rental prices rise significantly for large, well-networked blocks of GPUs while prices fall for blocks below about five thousand GPUs. He was replying to a SemiAnalysis post. No deal was announced."
+    },
+    {
+      "num": 7,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "07-weather.mp3",
+      "duration": 41.64,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Partly sunny, with a high near thirty-eight. West wind five to fifteen miles per hour, with gusts as high as thirty miles per hour. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. On Tuesday, partly sunny, high near forty-three. Tuesday Night, partly cloudy, low around twenty-seven. On Wednesday, mostly sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-nine. On Thursday, partly sunny then a chance of light rain, high near forty-five. Thursday Night, a chance of light rain, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-three.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "38F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "43F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "29F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "45F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "53F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "08-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
