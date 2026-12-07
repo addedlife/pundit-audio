@@ -1,0 +1,151 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 268.75,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.06,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Schumer Says Democrats Will Open Senate Majority With Stock-Trading Ban, Health Credits, Tariff Repeal",
+      "file": "02-story-01.mp3",
+      "duration": 39.24,
+      "text": "Democrats will launch their new Senate majority next year with a broad swath of bills that aim to lower costs and combat corruption, incoming Senate Majority Leader Chuck Schumer said Monday, including a ban on stock trading for government officials, restoration of tax credits for Affordable Care Act insurance plans and a repeal of President Trump’s tariff hikes, The Associated Press reported. The new majority also wants to “stop funding that damn war, get people’s gas prices lower, and get us out of that mess” in Iran, Schumer said in an interview with the AP. He laid out the agenda the day after announcing he will retire when his term ends in two years; the first group of bills will also include attempts to raise the minimum wage and protect Dreamers."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Israel",
+      "title": "U.S. Officials Deny Imminent Iran Strike, Say Netanyahu Trying to “Manufacture a War”",
+      "file": "03-story-02.mp3",
+      "duration": 36.53,
+      "text": "Israeli Defense Minister Israel Katz issued a statement Monday accusing Gadi Ayzenkot, the opposition leader on the cusp of taking power, of attempting to sabotage a joint Israeli-American strike against Iran planned for this week, Axios reported; U S officials deny such a plan exists. A White House official with knowledge of Iran discussions denied that any strike was in the works this week and said it looked like an attempt by Netanyahu to “manufacture a war.” Ayzenkot denied Katz’s accusation and said he made clear to Netanyahu that if Trump wants to launch a new joint operation against Iran, he would support it; Netanyahu’s office declined to comment."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Chareidi World",
+      "title": "Rav Don Segal Warns Against Chareidi Parties Joining an Eisenkot Government",
+      "file": "04-story-03.mp3",
+      "duration": 40.78,
+      "text": "The renowned mashgiach Rahv Don Segal expressed fierce opposition Monday evening to the possibility of the ha-ray-dee parties joining a government headed by Gadi Ayzenkot and dependent upon the support of Arab political factions, Matzahv reported. Speaking during a shmuess at his bais medrash in the Givat Moshe neighborhood of Yehrooshalayim, Rahv Segal said: “They are now establishing a government with the Arabs. The next thing will be an Arab prime minister. Who knows what will happen here?” He added, “It appears that we have reached the end of Jewish rule in Eretz Yissroel.” Matzahv noted his close relationship with Rahv Duv Landau and that Rahv Meir Tzvi Bergman of the Moetzes Gedolei HaTorah has likewise opposed joining a left-wing government."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Region",
+      "title": "Youngest Suspect, 13, Now Charged With Murder in Brooklyn Subway Beating of Chef",
+      "file": "05-story-04.mp3",
+      "duration": 35.3,
+      "text": "The youngest suspect in the Brooklyn subway beating death of chef Jie Cai “Jacky” Liang, who turned thirteen just days ago, is now charged with murder after the victim died, prosecutors said Monday, the New York Post reported. He had previously been charged with attempted murder as a juvenile in the November twenty-fifth attack at the Fort Hamilton Parkway station. The charges against seventeen year-old co-defendant Naizaya Gaddist were also upgraded to murder on Monday, the Post reported. Under state law the case against the thirteen year-old will remain in Family Court, where he faces up to eighteen months in a juvenile facility."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Tech",
+      "title": "Raskin Expands Data-Center Secrecy Probe to Elon Musk’s SpaceX and QTS",
+      "file": "06-story-05.mp3",
+      "duration": 37.06,
+      "text": "Representative Jamie Raskin, the incoming chair of the House Judiciary Committee, sent Elon Musk a letter Monday regarding his company’s practice of forcing state and local elected officials to sign nondisclosure agreements that prevent them from discussing data center projects being built in their communities, Politico reported; the Wall Street Journal first reported on the letters. Raskin also wrote to the leaders of data center builder QTS. He noted that after earlier letters, Amazon, Google and Oracle announced they would no longer use such nondisclosure agreements; a QTS spokesperson said the company “no longer uses NDAs with state and local governments.”"
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "House Committees Release Transcript of Nvidia General Counsel’s Interview",
+      "file": "07-story-06.mp3",
+      "duration": 31.94,
+      "text": "Two House committees released a one hundred eighty-three page transcript Monday of their hourslong closed-door interview with Nvidia general counsel Tim Teter, five days after he sat down with lawmakers, CBS News reported. The company has faced weeks of scrutiny for its handling of China export controls. “While we appreciated Tim Teter’s candor in his answers, his explanations left us with more questions on how Jensen Huang was running his company,” said House Foreign Affairs Committee chair Brian Mast and House China Committee chair Jon Moolenaar, both Republicans."
+    },
+    {
+      "num": 8,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "08-weather.mp3",
+      "duration": 40.15,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Sunny, with a high near forty. West wind around five miles per hour. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. On Tuesday, mostly sunny, high near forty-four. Tuesday Night, partly cloudy, low around twenty-six. On Wednesday, mostly sunny, high near forty-four. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, partly sunny then a chance of light rain, high near forty-three. Thursday Night, a chance of rain and snow, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, partly cloudy, low around thirty-one. On Saturday, sunny, high near fifty-two.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "40F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "52F",
+          "short": "Sunny"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "09-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
