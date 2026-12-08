@@ -267,6 +267,13 @@
    "front": "2026-12-07-evening/front.html"
   },
   {
+   "slug": "2026-12-07-night",
+   "date": "2026-12-07",
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-12-07-night/front.html"
+  },
+  {
    "slug": "2026-12-07-afternoon",
    "date": "2026-12-07",
    "mode": "afternoon",
