@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 335.03,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.84,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Senate Postpones First Shutdown Test Vote as Funding Deadline Nears",
+      "file": "02-story-01.mp3",
+      "duration": 32.57,
+      "text": "The Senate postponed its first procedural vote on the stopgap funding bill Monday evening, after Senator Jon Husted (R-Ohio) secured unanimous consent to delay the cloture vote on H.R. 2913, the stopgap vehicle. No new time was set, and no final funding text has been published. Federal funding expires Friday, December eleventh, at eleven fifty-nine at night, and a shutdown would begin at twelve oh one in the morning Saturday, December twelfth. Majority Leader John Thune was still seeking a combined funding package as the deadline approached."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Iran Says Three Tankers Hit Mines in Strait of Hormuz",
+      "file": "03-story-02.mp3",
+      "duration": 37.54,
+      "text": "Iran's Revolutionary Guard navy said Monday that three oil tankers exploded and caught fire after striking naval mines in the Strait of Hormuz, one east and two west of Al-Ghanam Island, which it said were on an unauthorized route. The Associated Press said it could not independently verify the claim. Separately, the United Kingdom Maritime Trade Operations center said Monday that two tankers were struck by unknown projectiles, including an LNG tanker outbound northwest of Oman that caught fire, and it was unclear whether they were the same vessels. Brent crude rose to eighty-nine point three four dollars a barrel and U S crude to eighty-one point zero one dollars early Tuesday."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Israel",
+      "title": "Eisenkot Seeks to Widen His Bloc, Says He Will Call a New Election if He Cannot",
+      "file": "04-story-03.mp3",
+      "duration": 38.52,
+      "text": "Gadi Ayzenkot said Monday he was seeking to expand support for his forty-seven seat minority government before the confidence vote, which must come within seven days of Monday's formal notification to Kuh-nesset Speaker Matan Kahana and no later than December fourteenth. The vote could come down to a single lawmaker, and Ayzenkot needs the Arab-led parties, with nineteen seats, and United Toerah Judaism, with seven, to support or abstain. Ayzenkot said he would seek another election if he failed to broaden his coalition after taking office. He pledged to crack down on settler violence and cooperate with President Trump's postwar Gaza plan, and said he saw no imminent need to restart U S-Israeli attacks on Iran."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Chareidi World",
+      "title": "UTJ Condemns Leak of Draft Coalition Document",
+      "file": "05-story-04.mp3",
+      "duration": 37.17,
+      "text": "United Toerah Judaism condemned Monday the leak of a document outlining its emerging coalition deal with Gadi Ayzenkot, calling it an internal working paper that had not yet been shown to Ayzenkot's side. The document was published Monday by Israel Hayom's Yahahkov Hershkowitz. The leaked paper would grant U T J advance written veto over any change to the religious status quo, including Shabbat transport, gender separation, chametz on Passover, the Western Wall, kosher certification, marriage, conversion and religious services, covering government decisions, local authorities, court rulings and attorney-general opinions, and would restore past changes."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Region",
+      "title": "Youngest Suspect, 13, in Subway Beating of Chef Charged With Murder",
+      "file": "06-story-05.mp3",
+      "duration": 41.74,
+      "text": "Christopher Rodriguez, thirteen, was charged with murder Monday in the beating death of chef Jie Cai \"Jacky\" Liang, who died December fourth after the November twenty-fifth attack at the Fort Hamilton Parkway station. Rodriguez was twelve at the time of the attack, and prosecutors revealed prior arrests, including allegedly beating a sleeping homeless man on the Coney Island boardwalk in September and assaulting a thirteen year-old girl at school in May. Co-defendant Naizaya Gaddist, seventeen, also had his charges upgraded to murder Monday, and prosecutors are lobbying to charge him as an adult. Separately, Judge Raymi V. Ramseur-Usher said she would issue an order barring the press from publishing the teens' names, which legal experts called an unconstitutional prior restraint."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "OpenAI, Nvidia, Microsoft and Notion Launch 'Interoperable Context' for AI Agents",
+      "file": "07-story-06.mp3",
+      "duration": 35.1,
+      "text": "OpenAI, Nvidia, Microsoft and Notion published a joint open letter Monday forming a working group so A I-agent context, including knowledge bases, skills, plugins, instructions and documents, can move between agents. The effort builds on existing standards including MCP, AGENTS.md, Agent Skills and Agent Plugins. Conversation histories, memories and personalization are explicitly not covered, and there is no new specification, timeline or governing body yet. Anthropic and Google were notably absent from the announcement, which was first reported by Bloomberg and confirmed by Reuters the same day."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Nvidia's Secret 2020 Pledge to China on Mellanox Technology",
+      "file": "08-story-07.mp3",
+      "duration": 40.1,
+      "text": "Nvidia agreed in twenty twenty not to move critical Mellanox technology to the United States as a condition of China's approval of its six point nine billion dollars Mellanox acquisition, CBS News reported Monday. Two of the seven conditions set by China's market regulator were confidential. Nvidia general counsel Tim Teter confirmed the clause to Congress on December second, and chief executive Jensen Huang called it \"not a secret — it's a non-public agreement.\" Senator Richard Blumenthal sent Huang a letter Monday about Nvidia's twenty-five million dollars in donations to President Trump's ballroom project, five weeks before Trump let H200 chips go to China with a twenty-five percent federal cut."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Icahn Enterprises Hires Restructuring Counsel as $1.4 Billion in Bonds Nears Maturity",
+      "file": "09-story-08.mp3",
+      "duration": 11.74,
+      "text": "Elsewhere, Icahn Enterprises is working with White & Case as restructuring counsel as the financial holding company anticipates one point four billion dollars of bonds coming due in May."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Tech Elite's Wealth Sparks Debate Over What the Ultrarich Owe Society",
+      "file": "10-story-09.mp3",
+      "duration": 10.35,
+      "text": "As the tech elite attain a new stratosphere of wealth the growing gap between haves and have-nots has touched off a national debate about what the ultrarich owe to society."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 42.73,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. Tuesday: Mostly sunny, with a high near forty-four. Southwest wind ten to fifteen miles per hour, with gusts as high as twenty-five miles per hour. Tuesday Night, partly cloudy, low around twenty-six. On Wednesday, mostly sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, partly sunny then a chance of light rain, high near forty-three. Thursday Night, a chance of rain and snow, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, partly cloudy, low around thirty-one. On Saturday, sunny, high near fifty-two. Saturday Night, a chance of light rain, low around thirty-six.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "52F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "36F",
+          "short": "Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
