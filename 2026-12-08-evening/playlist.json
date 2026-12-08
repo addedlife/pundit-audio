@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-08",
+  "date_display": "Tuesday, December 8, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 340.04,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.89,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-12-08.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Stocks Gain as Tesla Continues Slide",
+      "file": "02-story-01.mp3",
+      "duration": 35.76,
+      "text": "Tesla investors are not over the scrapped SpaceX merger. Shares in the electric-vehicle maker extended Monday's losses on Tuesday, wiping some two hundred billion dollars off Tesla's market cap as investors considered its future as a standalone company, the Journal reported. SpaceX, the bigger of Elon Musk's two companies, rose and recouped most of the ground it lost on Monday, December seventh, when filings showed the merger talks had been called off. Markets more broadly steadied, with all three major U S stock indexes trading slightly higher, while Nvidia remained in focus ahead of a Wednesday deadline to file its delayed quarterly report."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Britain to Ban Under-16s From Social Media",
+      "file": "03-story-02.mp3",
+      "duration": 33.43,
+      "text": "Children under sixteen in the United Kingdom will be banned from holding accounts on social media platforms including Instagram, Snapchat and TikTok starting in May, Britain's government said on Tuesday, the Associated Press reported. New regulations were to be laid out in Parliament on Tuesday, with lawmakers expected to debate and vote before they take effect on May twenty-sixth. Tech companies will have to implement age checks to ensure users are sixteen or older and close or pause accounts for younger users from the end of May. The government pledged additional measures in coming months, including overnight curfews."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Nigeria Creates State Police",
+      "file": "04-story-03.mp3",
+      "duration": 29.53,
+      "text": "Nigerian President Bola Tinubu signed into law on Tuesday a constitutional amendment to create state police in Africa's most populous country, ending decades of exclusive federal control over policing, Reuters reported. The amendment secured approval from twenty-eight of Nigeria's thirty-six state legislatures, surpassing the twenty-four required for constitutional change. The reform is intended to allow states to establish and oversee their own police services alongside federal policing structures."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Tropper Resigns From Knesset Over Eisenkot Government",
+      "file": "05-story-04.mp3",
+      "duration": 32.85,
+      "text": "Yahshar lawmaker Chili Tropper announced his resignation from the Kuh-nesset on Tuesday, relinquishing his seat rather than supporting a government headed by his longtime political partner, Gadi Ayzenkot, Matzahv reported. Tropper submitted his resignation to Kuh-nesset Speaker Matan Kahana at midday; a resignation takes effect after forty-eight hours, enabling his replacement to assume office ahead of Thursday's anticipated swearing-in. He cited the gap between his commitment to Ayzenkot and the commitments he made to the public. His seat will be filled by reserve Colonel Nir Hagbi."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Deal With Eisenkot Expected Overnight",
+      "file": "06-story-05.mp3",
+      "duration": 38.88,
+      "text": "A coalition agreement between Gadi Ayzenkot's Yahshar party and United Toerah Judaism was expected to be signed overnight or Wednesday, Channel thirteen reported on Tuesday evening, with the new government's swearing-in currently scheduled for Thursday, Matzahv reported. Negotiations had reached an advanced stage, with discussions focusing on safeguards demanded by United Toerah Judaism, including veto power over legislation that could affect the ha-ray-dee community. Under the emerging distribution, Yahahkov Asher would lead the Interior Ministry, Yitzchok Goldknopf would receive Housing, and Meir Pohroosh would head Yehrooshalayim Affairs and Jewish Tradition. As of Tuesday evening, the agreement remained unsigned."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Region",
+      "title": "Hochul Open to Talking on Mamdani Tax Plan",
+      "file": "07-story-06.mp3",
+      "duration": 34.32,
+      "text": "Governor Kathy Hochul said on Tuesday she was open to discussing Mayor Zohran Mamdani's eight billion dollars plan to hike taxes on wealthy New Yorkers, even as she said her own proposal was all that was needed to fund universal childcare, the New York Post reported. Her comments came hours before Mamdani was expected to pitch the plan at a Brooklyn rally. It calls for a two percentage-point tax increase on New Yorkers earning one million dollars to two point five million dollars and three points for those making more, plus higher business taxes. Hochul estimated her own plan would generate about three billion dollars."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Three Charged With Diverting Nvidia Technology to China",
+      "file": "08-story-07.mp3",
+      "duration": 23.94,
+      "text": "The U S Justice Department said on Tuesday it had charged three people with conspiring to divert computer servers with Nvidia technology to China, in violation of U S export control laws, Reuters reported. The department alleges a Chinese businessman worked with Singapore's Megaspeed to divert Nvidia technology to China. The charges came as Nvidia faced a Wednesday deadline to file its delayed quarterly report."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "States Urge Delay in Anthropic Index Entry",
+      "file": "09-story-08.mp3",
+      "duration": 38.02,
+      "text": "Financial leaders from five U S states urged major stock index providers to delay plans to include A I lab Anthropic this month, citing the risk of volatile trading after SpaceX was fast-tracked into indexes following its summer I P O, Reuters reported on Tuesday. Letters sent on Monday to Nasdaq and FTSE Russell asked them to pause and review fast-entry rules. FTSE Russell plans to add Anthropic after the close on December eleventh, and Nasdaq plans to add it to the Nasdaq-one hundred before markets open December twenty-first. Anthropic raised eighty-one point three billion dollars in its November nineteenth I P O, valuing it at one point five trillion dollars."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Global Debt Hits Record $372 Trillion",
+      "file": "10-story-09.mp3",
+      "duration": 24.37,
+      "text": "Elsewhere, Global debt rose by more than six trillion dollars in the third quarter to a record three hundred seventy-two trillion dollars, data from a banking trade group showed on Tuesday, as governments and A I-related companies competed for capital while interest rates remained structurally higher, Reuters reported. Debt rose more than sixteen trillion dollars through September, led by borrowing in China and the United States, according to the Institute of International Finance."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 41.42,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Sunny, with a high near forty-six. Southwest wind around ten miles per hour. Tonight: Mostly clear, with a low around twenty-seven. Southwest wind zero to ten miles per hour. On Wednesday, mostly sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, a slight chance of light snow then a chance of light rain, high near forty-two. Thursday Night, a chance of light rain, low around thirty-one. On Friday, mostly sunny, high near forty-one. Friday Night, mostly clear, low around twenty-eight. On Saturday, sunny, high near fifty-three. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-seven.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "46F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "27F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "42F",
+          "short": "Slight Chance Light Snow then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "41F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "28F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "53F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "38F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "47F",
+          "short": "Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
