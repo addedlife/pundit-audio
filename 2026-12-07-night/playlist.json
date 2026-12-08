@@ -1,0 +1,160 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 395.3,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.9,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+      "file": "02-story-01.mp3",
+      "duration": 72.55,
+      "text": "The U S Defense Department has drafted plans to remove the Canadian Armed Forces from some U S-led military exercises and war games, according to internal communications reviewed by The New York Times. The communications, which have not been fully reported before, detail significant disruption in relations between the American and Canadian militaries, which have worked in close cooperation for decades and jointly operate air defense over the two nations and the Arctic. One email, sent on Thursday, December third, by Colonel Alexandra Weiskopf, the director of Pentagon press operations, said, “Select COCOMs will eliminate Canadian participation in U S-hosted exercises [the specifics is classified.]” Reached for comment, Weiskopf said she would not “comment on leaked E-Mails or classified guidance.” The documents did not say which exercises were affected, but noted the changes would not affect the two nations’ NATO joint operations or NORAD, the joint aerospace command they share. The Times previously reported about a memo issued by Defense Secretary Pete Hegseth on November thirteenth that prohibited U S military personnel from taking part in social activities, conferences and events organized by Canadian counterparts; the new communications are partly based on that memo and elaborate on it."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Australia Sues China-Linked Investors in Rare-Earths Miner Northern Minerals",
+      "file": "03-story-02.mp3",
+      "duration": 57.36,
+      "text": "Australia is suing some China-linked investors in Northern Minerals for failing to follow government orders to sell part or all of their stakes. In May, Australian Treasurer Jim Chalmers said he had issued orders for six shareholders to divest certain interests in Northern Minerals, which is developing a project in remote Western Australia to mine heavy rare earths used in high-performance permanent magnets for electric vehicles, robotics and military hardware. On Tuesday, Chalmers said he has taken action in the country’s federal court against four investors for not complying with those orders. “I issued the disposal orders to address the risks to national security posed by the acquisitions of shares in Northern Minerals, which is an important Australian critical minerals company,” Chalmers said. He named the investors being sued as Real International Resources, Hong Kong Ying Tak and Qogir Trading & Service — the three largest shareholders in Northern Minerals, according to Iress data — as well as Chuanyou Cong. Shares were five point three percent lower by midday in Sydney."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Israel",
+      "title": "Nadler Walks Back Genocide Charge Against Israel",
+      "file": "04-story-03.mp3",
+      "duration": 43.8,
+      "text": "Retiring Representative Jerry Nadler said Monday night that he does not believe Israel has committed genocide in Gaza — walking back comments he made to City & State in an interview two weeks ago. “I want to clarify my comments on Israel’s actions in Gaza, but my position has not changed,” he said in a statement to City & State. “I strongly condemn the vicious war crimes and crimes against humanity committed by Israel in Gaza. I know that many have labeled these crimes genocide. I, however, have chosen not to use this term.” The statement from Nadler, the longest-serving Jewish member of the House and co-chair of the Jewish Congressional Caucus, came less than a day after City & State published an interview, conducted November twenty-third, in which he said: “I really do think that the actions they’ve taken in Gaza meets the definition of genocide.”"
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Region",
+      "title": "Trump Says 13-Year-Old Charged in Subway Killing of Chef Will Serve “Very Little Time,” Demands Retribution",
+      "file": "05-story-04.mp3",
+      "duration": 39.74,
+      "text": "President Trump fumed Monday that the teenage “animal” charged with murder in the subway beating death of Chinese chef Jie Cai “Jacky” Liang will serve “very little time” behind bars. “I think it’s really terrible that because he’s young, that he’s going to spend very little time in jail. It’s ridiculous,” Trump said of thirteen year-old Christopher Rodriguez, who is accused of delivering the decisive blow in the November twenty-fifth attack on Liang. “He was violent, vicious, and the way he jumped right on the throat … there has to be retribution for that,” the president said on the red carpet at the Kennedy Center Honors. Under state law, the case against Rodriguez will remain in Family Court, where he will face up to eighteen months in a juvenile facility if convicted of murder."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Tech",
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "file": "06-story-05.mp3",
+      "duration": 42.0,
+      "text": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements for its data-center projects, as the companies face a backlash over the A.I. computing sites, The New York Times reported Monday. Meta said local officials should be able to openly share this information and answer questions from the people they represent, and that it had taken steps over the past several weeks to terminate active NDAs with state and local governments across its data-center sites. The move follows an investigation opened in September by Representative Jamie Raskin into Meta, Amazon, Google and Oracle over their use of NDAs, and Raskin’s letters Monday to Elon Musk’s SpaceX and the data-center developer QTS."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Other Notable",
+      "title": "Australia Arrests Sydney Man Accused of Compiling Spy Dossiers for China",
+      "file": "07-story-06.mp3",
+      "duration": 47.76,
+      "text": "Elsewhere, an Australian man was arrested Tuesday over allegations that he collected information for China’s Ministry of State Security, Australia’s federal police agency said. The forty year-old man apprehended in Sydney will be charged with one count of intentional foreign interference and another of knowingly supporting a foreign intelligence agency, Australian Federal Police said; the offenses carry maximum penalties of twenty and fifteen years in prison. “It is also alleged that the man compiled and provided dossiers using open-source information on pro-Hong Kong democracy activists, senior religious leaders, Australian high office holders and other government officials,” police said, adding there was “no information to suggest any threat to those individuals.” Police began investigating in August twenty twenty-five following an earlier investigation by Australia’s intelligence agency ASIO."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "China’s November Exports Soar 30.2% as Trade Surplus Nears Record",
+      "file": "08-story-07.mp3",
+      "duration": 41.71,
+      "text": "China’s trade surplus edged closer to last year’s record high, as official data released Tuesday showed November exports soared thirty point two percent from a year earlier. The exports data released by the customs agency was slightly lower than what analysts expected, but growth in November remained robust even as it softened from October’s thirty-five point two percent year-on-year surge; imports increased forty-one point eight percent year-on-year. The world’s second biggest economy is on track to surpass last year’s record trade surplus of nearly one point two trillion dollars. From January to November, the country had already accrued a trade surplus of roughly one point one six trillion dollars, and the trade surplus for November was one hundred seventeen point five billion dollars."
+    },
+    {
+      "num": 9,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "09-weather.mp3",
+      "duration": 42.79,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. Tuesday: Mostly sunny, with a high near forty-four. Southwest wind ten to fifteen miles per hour, with gusts as high as twenty-five miles per hour. Tuesday Night, partly cloudy, low around twenty-six. On Wednesday, mostly sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, partly sunny then a chance of light rain, high near forty-three. Thursday Night, a chance of rain and snow, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, partly cloudy, low around thirty-one. On Saturday, sunny, high near fifty-two. Saturday Night, a chance of light rain, low around thirty-six.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "52F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "36F",
+          "short": "Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
