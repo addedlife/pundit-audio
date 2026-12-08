@@ -1,0 +1,187 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-07",
+  "date_display": "Monday, December 7, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 484.44,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.99,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-12-07.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Stocks Close Sharply Lower as Tesla and Nvidia Drag the Market Down",
+      "file": "02-story-01.mp3",
+      "duration": 56.02,
+      "text": "Stocks closed sharply lower Monday as Tesla and Nvidia dragged the market down. The S and P five hundred fell seventy-four.fifty-three points, or one point zero two percent, to seven,two hundred twenty-two.fifty-four, the Dow Jones Industrial Average dropped three hundred forty.eighteen points, or zero point six seven percent, to fifty,four hundred twenty.sixty-one, and the Nasdaq composite sank three hundred sixty.seventy-four points, or one point four nine percent, to twenty-three,eight hundred twenty-six.four. Tesla tumbled ten point four percent to three hundred sixty-eight point one two dollars after ending its merger talks with SpaceX, and Nvidia fell five point seven percent to one hundred thirty point eight seven dollars after delaying its quarterly filing, marking the first back-to-back losses of that size since A I stocks steadied two weeks ago. The Federal Reserve's final two-day meeting of the year begins Tuesday, with investors expecting a quarter-point rate increase, and the November consumer price index is due Thursday."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "New York Times Buys Letterboxd for $330 Million",
+      "file": "03-story-02.mp3",
+      "duration": 30.61,
+      "text": "The New York Times agreed Monday to buy Letterboxd for three hundred thirty million dollars in cash, adding the film site's thirty-five million monthly users in the Times' largest acquisition since The Athletic in twenty twenty-two, with the deal expected to close early next year. Letterboxd will remain free and stay based in New Zealand under its current leadership, and it is already profitable. The Times' board also approved a five hundred million dollars share-repurchase authorization, bringing total repurchase capacity to about six hundred forty million dollars."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Trump Threatens Troop Withdrawals and End to Foreign Aid if Democrats Force Shutdown",
+      "file": "04-story-03.mp3",
+      "duration": 53.97,
+      "text": "President Donald Trump warned Monday that a Democratic-forced shutdown would bring troop withdrawals and an end to foreign aid. Writing on Truth Social, he said he would \"move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World\" and that the United States \"would not be in a position to give any further Foreign Aid, including to Ukraine.\" The post did not say where the troops would go, and under Pentagon shutdown guidance active-duty personnel stay at their posts and work unpaid. The standoff centers on Democrats — who won both chambers in November and take control January third — wanting any stopgap to cut off funding for offensive operations against Iran, now in its ninth month, while House Majority Leader Scalise opposes tying the president's hands. The Senate's first procedural vote, on proceeding to H.R. 2913, was scheduled for five thirty in the afternoon Monday, and funding expires Friday at eleven fifty-nine at night"
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Delays Vote to Thursday as Draft Deal With UTJ Nears",
+      "file": "05-story-04.mp3",
+      "duration": 73.87,
+      "text": "Gadi Ayzenkot's confidence vote was not expected before Thursday as his bloc negotiated a draft deal with United Toerah Judaism. Ynet reported the bloc is aiming for a Thursday swearing-in, and Channel thirteen reported Monday evening that the emerging draft includes annual recruitment targets and a mechanism that could terminate draft exemptions if enlistment falls substantially short. U T J officials said Monday afternoon that a deal could come by week's end, but attorney Yitzhak Miron's legal opinion, delivered to the Pohroosh-Stark faction, warned the framework would not survive High Court scrutiny and recommended staying outside the government. A leaked U T J document sought sweeping approval rights over Shabbat transport, the Western Wall and other religion-and-state issues, which U T J said was an internal draft not yet presented to Yahshar, while Degel called it outdated. Inside Ayzenkot's bloc, Chili Tropper is expected to resign from the Kuh-nesset Tuesday — his seat would go to retired Colonel Nir Hajbi, fifty-two, a Kibbutz Kissufim resident whose son Yehonatan was murdered on October seventh at Yakhini — and Elisaf Peretz is threatening to oppose unless Ayzenkot commits to fresh elections after taking office. Without U T J, the bloc has at most forty-seven seats and would depend on outside support from Ra'am or the Joint List."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Told Trump and Netanyahu He Would Back a Joint Strike on Iran",
+      "file": "06-story-05.mp3",
+      "duration": 42.34,
+      "text": "Yahshar said Monday that Ayzenkot told President Trump and Prime Minister Netanyahu he would back a joint U S-Israel strike on Iran. The Jerusalem Post reported that Yahshar made the disclosure in rebuttal of caretaker Defense Minister Israel Katz's accusation that Ayzenkot rushed to announce a government to block such a strike, which Yahshar called an \"outright lie.\" In a November thirtieth call, Trump asked whether Ayzenkot's cooperation on Iran would be as strong as Netanyahu's, saying, \"Bibi is tough, and I hear that maybe you're tougher.\" Ayzenkot told Trump that Iran's chemical-weapons threat is not immediate but emerging, and that enriched uranium is the more pressing issue; Secretary of State Marco Rubio also took part in the call. Leekood responded Monday evening by attacking Ayzenkot."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Shalev: 'We're Not Going to Draft the Chareidim'",
+      "file": "07-story-06.mp3",
+      "duration": 32.11,
+      "text": "M K Yonatan Shalev privately conceded that the new government would not draft ha-ray-dee men. Channel thirteen reported the remarks on its Sunday evening newscast, quoting Shalev as saying, \"I'm going to be a joke. We're not going to draft the ha-ray-deem. I'd rather leave the Kuh-nesset.\" Shalev was one of six lawmakers who broke from Naftali Bennett's faction to join Ayzenkot's coalition, and he demanded a deputy minister post in the Prime Minister's Office to justify the move to voters. His office said the appointment represents the younger generation and combat soldiers."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Region",
+      "title": "New Jersey Seeks Delay of Medicaid Work Rules; 300,000 Could Lose Coverage",
+      "file": "08-story-07.mp3",
+      "duration": 35.82,
+      "text": "New Jersey asked the federal government Monday to delay new Medicaid work requirements until July first, and said NJ FamilyCare members would keep coverage until then under a federal grace period, with the state estimating more than three hundred thousand residents could lose coverage. The requirements are still scheduled to begin January first, but the grace period means members cannot be denied or lose coverage for not meeting them before July first. The rules generally apply to adults aged nineteen to sixty-four, and can be met by earning at least five hundred eighty dollars a month, attending school half-time, or working, volunteering or training at least eighty hours a month."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Anthropic Falls About 8% After Amodei Backs a Global AI Pause — If China Joins",
+      "file": "09-story-08.mp3",
+      "duration": 43.56,
+      "text": "Anthropic shares fell about eight percent Monday after chief executive Dario Amodei backed a global A I pause — if China joins. Anthropic closed down eight point one nine percent at one hundred fifteen point six eight dollars after Amodei posted on X that Anthropic and the United States should not pause A I development unilaterally, \"but if there was a truly global, verifiable pause that included China, then yes, we should do it.\" Amodei put the odds of such a deal at \"very low,\" and said the realistic path is a global slowdown through regulation, export controls and crackdowns on distillation. The stock had rallied for seven straight days and more than fifty percent from its post-I P O bottom, and its first major share unlock comes December fifteenth, when about three hundred million insider shares become eligible for sale."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Supreme Court Declines GEO Group Immigrant-Detention Wage Case",
+      "file": "10-story-09.mp3",
+      "duration": 29.05,
+      "text": "Elsewhere, the Supreme Court declined Monday to review whether Washington state can require private detention contractors to pay detainees more than one dollars a day, leaving in place a ninth Circuit ruling for the state in its twenty seventeen suit against GEO Group over one dollars -a-day pay for night shifts. Washington sued GEO Group in twenty seventeen after complaints that detainees were paid one dollars a day for work programs, including night shifts. The Trump administration had urged the Court to take the case."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Other Notable",
+      "title": "Hunger Games Tops Box Office Again, Crosses $500 Million",
+      "file": "11-story-10.mp3",
+      "duration": 39.38,
+      "text": "Ticket receipts moved 'The Hunger Games: Sunrise on the Reaping' to the top of the weekend domestic box office, ahead of 'Focker In-Law' in second place. It was the film's third straight weekend at number one, with twenty-one point eight million dollars, bringing it to two hundred sixty-seven point eight million dollars domestically and two hundred thirty-four point five million dollars internationally, or five hundred two point three million dollars worldwide. 'Focker In-Law' finished second with nine point one million dollars, for fifty-four point two million dollars domestically against a reported ninety million dollars budget, while 'Violent Night two' opened third with seven point five million dollars. Overall box office was down nearly fifty percent from last weekend."
+    },
+    {
+      "num": 12,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "12-weather.mp3",
+      "duration": 40.09,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Sunny, with a high near forty. West wind around five miles per hour. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. On Tuesday, mostly sunny, high near forty-four. Tuesday Night, partly cloudy, low around twenty-six. On Wednesday, mostly sunny, high near forty-four. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, partly sunny then a chance of light rain, high near forty-three. Thursday Night, a chance of rain and snow, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, partly cloudy, low around thirty-one. On Saturday, sunny, high near fifty-two.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "40F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "52F",
+          "short": "Sunny"
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "13-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
