@@ -1,0 +1,151 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-08",
+  "date_display": "Tuesday, December 8, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 322.39,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.75,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-08.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Woolworths Shuts Online Shopping After Second Cyber Incident",
+      "file": "02-story-01.mp3",
+      "duration": 56.18,
+      "text": "Woolworths has halted online shopping across Australia and New Zealand, and suspended its rewards program, as it investigates a “further cybersecurity incident”. On Friday, Woolworths Group announced its database of fourteen million customers had been breached by cybercriminals, with the ABC since revealing some of that information is now for sale on the dark web. The stolen data includes full names, dates of birth, home addresses, emails, phone numbers and card numbers for the supermarket chain’s Everyday Rewards loyalty program, but credit card information, bank details and passwords were not affected. Today, Woolworths notified the ASX it was investigating further possible breaches, and had deemed it necessary to temporarily shut down its online shopping service. “At this time, we have taken the necessary but difficult decision to shut down our online shopping and Everyday Rewards services for Woolworths Supermarkets in Australia and New Zealand, BIG W and Milkrun,” the company said in an ASX announcement."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Pakistani Air Strike Kills Three Afghan Soldiers in Nimroz, Official Says",
+      "file": "03-story-02.mp3",
+      "duration": 34.37,
+      "text": "Three Afghan soldiers have been killed in a Pakistani air attack on an intelligence service building in Nimroz province in southwestern Afghanistan, an Afghan government official has told Al Jazeera. The attack, carried out by Pakistani fighter jets early on Tuesday, left four other soldiers wounded, the official said. There was no immediate comment from the Pakistani government. The strike adds to fresh border tensions between Afghanistan and Pakistan, whose relations have remained strained since deadly clashes in February and periodic cross-border air raids, including strikes in northeastern Afghanistan in September."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Chareidi World",
+      "title": "Fire at Yeshivat Be’er Yehuda in Jerusalem: 30 Rescued From Smoke, 21 Hospitalized",
+      "file": "04-story-03.mp3",
+      "duration": 65.4,
+      "text": "An active fire broke out before dawn Tuesday on the upper floors of Yeshivat Be’er Yehuda, on Chacham Ezra Attiya Street in the Har Hotzvim area of Jerusalem. Fire and rescue crews and United Hatzalah and Magen David Adom medical teams were called to the scene and immediately began rescue, firefighting and treatment. According to the Jerusalem District fire department, about two hundred people were in the yesheeva, which was at full occupancy. About one hundred fifty got out on their own when they saw the smoke, while firefighters rescued thirty students who were trapped on the building’s floors. United Hatzalah treated about thirty people, all in light condition from smoke inhalation, at the scene, and twenty-one of the rescued, ages fifteen to twenty, were taken by ambulance to Hadassah Ein Kerem, Hadassah Mount Scopus and Shaare Zedek. The report of the fire reached the Jerusalem District fire department’s one hundred two dispatch center at about three thirty-five in the morning Tuesday (about eight thirty-five in the evening Eastern Time Monday). “This was a complex incident late at night in a densely populated building,” said Deputy Commander Baruch Levi, the incident commander. A special Jerusalem District investigation team is examining the cause of the fire."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Chareidi World",
+      "title": "Senior Chareidi Source: Coalition Deal With Eisenkot Could Be Signed Within 48 Hours",
+      "file": "05-story-04.mp3",
+      "duration": 66.58,
+      "text": "A senior ha-ray-dee source involved in the coalition negotiations told Keekar Hashabbat that the gaps with Gadi Ayzenkot are narrowing, and that if there are no unexpected turns, the sides could sign a formal agreement within forty-eight hours. The final decision, the source stressed, will be made by the gedolei Yissroel. The source described a late-night meeting at the home of the rosh yesheeva Rahv Duv Lando, where he met the rosh yesheeva Rahv Moshe Hillel Hirsch for about forty minutes. While Rahv Moshe Hillel Hirsch expressed concern about legal aspects of the proposed framework, Rahv Lando saw an opportunity to settle the status of yesheeva students for good: “There is an opportunity here to save the Toerah world. We must try, there is nothing to lose. They are giving what others did not give; the justice system will stop pursuing us,” Rahv Lando said. The same morning, Yahted Ne’eman, the Degel Ha Toerah newspaper, published a sharp editorial: “We are not right and not left, we are the Toerah bloc… The ha-ray-deem did not breach any alliance, for one simple reason: there never was an alliance.” United Toerah Judaism chairman M K Yahahkov Asher has said his faction will vote against any attempt to form a minority government without a signed agreement."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Other Notable",
+      "title": "Reserve Bank of Australia Holds Rates Steady but Remains Vigilant on Inflation",
+      "file": "06-story-05.mp3",
+      "duration": 19.44,
+      "text": "Elsewhere, SYDNEY—The Reserve Bank of Australia left interest rates steady Tuesday as policy makers took time to assess the impact of five rate increases since February. The central bank’s nine-member board voted unanimously to leave the official cash rate at an eighteen year high of four point eight five percent, as economists had widely expected."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Other Notable",
+      "title": "Japan Economy Shrank More Than Initially Thought in Third Quarter",
+      "file": "07-story-06.mp3",
+      "duration": 30.19,
+      "text": "TOKYO—Japan’s economy contracted more than first estimated as exports weakened and inflation squeezed spending in the third quarter, but that won’t be enough to derail an interest-rate hike next week. Revised data on Tuesday showed that real gross domestic product shrank by an annualized zero point eight percent in the July-September period. That’s a step down from the zero point one percent decline registered in the initial reading and a steeper reversal from the two point two percent growth marked in the second quarter."
+    },
+    {
+      "num": 8,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "08-weather.mp3",
+      "duration": 42.79,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Mostly clear, with a low around twenty-six. Southwest wind around five miles per hour. Tuesday: Mostly sunny, with a high near forty-four. Southwest wind ten to fifteen miles per hour, with gusts as high as twenty-five miles per hour. Tuesday Night, partly cloudy, low around twenty-six. On Wednesday, mostly sunny, high near forty-five. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, partly sunny then a chance of light rain, high near forty-three. Thursday Night, a chance of rain and snow, low around thirty-one. On Friday, partly sunny, high near forty-four. Friday Night, partly cloudy, low around thirty-one. On Saturday, sunny, high near fifty-two. Saturday Night, a chance of light rain, low around thirty-six.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "26F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "26F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Partly Sunny then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "31F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "31F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "52F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "36F",
+          "short": "Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "09-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
