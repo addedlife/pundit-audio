@@ -281,6 +281,13 @@
    "front": "2026-12-07-afternoon/front.html"
   },
   {
+   "slug": "2026-12-07-evening-pilot",
+   "date": "2026-12-07",
+   "mode": "evening-pilot",
+   "label": "Evening Pilot",
+   "front": "2026-12-07-evening-pilot/front.html"
+  },
+  {
    "slug": "2026-12-07-late",
    "date": "2026-12-07",
    "mode": "late",
@@ -293,6 +300,20 @@
    "mode": "morning-pilot",
    "label": "Morning Pilot",
    "front": "2026-12-07-morning-pilot/front.html"
+  },
+  {
+   "slug": "2026-12-07-night-pilot",
+   "date": "2026-12-07",
+   "mode": "night-pilot",
+   "label": "Night Pilot",
+   "front": "2026-12-07-night-pilot/front.html"
+  },
+  {
+   "slug": "2026-12-08-late",
+   "date": "2026-12-08",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-08-late/front.html"
   }
  ]
 }
