@@ -1,0 +1,160 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-09",
+  "date_display": "Wednesday, December 9, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 322.79,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.59,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-12-09.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Chinese Executive Charged in Nvidia Chip Case; Megaspeed Says It Never Authorized Him",
+      "file": "02-story-01.mp3",
+      "duration": 42.5,
+      "text": "U S prosecutors charged a Chinese tech executive with a scheme to help the company where Alice Huang once worked divert servers containing Nvidia’s artificial-intelligence chips to China in violation of U S export-control laws. On Wednesday Megaspeed International said Shuwei “Sam” Shao is not and has never been an employee and that it never authorized him to act on its behalf, adding that it is conducting an internal investigation and will cooperate with the U S government, NBC News reported. The Justice Department’s superseding indictment, unsealed Tuesday, alleges Shao worked with Megaspeed to finance server purchases and coordinate shipments to China; Shao is a fugitive, CBS News reported."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Nvidia Files Delayed Quarterly Report, Citing Control Weaknesses",
+      "file": "03-story-02.mp3",
+      "duration": 43.58,
+      "text": "Nvidia filed its delayed quarterly report with the SEC on Wednesday, meeting the extended deadline, and said material weaknesses in its financial-reporting controls did not result in a misstatement of previously issued financials, Reuters reported. The company warned the weaknesses could lead to a material misstatement in future reports that would not be prevented or detected in time, said it is reviewing some Taiwan deliveries of controlled products involving one customer, and said fines and penalties are “reasonably possible and could be material.” Shares have fallen more than four percent since it delayed the filing on December fourth, per Reuters. CNBC noted the filing repeated the board investigation into Jensen Huang’s relationship with a former Megaspeed executive."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Education Department Ends ABA’s Role as Law-School Accreditor",
+      "file": "04-story-03.mp3",
+      "duration": 37.58,
+      "text": "The U S Department of Education on Wednesday ended the American Bar Association’s seventy-four year run as the federally recognized accreditor of U S law schools, finding its accreditation division was not sufficiently independent, Reuters reported. Under Secretary Nicholas Kent said the status was “terminated, effective immediately.” Law schools can still be ABA-accredited, but some will have to seek other accreditors for students to qualify for federal aid. The ABA may appeal to Education Secretary Linda McMahon. The department cited at least twenty-six compliance failures, including delayed removal of DEI requirements the ABA repealed in September."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Signs UTJ Deal; Confidence Vote Set for Thursday, 5:30 P.M.",
+      "file": "05-story-04.mp3",
+      "duration": 42.1,
+      "text": "Gah-dee Ayzenkot’s Yahshar party said Wednesday it signed a coalition agreement with United Toe-ruh Judaism, lifting his bloc to fifty-four seats, and submitted all coalition deals to the Kuh-nesset at four twelve in the afternoon, The Times of Israel and the Jerusalem Post reported. The Kuh-nesset vote to swear in the government, first set for two o'clock in the afternoon, was pushed to Thursday at five thirty in the afternoon. Ayzenkot needs a simple majority, with Rah-ahm and the Joint List expected to abstain; U T J M Ks May-ir Pohroosh and El-yah-kim Stark did not sign and may vote against. The deal includes a state commission of inquiry into October seventh within fourteen days and a Basic Law on military service within ninety days, Ha-ah-retz reported via BBC."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Signs Under Gedolim’s Direction; Porush and Stark Withhold Signatures",
+      "file": "06-story-05.mp3",
+      "duration": 43.37,
+      "text": "United Toe-ruh Judaism announced Wednesday afternoon it signed with Yahshar “under the direction of maranan verabbanan geh-doh-lay Yissroel,” with chairman Yah-kuv Asher signing; Uh-goo-dus yis-royl M Ks May-ir Pohroosh and El-yah-kim Stark did not, Matzahv reported. The agreement sets a timetable on the status of lomdei Toe-ruh, with a cabinet resolution within fifteen days of swearing-in, and gives Yahshar and U T J mutual veto over changes on Shah-biss, kash-rus, giyur and ha-ray-dee khee-nookh. Goldknopf is expected to return to the Housing Ministry and Asher to take Interior. Hebrew media report Pohroosh and Stark leaning toward voting against; the Uh-goo-dus yis-royl Council of Toe-ruh Sages had not yet formally ruled, JDN reported."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "NYT Sues SpaceXAI Over Grok, Seeks Destruction of Models Trained on Its Articles",
+      "file": "07-story-06.mp3",
+      "duration": 33.24,
+      "text": "The New York Times sued SpaceX’s A I unit, SpaceXSI, around midnight Monday, December eighth, alleging Grok was designed to copy breaking news in real time and reconstruct paywalled articles, Ars Technica reported. The complaint says Grok outputs recite Times content verbatim and helps users bypass paywalls; the Times seeks to bar training on its work, profits disgorged, and destruction of models trained on its articles. A Times spokesman called the use illegal and not fair use. SpaceX did not respond to Ars, and Musk had not commented on X as of its report."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "Greenland Seeks Permanent NATO Mission as U.S. Gives No Timeline for New Bases",
+      "file": "08-story-07.mp3",
+      "duration": 29.95,
+      "text": "Elsewhere, Greenland is working to bring a NATO mission to the island, Prime Minister Jens-Frederik Nielsen said Wednesday in Copenhagen, as Washington has yet to say when it will build two new bases allowed under the September twenty-second security deal, Reuters reported. Nielsen said a permanent presence under NATO’s Arctic Sentry would “suit Greenland’s plans perfectly,” that the U S had not said how large the bases would be or what they would be used for, and that he is open to NATO or Danish troops serving alongside Americans."
+    },
+    {
+      "num": 9,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "09-weather.mp3",
+      "duration": 42.1,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near forty-seven. South wind around five miles per hour. Tonight: Partly cloudy, with a low around twenty-eight. South wind around five miles per hour. On Thursday, partly sunny then a slight chance of rain showers, high near forty-five. Thursday Night, a chance of rain showers, low around thirty-three. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-seven. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-eight. On Monday, a chance of rain and snow, high near forty-three.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "47F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "45F",
+          "short": "Partly Sunny then Slight Chance Rain Showers"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "33F",
+          "short": "Chance Rain Showers"
+        },
+        {
+          "name": "Friday",
+          "temp": "43F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "37F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "28F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "43F",
+          "short": "Chance Rain And Snow"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 2.78,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
