@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-09",
+  "date_display": "Wednesday, December 9, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 262.93,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.84,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-09.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "House Poised to Vote to Avert Shutdown as Senate Takes Different Path",
+      "file": "02-story-01.mp3",
+      "duration": 23.44,
+      "text": "The House was poised to vote Wednesday on a spending bill extending government funding through March nineteenth, twenty twenty-seven, while the Senate pursued a broader package before Friday's midnight deadline, Reuters reported. The House bill would largely continue funding at current levels, with additional money for Navy shipbuilding and military cyber and A I programs. Senate negotiations hit a hurdle over Democratic demands to limit funding for the Iran war."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Sweden Releases Tanker Seized in May Over Suspected False Flag",
+      "file": "03-story-02.mp3",
+      "duration": 20.86,
+      "text": "Sweden released the tanker Jin Hui on Wednesday, seven months after boarding it in the Baltic Sea on May third over suspected false-flag sailing and sanctions listings, its coast guard said. The ship, banned from use in May, is now under the Cameroonian flag. The Swedish Transport Agency lifted the prohibition on December ninth after receiving confirmation the ship was correctly registered."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Reuters: Iran Oil Trader Off Death Row and Back in Business in London",
+      "file": "04-story-03.mp3",
+      "duration": 28.18,
+      "text": "A Reuters investigation published Wednesday found Iran-born businessman Mehdi Shams back handling petroleum products in London after his release from Tehran's Evin prison, a role he denied. Reuters reported Shams helped design part of Iran's oil sanctions-evasion trustee network, which sold more than two hundred twenty billion dollars of oil between twenty eighteen and twenty twenty-four. Shams said he was neither an architect of the system nor an intermediary for Iran's government."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Seals Coalition Deal With UTJ Ahead of Thursday Vote",
+      "file": "05-story-04.mp3",
+      "duration": 23.52,
+      "text": "Gadi Ayzenkot sealed a coalition deal Wednesday with United Toerah Judaism, moving closer to ousting Benjamin Netanyahu ahead of Thursday's Kuh-nesset confidence vote, his Yahshar party announced. The agreement brings U T J's seven seats to Ayzenkot's forty-seven seat bloc, for fifty-four of the Kuh-nesset's one hundred twenty seats. The Kuh-nesset session to swear in the new government was set for Thursday at two thirty in the afternoon"
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ: Signed on Instruction of the Great Torah Sages",
+      "file": "06-story-05.mp3",
+      "duration": 22.76,
+      "text": "United Toerah Judaism said Wednesday it signed on the instruction of the great Toerah sages, holding to yesheeva students' status, ha-ray-dee education independence and the religion-and-state status quo. The published agreement states the military draft law will be advanced within ninety days, with a committee set up explicitly to fast-track it. Yitzhak Goldknopf is expected to remain construction and housing minister."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "Poll: Americans Sour on Nvidia's Huang and on AI",
+      "file": "07-story-06.mp3",
+      "duration": 24.23,
+      "text": "A Reuters/Ipsos poll found forty-six percent of Americans viewed Jensen Huang unfavorably and fifty-two percent agreed artificial intelligence was bad for humanity, results released Wednesday. Only sixteen percent viewed the Nvidia chief executive favorably. The poll of four thousand one hundred thirty-six U S adults, conducted December second to seven, found just fifteen percent thought A I was having a positive impact on the U S economy."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "Economists Unanimous: ECB to Hike December 17",
+      "file": "08-story-07.mp3",
+      "duration": 27.54,
+      "text": "Elsewhere, All seventy-three economists in a Reuters poll expected the European Central Bank to raise its deposit rate to two point seven five percent on December seventeenth, with a slim majority expecting another hike next quarter. War-fueled inflation ran at three point seven percent in November, around double the bank's two percent target. Thirty-eight of the seventy-three economists saw another hike next quarter, most likely in March, to three point zero zero percent."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Malaria Deaths Rose to 634,000 in 2025, WHO Says",
+      "file": "09-story-08.mp3",
+      "duration": 22.08,
+      "text": "Malaria deaths rose to six hundred thirty-four thousand worldwide in twenty twenty-five, about six thousand more than in twenty twenty-four, the World Health Organization said Wednesday in its annual report. Cases reached two hundred eighty-seven million in twenty twenty-five, up nine million from twenty twenty-four. Funding for malaria control met only thirty-eight percent of the annual need, leaving a gap of almost six billion dollars."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Childhood Vaccine Panel to Hold First 2026 Meeting December 17",
+      "file": "10-story-09.mp3",
+      "duration": 19.41,
+      "text": "The U S Advisory Commission on Childhood Vaccines will meet December seventeenth for its first twenty twenty-six meeting, a Federal Register notice said Wednesday. The panel advises the health secretary on the National Vaccine Injury Compensation Program. The virtual meeting, open to the public, will discuss program updates and elect a chair and vice chair."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 43.44,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Sunny, with a high near forty-six. South wind five to ten miles per hour. Tonight: Partly cloudy, with a low around twenty-eight. South wind zero to five miles per hour. On Thursday, partly sunny then a slight chance of light rain, high near forty-five. Thursday Night, a chance of light rain then a slight chance of light snow, low around thirty-three. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty. On Saturday, mostly sunny, high near fifty-four. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of light rain then a chance of rain and snow, low around thirty. On Monday, a chance of rain and snow, high near forty-four.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "46F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "45F",
+          "short": "Partly Sunny then Slight Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "33F",
+          "short": "Chance Light Rain then Slight Chance Light Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "43F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "30F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "54F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "38F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Chance Light Rain then Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "44F",
+          "short": "Chance Rain And Snow"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
