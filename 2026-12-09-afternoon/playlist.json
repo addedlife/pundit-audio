@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-09",
+  "date_display": "Wednesday, December 9, 2026",
+  "slot": "afternoon",
+  "label": "Afternoon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 255.58,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Afternoon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.14,
+      "text": "This ... is SBR News. Your Afternoon Brief for 2026-12-09.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Fed Raises Rates a Quarter Point, Signals More in 2027",
+      "file": "02-story-01.mp3",
+      "duration": 28.35,
+      "text": "The Federal Reserve raised interest rates by a quarter of a percentage point on Wednesday to four point zero zero percent–four point two five percent, unanimously, and signaled borrowing costs will rise further in twenty twenty-seven, Reuters reported. New projections showed at least another half-point of hikes in twenty twenty-seven, with eight of eighteen officials seeing a third quarter-point increase. Chairman Kevin Warsh does not submit projections. U S indexes fell about one percent after the decision."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "House Votes 344–74 to Avert Shutdown; Senate Postpones",
+      "file": "03-story-02.mp3",
+      "duration": 21.99,
+      "text": "The House voted three hundred forty-four–seventy-four on Wednesday to extend government funding through March nineteenth, twenty twenty-seven, while the Senate postponed its own vote a second time, Reuters reported. Senate Republicans lacked the votes for a broader package that could also limit funding for the Iran war. The different approaches raised questions about keeping the government running past Friday's midnight deadline."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Justices Skeptical of Challenge to Third-Country Deportations",
+      "file": "04-story-03.mp3",
+      "duration": 22.99,
+      "text": "Conservative Supreme Court justices signaled skepticism on Wednesday toward a challenge to rapidly deporting migrants to countries where they have no ties, Reuters reported. The court heard the administration's appeal of a ruling that the policy was unlawful without a chance to show possible harms. More than twenty-nine thousand migrants have been transferred to thirty-one other countries under the policy. A ruling is expected by the end of June."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Knesset Repeals Judicial Selection Law, 65–44",
+      "file": "05-story-04.mp3",
+      "duration": 22.09,
+      "text": "The Kuh-nesset voted sixty-five–forty-four on Wednesday to repeal a twenty twenty-five law that changed the makeup of the committee that selects Israel's judges, CNN reported. The repeal was the first major step by Gadi Ayzenkot's bloc to reverse the judicial overhaul, one day before Thursday's confidence vote that could oust Benjamin Netanyahu. Repealing the overhaul was a key campaign promise of the bloc."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Segal: UTJ Joined to Break Up the Right-Wing Bloc",
+      "file": "06-story-05.mp3",
+      "duration": 23.55,
+      "text": "Amit Segal argued on Wednesday that United Toerah Judaism joined the government Gadi Ayzenkot is forming chiefly to break up the right-wing bloc, not over the military draft law, JFeed reported. Segal attributed that goal to Rabbi Landau, writing that dismantling the bloc was the aim and the draft exemption framework only the result. He predicted the government's survival would depend on ha-ray-dee and Arab communities talking to each other."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "House Democrats Press Musk's SpaceXSI on Data-Center NDAs",
+      "file": "07-story-06.mp3",
+      "duration": 23.43,
+      "text": "The incoming chairman of the House Judiciary Committee pressed Elon Musk's A I venture SpaceXSI to detail by December twenty-first its use of nondisclosure agreements with local officials, Reuters reported Wednesday. Jamie Raskin also pressed data-center developer QTS, seeking project locations, costs, and projected electricity and water use. SpaceXSI and QTS did not immediately respond to requests for comment."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "Rubio Raps Zelenskiy for 'Ungrateful' Comment",
+      "file": "08-story-07.mp3",
+      "duration": 20.15,
+      "text": "Elsewhere, Secretary of State Marco Rubio chided Ukraine's Volodymyr Zelenskiy on Wednesday for saying President Trump did not want Ukraine to win the war against Russia, Reuters reported. Rubio called it an ungrateful statement and urged expressions of appreciation and gratitude toward the United States. Zelenskiy made the remark in a Politico interview on Tuesday."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Shell Seeks Buyer to Restart Idled Louisiana Refinery",
+      "file": "09-story-08.mp3",
+      "duration": 21.81,
+      "text": "Shell is looking to sell a majority stake in its idled Convent, Louisiana, refinery to a buyer that will restart the plant, people familiar with the matter said Wednesday, Reuters reported. The refinery processed about two hundred eleven thousand barrels per day before it was shut in twenty twenty. Restarting it could cost one billion dollars to one point five billion dollars, one source said, with final bids due in December."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Court Broadly Reads 1988 Video Privacy Law",
+      "file": "10-story-09.mp3",
+      "duration": 21.23,
+      "text": "The Supreme Court unanimously revived a proposed class action against Paramount on Wednesday, broadly reading the one thousand nine hundred eighty-eight Video Privacy Protection Act for the digital era, Reuters reported. Justice Neil Gorsuch wrote that Congress imposed no limitation on the term consumer in the statute. It was the first ruling issued in an argued case in the court's current term."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 42.22,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near forty-seven. South wind five to ten miles per hour. Tonight: Partly cloudy, with a low around twenty-eight. South wind around five miles per hour. On Thursday, partly sunny then a slight chance of rain showers, high near forty-five. Thursday Night, a chance of rain showers, low around thirty-three. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-seven. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-eight. On Monday, a chance of rain and snow, high near forty-three.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "47F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "45F",
+          "short": "Partly Sunny then Slight Chance Rain Showers"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "33F",
+          "short": "Chance Rain Showers"
+        },
+        {
+          "name": "Friday",
+          "temp": "43F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "37F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "28F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "43F",
+          "short": "Chance Rain And Snow"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
