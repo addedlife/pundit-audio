@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-09",
+  "date_display": "Wednesday, December 9, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 297.65,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.82,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-09.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump Aide Presses Fed Governors for Rate Cuts",
+      "file": "02-story-01.mp3",
+      "duration": 28.96,
+      "text": "President Donald Trump's assistant Natalie Harp sent an email to members of the Federal Reserve's Board of Governors conveying a message from the president urging the central bank to lower interest rates, CNBC reported on Tuesday, citing two people familiar with the email, Reuters reported. Reuters said it could not immediately verify the report. The outreach came ahead of the Federal Reserve's rate decision on Wednesday, when markets widely expected a quarter-point increase despite the president's pressure for cuts."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Samsung to Buy Modexus for $14.5 Billion",
+      "file": "03-story-02.mp3",
+      "duration": 29.05,
+      "text": "Samsung Electronics has agreed to buy U S thermal-management company Modexus Solutions in a deal valued at about fourteen point five billion dollars, Modexus said on Tuesday, Reuters reported. The all-cash deal represents a one hundred fifty-two percent premium to where shares in the heating, ventilation and air-conditioning company, formerly known as Modine Manufacturing, traded before news of a potential deal leaked on November thirteenth. Modexus's enterprise value is roughly fifteen billion dollars."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "South Korea Ruling Party Moves to Impeach Chief Justice",
+      "file": "04-story-03.mp3",
+      "duration": 33.87,
+      "text": "South Korea's ruling Democratic Party moved on Wednesday to impeach Supreme Court Chief Justice Cho Hee-dae, escalating a long-running feud over the judiciary's handling of cases linked to former President Yoon Suk Yeol's twenty twenty-four martial-law declaration, Reuters reported. The party and four allied minor parties jointly submitted the motion, only the second against a chief justice in the country's history. It must go to a secret vote between twenty-four and seventy-two hours after being reported to parliament; if it passes, Cho would be suspended while the Constitutional Court reviews the case."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Swearing-In Set for Thursday at 2 P.M.",
+      "file": "05-story-04.mp3",
+      "duration": 32.4,
+      "text": "Members of the Change Bloc were informed Tuesday evening that the swearing-in of a government headed by Gadi Ayzenkot has been scheduled for Thursday at two o'clock in the afternoon, Matzahv reported. Despite preparations for Thursday's Kuh-nesset session, United Toerah Judaism had yet to formally announce its entry into the government, and several Change Bloc lawmakers remained uncomfortable with a government dependent on Arab-party support. Prime Minister Binyomin Netanyahu said he would lead a vigorous opposition and join a demonstration outside the Kuh-nesset on Wednesday evening."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Yashar, UTJ in Late-Night Talks Aiming for Wednesday Deal",
+      "file": "06-story-05.mp3",
+      "duration": 24.84,
+      "text": "Yahshar and United Toerah Judaism held late-night coalition talks on Tuesday, aiming to sign a deal by Wednesday morning, The Jerusalem Post reported. The talks followed a day in which U T J demanded guarantees that Ayzenkot would honor his commitments to the ha-ray-dee parties, including a reported demand that a U T J minister co-chair the Ministerial Committee for Legislation with veto authority over government-sponsored legislation."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Region",
+      "title": "Mamdani Rallies Brooklyn Behind Tax-the-Rich Plan",
+      "file": "07-story-06.mp3",
+      "duration": 28.55,
+      "text": "Mayor Zohran Mamdani brought his tax-the-rich campaign to Brooklyn's Kings Theatre on Tuesday night, telling about two thousand supporters he was calling on Albany to compel those with the most to contribute more, the New York Post reported. The rally backed his plan, unveiled hours earlier, to raise an extra eight billion dollars a year by hiking taxes on New Yorkers earning one million dollars or more and on the city's most profitable companies. The increases need approval from the state Legislature and the governor."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Tesla Holiday Update Brings Grok to Older Cars",
+      "file": "08-story-07.mp3",
+      "duration": 21.42,
+      "text": "Tesla unveiled its twenty twenty-six Holiday Update on Tuesday, bringing Grok to older Model three and Model Y vehicles with Intel chips and letting drivers talk to each of their Grok Bots directly from the car, Electrek reported. Grok can also write and send text messages on the driver's behalf. Full Self-Driving v15 leads the release, which Tesla said would start rolling out shortly."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Megaport Says 20 Servers Accessed in Cyber Incident",
+      "file": "09-story-08.mp3",
+      "duration": 23.57,
+      "text": "Australia's Megaport said on Wednesday it had identified twenty physical servers accessed after a cybersecurity incident involving infrastructure within its cloud computing platform Latitude.sh, of which five were compromised, Reuters reported. Megaport shares recovered eleven point seven percent to Athirteen point five zero dollars in early trading, their biggest intraday percentage gain since September twenty-ninth."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Gulf Oil Exports Adapt to Hormuz Attacks, Goldman Says",
+      "file": "10-story-09.mp3",
+      "duration": 22.83,
+      "text": "Elsewhere, Gulf oil exports last month were at eighty-eight percent of their twenty twenty-five daily average, suggesting shipping companies were adapting to attacks in the Strait of Hormuz, Goldman Sachs said in a note on Tuesday, Reuters reported. Total oil exports from the Persian Gulf averaged twenty.four million barrels per day in November, and averaged twenty-five.two million barrels per day in the first week of December, the bank noted."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 44.71,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Patchy fog after two o'clock in the morning. Mostly clear, with a low around twenty-five. Southwest wind around zero miles per hour. Wednesday: Patchy fog before eight o'clock in the morning. Mostly sunny, with a high near forty-six. South wind zero to five miles per hour. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, mostly cloudy then a chance of light snow, high near forty-three. Thursday Night, a chance of light rain, low around thirty-two. On Friday, mostly sunny, high near forty-one. Friday Night, mostly clear, low around twenty-eight. On Saturday, sunny, high near fifty-three. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-seven. Sunday Night, rain and snow likely, low around twenty-nine.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "25F",
+          "short": "Patchy Fog"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "46F",
+          "short": "Patchy Fog then Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Mostly Cloudy then Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "32F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "41F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "28F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "53F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "38F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "47F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "29F",
+          "short": "Rain And Snow Likely"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
