@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-09",
+  "date_display": "Wednesday, December 9, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 258.71,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.97,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-09.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Houthi Strike Damages Riyadh's Kingdom Tower",
+      "file": "02-story-01.mp3",
+      "duration": 21.56,
+      "text": "A strike by Yemen's Houthis damaged the landmark Kingdom Tower in the Saudi capital Riyadh, injuring more than a dozen people. Reuters reported thirteen were wounded after a Houthi projectile slammed into the tower in the early hours of Wednesday. On Tuesday a Houthi drone hit a gas plant in Khamis Mushait, and the group then branded Kingdom Tower a legitimate target and urged evacuation."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "North Korea Fires Projectile Toward East Coast Sea",
+      "file": "03-story-02.mp3",
+      "duration": 13.92,
+      "text": "North Korea fired an unidentified projectile toward the sea off its east coast on Wednesday, South Korea's Defence Ministry said, Reuters reported. Seoul gave no further details in the report on the projectile's type or flight."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Russian Court Sentences U.S. Citizen to 10 Years and 6 Months",
+      "file": "04-story-03.mp3",
+      "duration": 16.26,
+      "text": "A Russian court on Wednesday sentenced U S citizen Henry Joseph Ramos to ten years and six months in prison for smuggling psychotropic substances, state news agency TASS reported, according to Reuters. Reuters carried the TASS report without further detail on the case."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Knesset Confidence Vote on Eisenkot Government Set for Thursday",
+      "file": "05-story-04.mp3",
+      "duration": 31.86,
+      "text": "Gadi Ayzenkot will bring his new government before the Kuh-nesset for a confidence vote on Thursday at two o'clock in the afternoon, pending approval from the committee that sets the agenda, Reuters reported on Wednesday. The vote could come down to a single member of parliament. His bloc numbers forty-seven of the Kuh-nesset's one hundred twenty members against forty-six commanded by Benjamin Netanyahu, with backing expected from Arab-led parties and potentially from United Toerah Judaism, with which Ayzenkot has been negotiating a coalition deal. A simple majority is needed."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ and Yashar End Overnight Talks Without Signing",
+      "file": "06-story-05.mp3",
+      "duration": 32.73,
+      "text": "Marathon negotiations between United Toerah Judaism and Gadi Ayzenkot's Yahshar party continued overnight at the Dan Accadia Hotel in Herzliya, with officials anticipating a signing Wednesday morning, Matzahv reported. M K Yitzchok Goldknopf said on departing the hotel overnight: We haven't signed yet. We'll sign when everything is finalized, adding that all the gedolei Yissroel agree to the proposed draft framework. Under the anticipated arrangement, M K Yahahkov Asher is expected to become interior minister and Goldknopf construction and housing minister."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "Microsoft's Brad Smith Calls for Laws to Restrain AI",
+      "file": "07-story-06.mp3",
+      "duration": 22.89,
+      "text": "Microsoft President Brad Smith said artificial intelligence is developing too fast and called on federal lawmakers to pass laws to restrain its development. Reuters reported Smith renewed on Tuesday his call for the U S government to require cloud providers to vet customers building A I applications and flag suspicious activity, a know-your-customer mandate he advocated at a company event in Washington."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "Japan Airlines Cancels More Than 110 Flights in System Trouble",
+      "file": "08-story-07.mp3",
+      "duration": 23.55,
+      "text": "Elsewhere, Japan Airlines said on Wednesday it cancelled more than one hundred ten flights due to system trouble, affecting nearly fifteen thousand customers, Reuters reported. All Nippon Airways cancelled two domestic flights and delayed thirty-one. Japan's transport ministry said both airlines had problems with the Amadeus-operated system; JAL said its passenger management system was back to normal by five o'clock in the afternoon. Japan time."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Nscale Drops $1.65 Billion Anyscale Acquisition",
+      "file": "09-story-08.mp3",
+      "duration": 23.78,
+      "text": "British cloud provider Nscale said on Wednesday it has dropped its planned one point six five billion dollars acquisition of A I software startup Anyscale, opting instead for a partnership to launch a joint service later this week, Reuters reported. Nscale had announced the purchase in July. Bloomberg News first reported the plan had been dropped, and also reported Nscale is closely managing expenses after pushing back its I P O until next year."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Vietnam Says U.S. Trade Talks Are Completed",
+      "file": "10-story-09.mp3",
+      "duration": 20.78,
+      "text": "Vietnam's prime minister said on Wednesday that talks on a trade deal with the United States have been completed and the two sides would announce the results soon, Reuters reported. Prime Minister Le Minh Hung told a business forum in Hanoi that Vietnam has concluded negotiations on a reciprocal, fair and balanced trade agreement. Reuters could not immediately verify what the deal will entail."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 43.78,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Patchy fog before eight o'clock in the morning. Mostly sunny, with a high near forty-six. South wind zero to five miles per hour. Tonight: Partly cloudy, with a low around twenty-seven. South wind zero to five miles per hour. On Thursday, mostly cloudy then a chance of light rain, high near forty-three. Thursday Night, a chance of light rain, low around thirty-two. On Friday, mostly sunny, high near forty-two. Friday Night, mostly clear, low around thirty. On Saturday, mostly sunny, high near fifty-four. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of light rain then a chance of rain and snow, low around thirty. On Monday, a chance of rain and snow, high near forty-four.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "46F",
+          "short": "Patchy Fog then Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "32F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "42F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "30F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "54F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "38F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Chance Light Rain then Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "44F",
+          "short": "Chance Rain And Snow"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
