@@ -335,6 +335,13 @@
    "mode": "evening",
    "label": "Evening",
    "front": "2026-12-08-evening/front.html"
+  },
+  {
+   "slug": "2026-12-08-night",
+   "date": "2026-12-08",
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-12-08-night/front.html"
   }
  ]
 }
