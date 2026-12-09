@@ -6,7 +6,7 @@
   "label": "Evening Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 559.63,
+  "total_duration": 591.53,
   "tracks": [
     {
       "num": 1,
@@ -84,54 +84,63 @@
     {
       "num": 9,
       "id": "story-08",
-      "section": "Other Notable",
-      "title": "Greenland Seeks Permanent NATO Mission as U.S. Gives No Timeline for New Bases",
+      "section": "Tech",
+      "title": "Apollo’s Rowan Warns AI Build-Out Is ‘Somewhat at Risk’ if Nvidia Steps Back",
       "file": "09-story-08.mp3",
-      "duration": 45.05,
-      "text": "Elsewhere, Greenland is working to bring a NATO mission to the island, Prime Minister Jens-Frederik Nielsen said Wednesday in Copenhagen, as Washington has yet to say when it will build two new bases allowed under the September twenty-second security deal, Reuters reported. Nielsen said a permanent presence under NATO’s Arctic Sentry would “suit Greenland’s plans perfectly,” that the U S had not said how large the bases would be or what they would be used for, and that he is open to NATO or Danish troops serving alongside Americans. The U S, Denmark and Greenland signed the security agreement on September twenty-second after months of Trump threats to take control of the island. Nielsen said the fear of annexation “is gone,” and that the Permanent Committee and Joint Committee held their first meetings since the deal this week."
+      "duration": 31.9,
+      "text": "Apollo Global Management CEO Marc Rowan said Wednesday the A I infrastructure ecosystem is “somewhat at risk” because Nvidia is dominant not only as a chip supplier but as a financier of A I startups and neoclouds, Reuters reported. If Nvidia withdrew, Rowan said, other chipmakers could eventually supply capacity, but the industry would lose a key source of financing. Nvidia’s five hundred billion dollars A I-infrastructure financing platform, launched with Apollo and five other firms, has not yet announced a deal, Reuters noted."
     },
     {
       "num": 10,
       "id": "story-09",
       "section": "Other Notable",
-      "title": "U.S. Plans On-Orbit Test of Space-Based Interceptors in 2027, Air Force Chief Says",
+      "title": "Greenland Seeks Permanent NATO Mission as U.S. Gives No Timeline for New Bases",
       "file": "10-story-09.mp3",
-      "duration": 34.68,
-      "text": "The U S plans to test space weapons on orbit in twenty twenty-seven, Air Force Secretary Troy Meink said Wednesday, Reuters reported. Meink said ground testing of key hardware, including rocket motors and guidance algorithms, is complete, that twelve companies remain in the competition, and that the flight test depends on funding. Congress has also required a successful flight test before full-scale production of orbital interceptors, SpaceNews reported. The tests are part of the Golden Dome missile-defense effort. Aerospace America reported that Meink tied the twenty twenty-seven schedule to funding being secured."
+      "duration": 45.05,
+      "text": "Elsewhere, Greenland is working to bring a NATO mission to the island, Prime Minister Jens-Frederik Nielsen said Wednesday in Copenhagen, as Washington has yet to say when it will build two new bases allowed under the September twenty-second security deal, Reuters reported. Nielsen said a permanent presence under NATO’s Arctic Sentry would “suit Greenland’s plans perfectly,” that the U S had not said how large the bases would be or what they would be used for, and that he is open to NATO or Danish troops serving alongside Americans. The U S, Denmark and Greenland signed the security agreement on September twenty-second after months of Trump threats to take control of the island. Nielsen said the fear of annexation “is gone,” and that the Permanent Committee and Joint Committee held their first meetings since the deal this week."
     },
     {
       "num": 11,
       "id": "story-10",
       "section": "Other Notable",
-      "title": "Ukraine, U.S. and Europe Agree Positions on Next Steps in Peace Talks",
+      "title": "U.S. Plans On-Orbit Test of Space-Based Interceptors in 2027, Air Force Chief Says",
       "file": "11-story-10.mp3",
-      "duration": 32.23,
-      "text": "Officials from Ukraine, the United States and Europe discussed how to advance talks toward a settlement of the war with Russia, the head of Ukraine’s delegation, Rustem Umerov, said Wednesday, Reuters reported. Umerov wrote on Telegram after a weekly virtual meeting that the parties “have agreed positions on the future of the talks process” and discussed progress drafting documents on the security guarantees Ukraine and its Western allies say are needed to prevent a repeat of Russian aggression. Work on those guarantees will continue, he said, and a post-war “Ukraine Prosperity Plan” was also discussed."
+      "duration": 34.68,
+      "text": "The U S plans to test space weapons on orbit in twenty twenty-seven, Air Force Secretary Troy Meink said Wednesday, Reuters reported. Meink said ground testing of key hardware, including rocket motors and guidance algorithms, is complete, that twelve companies remain in the competition, and that the flight test depends on funding. Congress has also required a successful flight test before full-scale production of orbital interceptors, SpaceNews reported. The tests are part of the Golden Dome missile-defense effort. Aerospace America reported that Meink tied the twenty twenty-seven schedule to funding being secured."
     },
     {
       "num": 12,
       "id": "story-11",
       "section": "Other Notable",
-      "title": "Japan Pushes Back on U.S. Demand to Fund Nuclear Reactors and Mineral Projects",
+      "title": "Ukraine, U.S. and Europe Agree Positions on Next Steps in Peace Talks",
       "file": "12-story-11.mp3",
-      "duration": 35.52,
-      "text": "Japan’s trade minister, Ryosei Akazawa, wrote to U S Commerce Secretary Howard Lutnick asking Washington to withdraw its request that Japan fund small modular reactors and critical-mineral projects, calling the demands “unreasonable,” the South China Morning Post reported Wednesday. Tokyo objects to a forty-five day deadline to put up the money, saying nuclear-accident liability remains unresolved and doubting the commercial viability of the proposed mineral projects, per reports citing the letters. The dispute is part of the row over Japan’s five hundred fifty billion dollars investment commitment to the United States."
+      "duration": 32.23,
+      "text": "Officials from Ukraine, the United States and Europe discussed how to advance talks toward a settlement of the war with Russia, the head of Ukraine’s delegation, Rustem Umerov, said Wednesday, Reuters reported. Umerov wrote on Telegram after a weekly virtual meeting that the parties “have agreed positions on the future of the talks process” and discussed progress drafting documents on the security guarantees Ukraine and its Western allies say are needed to prevent a repeat of Russian aggression. Work on those guarantees will continue, he said, and a post-war “Ukraine Prosperity Plan” was also discussed."
     },
     {
       "num": 13,
       "id": "story-12",
       "section": "Other Notable",
-      "title": "American Express to Pay $180 Million to Settle Merchant Class Actions",
+      "title": "Japan Pushes Back on U.S. Demand to Fund Nuclear Reactors and Mineral Projects",
       "file": "13-story-12.mp3",
+      "duration": 35.52,
+      "text": "Japan’s trade minister, Ryosei Akazawa, wrote to U S Commerce Secretary Howard Lutnick asking Washington to withdraw its request that Japan fund small modular reactors and critical-mineral projects, calling the demands “unreasonable,” the South China Morning Post reported Wednesday. Tokyo objects to a forty-five day deadline to put up the money, saying nuclear-accident liability remains unresolved and doubting the commercial viability of the proposed mineral projects, per reports citing the letters. The dispute is part of the row over Japan’s five hundred fifty billion dollars investment commitment to the United States."
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Other Notable",
+      "title": "American Express to Pay $180 Million to Settle Merchant Class Actions",
+      "file": "14-story-13.mp3",
       "duration": 24.41,
       "text": "American Express agreed Wednesday to pay one hundred eighty million dollars to settle two proposed merchant class actions, in Massachusetts and Rhode Island, over anti-steering rules that allegedly barred merchants from promoting lower-fee payment cards, Reuters reported. The settlements need judicial approval. Bloomberg Law reported that AmEx also proposes changes making it easier for merchants to surcharge and to run short-term promotions of other payment products."
     },
     {
-      "num": 14,
+      "num": 15,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "14-weather.mp3",
+      "file": "15-weather.mp3",
       "duration": 42.1,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near forty-seven. South wind around five miles per hour. Tonight: Partly cloudy, with a low around twenty-eight. South wind around five miles per hour. On Thursday, partly sunny then a slight chance of rain showers, high near forty-five. Thursday Night, a chance of rain showers, low around thirty-three. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-seven. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-eight. On Monday, a chance of rain and snow, high near forty-three.",
       "periods": [
@@ -193,11 +202,11 @@
       ]
     },
     {
-      "num": 15,
+      "num": 16,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "15-signoff.mp3",
+      "file": "16-signoff.mp3",
       "duration": 2.78,
       "text": "That's the latest from S B R News."
     }
