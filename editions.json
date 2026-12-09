@@ -370,6 +370,13 @@
    "mode": "afternoon",
    "label": "Afternoon",
    "front": "2026-12-09-afternoon/front.html"
+  },
+  {
+   "slug": "2026-12-09-evening",
+   "date": "2026-12-09",
+   "mode": "evening",
+   "label": "Evening",
+   "front": "2026-12-09-evening/front.html"
   }
  ]
 }
