@@ -6,7 +6,7 @@
   "label": "Evening Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 499.7,
+  "total_duration": 443.02,
   "tracks": [
     {
       "num": 1,
@@ -14,7 +14,7 @@
       "section": "SBR News",
       "title": "This ... is SBR News (Evening Brief)",
       "file": "01-intro.mp3",
-      "duration": 5.59,
+      "duration": 4.98,
       "text": "This ... is SBR News. Your Evening Brief for 2026-12-09.",
       "clock_intro": "after"
     },
@@ -22,99 +22,90 @@
       "num": 2,
       "id": "story-01",
       "section": "Top Stories",
-      "title": "Chinese Executive Charged in Nvidia Chip Case; Megaspeed Says It Never Authorized Him",
+      "title": "FBI Director Patel Made Unannounced Trip to Moscow",
       "file": "02-story-01.mp3",
-      "duration": 42.5,
-      "text": "U S prosecutors charged a Chinese tech executive with a scheme to help the company where Alice Huang once worked divert servers containing Nvidia’s artificial-intelligence chips to China in violation of U S export-control laws. On Wednesday Megaspeed International said Shuwei “Sam” Shao is not and has never been an employee and that it never authorized him to act on its behalf, adding that it is conducting an internal investigation and will cooperate with the U S government, NBC News reported. The Justice Department’s superseding indictment, unsealed Tuesday, alleges Shao worked with Megaspeed to finance server purchases and coordinate shipments to China; Shao is a fugitive, CBS News reported."
+      "duration": 49.6,
+      "text": "Kash Patel made an unannounced trip to Moscow in recent days, people familiar with the matter said, the first known visit to Russia by a Federal Bureau of Investigation director since twenty thirteen, the Wall Street Journal reported Wednesday. Attorney General Todd Blanche said the purpose was for Patel to coordinate and hold discussions with his counterparts on cybersecurity, anti-terrorism and other issues. An FBI spokesman said Patel had returned from counterpart engagements and declined further comment. Robert Mueller was the last known FBI director to venture to Russia, traveling there in twenty thirteen to discuss the Boston Marathon bombing investigation with his counterparts. Russian state television reported that a Justice Department plane arrived in Moscow and then flew via Riga, Latvia, to London, without stating who was on board. It was unclear with whom Patel met during the trip."
     },
     {
       "num": 3,
       "id": "story-02",
       "section": "Top Stories",
-      "title": "Nvidia Files Delayed Quarterly Report, Citing Control Weaknesses",
+      "title": "Judge: Rhode Island's Top Federal Prosecutor Serving Unlawfully",
       "file": "03-story-02.mp3",
-      "duration": 56.38,
-      "text": "Nvidia filed its delayed quarterly report with the SEC on Wednesday, meeting the extended deadline, and said material weaknesses in its financial-reporting controls did not result in a misstatement of previously issued financials, Reuters reported. The company warned the weaknesses could lead to a material misstatement in future reports that would not be prevented or detected in time, said it is reviewing some Taiwan deliveries of controlled products involving one customer, and said fines and penalties are “reasonably possible and could be material.” Shares have fallen more than four percent since it delayed the filing on December fourth, per Reuters. CNBC noted the filing repeated the board investigation into Jensen Huang’s relationship with a former Megaspeed executive. The filing came days after Nvidia’s board disclosed an independent investigation, begun November eighth, of Huang’s relationship with the former Megaspeed executive. Nvidia said the investigation also examines whether export-control rules were violated."
+      "duration": 44.15,
+      "text": "A federal judge ruled Wednesday that the top federal prosecutor in Rhode Island is unlawfully serving as its de facto U S Attorney, Reuters reported. U S District Judge Julia Kobick found the administration circumvented a federal vacancy law by delegating authority to Charles Calenda. She declined to dismiss the indictment before her, saying the junior prosecutor who signed it retained authority. The ruling was the latest setback for efforts to install allies in U S Attorney posts without Senate approval. Federal courts have rejected similar efforts in California, New Jersey, New York and Nevada. Charles Calenda had been appointed interim U S Attorney in December twenty twenty-five, and his one hundred twenty day term concluded on April twenty-eighth, before he was delegated virtually all of the office's responsibilities."
     },
     {
       "num": 4,
       "id": "story-03",
       "section": "Top Stories",
-      "title": "Education Department Ends ABA’s Role as Law-School Accreditor",
+      "title": "Pennsylvania Measles Cases Climb to 1,864",
       "file": "04-story-03.mp3",
-      "duration": 47.21,
-      "text": "The U S Department of Education on Wednesday ended the American Bar Association’s seventy-four year run as the federally recognized accreditor of U S law schools, finding its accreditation division was not sufficiently independent, Reuters reported. Under Secretary Nicholas Kent said the status was “terminated, effective immediately.” Law schools can still be ABA-accredited, but some will have to seek other accreditors for students to qualify for federal aid. The ABA may appeal to Education Secretary Linda McMahon. The department cited at least twenty-six compliance failures, including delayed removal of DEI requirements the ABA repealed in September. Reuters noted the dispute dates to an April twenty twenty-five executive order directing McMahon to assess whether to terminate the ABA as accreditor, and that the ABA has also sued over orders targeting law firms."
+      "duration": 44.14,
+      "text": "The Pennsylvania Health Department reported Wednesday one thousand eight hundred sixty-four measles cases in the state, up forty-four from the previous update two days earlier, Reuters reported. Measles-related hospitalizations this year stand at three hundred ninety-five in Pennsylvania, and the state has reported nine measles-related deaths in twenty twenty-six. The CDC has recorded six thousand nine hundred forty-three cases nationwide as of December third. The country lost its long-fought measles elimination status in November as cases surged to a thirty-five year high, fueled by declining vaccination rates, Reuters reported. Pennsylvania is among the states worst hit by the outbreak. State figures put measles-related deaths nationwide at at least seventeen this year, while the CDC has confirmed twelve."
     },
     {
       "num": 5,
       "id": "story-04",
       "section": "Israel",
-      "title": "Eisenkot Signs UTJ Deal; Confidence Vote Set for Thursday, 5:30 P.M.",
+      "title": "10,000 Rally Outside Knesset Against Eisenkot Government",
       "file": "05-story-04.mp3",
-      "duration": 56.78,
-      "text": "Gah-dee Ayzenkot’s Yahshar party said Wednesday it signed a coalition agreement with United Toe-ruh Judaism, lifting his bloc to fifty-four seats, and submitted all coalition deals to the Kuh-nesset at four twelve in the afternoon, The Times of Israel and the Jerusalem Post reported. The Kuh-nesset vote to swear in the government, first set for two o'clock in the afternoon, was pushed to Thursday at five thirty in the afternoon. Ayzenkot needs a simple majority, with Rah-ahm and the Joint List expected to abstain; U T J M Ks May-ir Pohroosh and El-yah-kim Stark did not sign and may vote against. The deal includes a state commission of inquiry into October seventh within fourteen days and a Basic Law on military service within ninety days, Ha-ah-retz reported via BBC. Why-net reported that if Pohroosh and Stark vote against, Ayzenkot’s margin shrinks from eight to four, and a government needs Yahshar M K Elisaf Peretz, who has not said how he will vote, and Arab-party abstentions to survive a count that could end fifty-one–fifty-one."
+      "duration": 45.28,
+      "text": "Around ten thousand people gathered Wednesday evening outside the Kuh-nesset in Jerusalem for an emergency right-wing rally protesting a government led by Gadi Ayzenkot that relies on support from Arab parties, Channel fourteen reported. Prime Minister Benjamin Netanyahu, unable to attend due to security concerns, sent a recorded message attacking Ayzenkot and telling supporters he was staying by their side. The rally came on the eve of the expected swearing-in. Finance Minister Bezalel Smotrich pledged to work to bring down the emerging government, while telling the ultra-Orthodox community that the dispute with elected officials was not a dispute with the entire community. National Security Minister Itamar Ben Gvir warned of the incoming government's implications for security and settlement policy. Bereaved families also addressed the crowd."
     },
     {
       "num": 6,
       "id": "story-05",
       "section": "Chareidi World",
-      "title": "UTJ Signs Under Gedolim’s Direction; Porush and Stark Withhold Signatures",
+      "title": "Justices Sympathetic in Ohio Home-Minyan Case",
       "file": "06-story-05.mp3",
-      "duration": 52.25,
-      "text": "United Toe-ruh Judaism announced Wednesday afternoon it signed with Yahshar “under the direction of maranan verabbanan geh-doh-lay Yissroel,” with chairman Yah-kuv Asher signing; Uh-goo-dus yis-royl M Ks May-ir Pohroosh and El-yah-kim Stark did not, Matzahv reported. The agreement sets a timetable on the status of lomdei Toe-ruh, with a cabinet resolution within fifteen days of swearing-in, and gives Yahshar and U T J mutual veto over changes on Shah-biss, kash-rus, giyur and ha-ray-dee khee-nookh. Goldknopf is expected to return to the Housing Ministry and Asher to take Interior. Hebrew media report Pohroosh and Stark leaning toward voting against; the Uh-goo-dus yis-royl Council of Toe-ruh Sages had not yet formally ruled, JDN reported. Matzahv reported that if a supplementary coalition agreement is not finalized within ten days of the swearing-in, U T J may withdraw from the coalition without advance notice."
+      "duration": 44.49,
+      "text": "The Supreme Court sounded sympathetic Wednesday to Daniel Grand, an Ohio man arguing University Heights officials overreacted to his attempt to hold regular prayer meetings with fellow Orthodox Jews at his house, USA Today reported. The case began in twenty twenty-one, when the city sent a cease-and-desist letter over his home prayer group. The justices debated whether Grand needed a final city decision before suing. A decision is expected next year. Grand's appeal is supported by the federal government and by an array of religious groups. University Heights, a Cleveland suburb of about thirteen thousand, has a substantial population of Orthodox Jews, and the city says growth has outpaced the number of synagogues. Lower courts threw out Grand's lawsuit, ruling it was premature because he withdrew his permit application before a decision."
     },
     {
       "num": 7,
       "id": "story-06",
       "section": "Tech",
-      "title": "NYT Sues SpaceXAI Over Grok, Seeks Destruction of Models Trained on Its Articles",
+      "title": "83 Crypto Firms Commit to Post-Quantum Security",
       "file": "07-story-06.mp3",
-      "duration": 42.14,
-      "text": "The New York Times sued SpaceX’s A I unit, SpaceXSI, around midnight Monday, December eighth, alleging Grok was designed to copy breaking news in real time and reconstruct paywalled articles, Ars Technica reported. The complaint says Grok outputs recite Times content verbatim and helps users bypass paywalls; the Times seeks to bar training on its work, profits disgorged, and destruction of models trained on its articles. A Times spokesman called the use illegal and not fair use. SpaceX did not respond to Ars, and Musk had not commented on X as of its report. The Times also noted that SpaceXSI has never approached it to license its articles, and it cited a licensing deal with Amazon as evidence it does not oppose all A I use of its journalism."
+      "duration": 42.62,
+      "text": "The Blockchain Association and eighty-three crypto and blockchain-related companies issued a joint letter Wednesday committing to post-quantum security, Reuters reported. Signatories including Coinbase, PayPal, Block and Ripple pledged research, technical collaboration and post-quantum roadmaps. A sufficiently powerful quantum computer could derive private keys controlling crypto wallets from public ones, Reuters said. Bitcoin fell nearly fourteen percent on December third after U S technology firms called for stronger cryptography, heightening fears that the quantum threat may be getting closer. The threat is particularly acute for public blockchain networks because, unlike traditional payments, transactions cannot be reversed. Signatories also include Payward, the parent company of Kraken."
     },
     {
       "num": 8,
       "id": "story-07",
-      "section": "Tech",
-      "title": "Tesla’s Holiday Update Brings Grok to Older Intel-Chip Model 3 and Model Y",
+      "section": "Other Notable",
+      "title": "Zelenskiy's Thursday Trip to See Macron Postponed",
       "file": "08-story-07.mp3",
-      "duration": 40.01,
-      "text": "Tesla’s twenty twenty-six Holiday Update, announced Tuesday, brings Grok to older Model three and Model Y cars built on Intel chips, which the original July twenty twenty-five rollout excluded, Electrek reported. The update also lets Grok write and send text messages, adds direct voice access to each Grok Bot, and leads with the wide release of FSD v15. Electrek noted that Intel-based Model S and Model X are not mentioned, and that cars with the older HW3 computer get no v15 build. Tech Times reported that Grok’s language model runs on xAI’s cloud servers rather than the car’s Intel Atom chip, so the in-car computer handles only the interface and connectivity."
+      "duration": 37.11,
+      "text": "Elsewhere, French President Emmanuel Macron's plans to host talks Thursday with Ukraine's President Volodymyr Zelenskiy have been postponed, the Elysee said Wednesday, Reuters reported. The Elysee said the decision to postpone had been taken jointly. Two diplomatic sources told Reuters Zelenskiy was expected to come to Paris on December sixteenth instead. The postponement came a day after Secretary of State Marco Rubio chided Zelenskiy for saying President Trump did not want Ukraine to win the war against Russia. Rubio urged expressions of appreciation and gratitude toward the United States. Zelenskiy had made the remark in a Politico interview on Tuesday."
     },
     {
       "num": 9,
       "id": "story-08",
       "section": "Other Notable",
-      "title": "Greenland Seeks Permanent NATO Mission as U.S. Gives No Timeline for New Bases",
+      "title": "Congress Drops Plan for Closer U.S.-Israel Military Ties",
       "file": "09-story-08.mp3",
-      "duration": 45.05,
-      "text": "Elsewhere, Greenland is working to bring a NATO mission to the island, Prime Minister Jens-Frederik Nielsen said Wednesday in Copenhagen, as Washington has yet to say when it will build two new bases allowed under the September twenty-second security deal, Reuters reported. Nielsen said a permanent presence under NATO’s Arctic Sentry would “suit Greenland’s plans perfectly,” that the U S had not said how large the bases would be or what they would be used for, and that he is open to NATO or Danish troops serving alongside Americans. The U S, Denmark and Greenland signed the security agreement on September twenty-second after months of Trump threats to take control of the island. Nielsen said the fear of annexation “is gone,” and that the Permanent Committee and Joint Committee held their first meetings since the deal this week."
+      "duration": 44.14,
+      "text": "U S lawmakers unveiled annual defense policy legislation Wednesday that drops plans for closer U S-Israeli military ties, Reuters reported, while authorizing one point one five trillion dollars in military spending. Neither the House nor Senate version contained provisions to more tightly integrate the two militaries and increase intelligence sharing. The bill also rejected renaming the Pentagon the Department of War. The provisions would have deepened cooperation by accelerating joint military technology development and other partnerships, and were included in a version that passed the House in July. The defense bill does not include restrictions on military operations in Iran, but requires the Pentagon to make public the cost of the war by April first, twenty twenty-seven. It must still pass both chambers and be signed."
     },
     {
       "num": 10,
       "id": "story-09",
       "section": "Other Notable",
-      "title": "U.S. Plans On-Orbit Test of Space-Based Interceptors in 2027, Air Force Chief Says",
+      "title": "Bank of Canada Hikes Rates to 2.75%",
       "file": "10-story-09.mp3",
-      "duration": 34.68,
-      "text": "The U S plans to test space weapons on orbit in twenty twenty-seven, Air Force Secretary Troy Meink said Wednesday, Reuters reported. Meink said ground testing of key hardware, including rocket motors and guidance algorithms, is complete, that twelve companies remain in the competition, and that the flight test depends on funding. Congress has also required a successful flight test before full-scale production of orbital interceptors, SpaceNews reported. The tests are part of the Golden Dome missile-defense effort. Aerospace America reported that Meink tied the twenty twenty-seven schedule to funding being secured."
+      "duration": 41.91,
+      "text": "The Bank of Canada hiked its key policy rate to two point seven five percent on Wednesday, as expected, its second increase in a row, Reuters reported. Governor Tiff Macklem said the rate, in the middle of the neutral range, positions monetary policy well to manage risks from higher energy prices. Canada's annual inflation rate was three point one percent in October. Elevated energy prices, trade restrictions, the A I build-out and a weaker Canadian dollar have pushed up producer and import price inflation, Governor Tiff Macklem said. Canada's economy grew at a pace of two point four percent in the first three quarters of twenty twenty-six, well above previous estimates. Fifteen of twenty-eight economists in a Reuters poll forecast at least one more hike in the first half of twenty twenty-seven."
     },
     {
       "num": 11,
-      "id": "story-10",
-      "section": "Other Notable",
-      "title": "Ukraine, U.S. and Europe Agree Positions on Next Steps in Peace Talks",
-      "file": "11-story-10.mp3",
-      "duration": 32.23,
-      "text": "Officials from Ukraine, the United States and Europe discussed how to advance talks toward a settlement of the war with Russia, the head of Ukraine’s delegation, Rustem Umerov, said Wednesday, Reuters reported. Umerov wrote on Telegram after a weekly virtual meeting that the parties “have agreed positions on the future of the talks process” and discussed progress drafting documents on the security guarantees Ukraine and its Western allies say are needed to prevent a repeat of Russian aggression. Work on those guarantees will continue, he said, and a post-war “Ukraine Prosperity Plan” was also discussed."
-    },
-    {
-      "num": 12,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "12-weather.mp3",
-      "duration": 42.1,
+      "file": "11-weather.mp3",
+      "duration": 41.97,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near forty-seven. South wind around five miles per hour. Tonight: Partly cloudy, with a low around twenty-eight. South wind around five miles per hour. On Thursday, partly sunny then a slight chance of rain showers, high near forty-five. Thursday Night, a chance of rain showers, low around thirty-three. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-seven. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-eight. On Monday, a chance of rain and snow, high near forty-three.",
       "periods": [
         {
@@ -175,12 +166,12 @@
       ]
     },
     {
-      "num": 13,
+      "num": 12,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "13-signoff.mp3",
-      "duration": 2.78,
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
       "text": "That's the latest from S B R News."
     }
   ]
