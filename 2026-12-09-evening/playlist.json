@@ -6,7 +6,7 @@
   "label": "Evening Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 535.22,
+  "total_duration": 559.63,
   "tracks": [
     {
       "num": 1,
@@ -119,10 +119,19 @@
     },
     {
       "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "American Express to Pay $180 Million to Settle Merchant Class Actions",
+      "file": "13-story-12.mp3",
+      "duration": 24.41,
+      "text": "American Express agreed Wednesday to pay one hundred eighty million dollars to settle two proposed merchant class actions, in Massachusetts and Rhode Island, over anti-steering rules that allegedly barred merchants from promoting lower-fee payment cards, Reuters reported. The settlements need judicial approval. Bloomberg Law reported that AmEx also proposes changes making it easier for merchants to surcharge and to run short-term promotions of other payment products."
+    },
+    {
+      "num": 14,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "13-weather.mp3",
+      "file": "14-weather.mp3",
       "duration": 42.1,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly sunny, with a high near forty-seven. South wind around five miles per hour. Tonight: Partly cloudy, with a low around twenty-eight. South wind around five miles per hour. On Thursday, partly sunny then a slight chance of rain showers, high near forty-five. Thursday Night, a chance of rain showers, low around thirty-three. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-seven. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-eight. On Monday, a chance of rain and snow, high near forty-three.",
       "periods": [
@@ -184,11 +193,11 @@
       ]
     },
     {
-      "num": 14,
+      "num": 15,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "14-signoff.mp3",
+      "file": "15-signoff.mp3",
       "duration": 2.78,
       "text": "That's the latest from S B R News."
     }
