@@ -800,20 +800,26 @@ function renderSleepUI(){
   }
 }
 function shuffleOrder(n){
-  const tl = sleepTracks();
+  // True uniform shuffle for both lists, every time music starts.
+  // No weighting: weighting pushed the same high-score pieces to the front.
   const a = Array.from({length: n}, (_, i) => i);
-  if (sleepList === 'lively' && tl.length === n) {
-    // Weighted shuffle (Efraimidis–Spirakis): higher excitement_score is more likely to appear earlier.
-    a.sort(function(i, j){
-      const wi = Math.max(0.2, Number(tl[i].excitement_score) || 0.5);
-      const wj = Math.max(0.2, Number(tl[j].excitement_score) || 0.5);
-      return Math.pow(Math.random(), 1 / wj) - Math.pow(Math.random(), 1 / wi);
-    });
-  } else {
-    for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  // Keep the first few from repeating across sessions: remember the last
+  // session's opening five and move any of them out of this opening five.
+  const key = 'sbr_sleep_opening_' + sleepList;
+  let recent = [];
+  try { recent = JSON.parse(lsGet(key, '[]')) || []; } catch (e) { recent = []; }
+  const head = Math.min(5, Math.floor(n / 2));
+  if (head > 0 && recent.length) {
+    const recentSet = new Set(recent);
+    for (let p = 0; p < head; p++) {
+      if (!recentSet.has(a[p])) continue;
+      for (let q = head; q < n; q++) {
+        if (!recentSet.has(a[q])) { const t = a[p]; a[p] = a[q]; a[q] = t; break; }
+      }
+    }
   }
-  const last = parseInt(lsGet('sbr_sleep_first_' + sleepList, '-1'), 10);
-  if (n > 1 && a[0] === last) { const j = 1 + Math.floor(Math.random() * (n - 1)); const t = a[0]; a[0] = a[j]; a[j] = t; }
+  lsSet(key, JSON.stringify(a.slice(0, 5)));
   lsSet('sbr_sleep_first_' + sleepList, String(a[0]));
   return a;
 }
