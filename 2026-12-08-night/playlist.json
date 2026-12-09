@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-08",
+  "date_display": "Tuesday, December 8, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 313.32,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.75,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-08.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Senate Lets Saudi Nuclear Deal Stand",
+      "file": "02-story-01.mp3",
+      "duration": 33.32,
+      "text": "The Republican-led Senate rejected a resolution on Tuesday that would have blocked a civilian nuclear cooperation agreement with Saudi Arabia, voting fifty to forty-nine, largely along party lines, to block a resolution of disapproval of President Trump's proposal, Reuters reported. The thirty year deal calls for construction of AP1000 reactors, a project worth tens of billions of dollars. Opponents criticized it for failing to require tough measures like snap inspections, and the sponsors said they would revisit the issue after January third, when Democrats take control of Congress."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Justices Question Arizona Voter-Roll Rules",
+      "file": "03-story-02.mp3",
+      "duration": 33.6,
+      "text": "The Supreme Court examined on Tuesday the legality of Republican-backed voter restrictions in Arizona that stiffen proof-of-citizenship requirements for certain people registering to vote and ramp up voter-roll monitoring for suspected noncitizens, Reuters reported. Chief Justice John Roberts expressed skepticism that Congress meant to prohibit states from removing noncitizens from the rolls within ninety days of an election. The twenty twenty-two Arizona law also requires documented proof of citizenship from applicants using a state form; a ruling is expected by the end of June."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Senate Releases Stopgap Spending Text",
+      "file": "04-story-03.mp3",
+      "duration": 20.67,
+      "text": "The Senate released the text of a temporary spending bill late on Tuesday to fund the federal government, days before funding is set to expire, Reuters reported. The move aims to avert a government shutdown set to begin Saturday at midnight Eastern if Congress does not pass a stopgap bill. Earlier Tuesday, the House had set a Wednesday vote on extending government funding beyond the Friday deadline."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Memo Warns of U.S. Sanctions if Netanyahu Stays",
+      "file": "05-story-04.mp3",
+      "duration": 32.5,
+      "text": "An internal congressional document revealed Tuesday outlines potential American military, economic and diplomatic restrictions if Binyomin Netanyahu remains prime minister when the new Congress convenes January third, Matzahv reported, citing Ynet diplomatic correspondent Itamar Eichner. The reported measures could jeopardize military assistance, fighter-jet transactions and Iron Dome funding, and could include personal sanctions on senior Israeli officials. The memorandum has not been publicly released, and no sanctions package has been approved."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Donors Warn Yeshiva Funding Could Stop",
+      "file": "06-story-05.mp3",
+      "duration": 32.65,
+      "text": "Prominent American philanthropists who support yesheevoes and kollelim in Eretz Yissroel are reportedly threatening to suspend contributions if United Toerah Judaism joins a Gadi Ayzenkot government reliant on Arab parties, Matzahv reported on Tuesday. The report, based on recordings of conversations with several major donors, said some of the strongest opposition came from prominent donors in the Syrian Jewish community. Institution administrators told Bechadrei ha-ray-deem that major donors were seriously contemplating suspending contributions."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Region",
+      "title": "New York Adds Subway Police and Guard Patrols",
+      "file": "07-story-06.mp3",
+      "duration": 27.6,
+      "text": "New York officials said on Tuesday they would deploy additional police officers and National Guard members on the city's subway system after the killing of chef Jie Cai Liang, Reuters reported. He was attacked November twenty-fifth and died December fourth. City police said they had added one hundred officers on public transit, and Governor Kathy Hochul said the National Guard would expand to thirty-five additional stations, bringing its total to two hundred, with three hundred more members to be trained."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Grok Imagine Tops Vercel Video Leaderboard",
+      "file": "08-story-07.mp3",
+      "duration": 28.97,
+      "text": "Grok Imagine ranked first in videos generated and requests on Vercel's A I Gateway leaderboard, ahead of Alphabet's Veo three.one and Alibaba's Wan v3.zero Video, a post on X said on Tuesday. Elon Musk replied, \"Grok Imagine gains traction.\" The ranking covers one developer gateway and gives no counts of videos or requests, so it is a small sample of overall use. It came a day after The New York Times sued Musk's SpaceXSI over Grok training, on Monday, December seventh."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Musk Says Teslas Will Soon Do Airport Runs Alone",
+      "file": "09-story-08.mp3",
+      "duration": 29.07,
+      "text": "Elon Musk said on X that Teslas will soon be capable of dropping passengers at an airport and returning home entirely on their own, Matzahv reported on Tuesday, without giving a launch date or naming supported models. The supervised Full Self-Driving version now available still requires an attentive driver. Individual airports will retain authority over driverless operation on their premises, and Tesla still needs further regulatory authorization for driverless passenger service in California."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "EU Names 19 Critical-Mineral Projects Abroad",
+      "file": "10-story-09.mp3",
+      "duration": 23.3,
+      "text": "Elsewhere, the European Commission on Tuesday named nineteen strategic raw-material projects outside the bloc in its effort to build supply chains for critical minerals and cut dependence on China, Reuters reported. The projects, spread across nine countries and including eight in Canada, will be eligible for E U financial support and help finding customers. They are in addition to forty-six projects within the E U chosen in October."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 44.26,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Patchy fog after two o'clock in the morning. Mostly clear, with a low around twenty-five. Southwest wind zero to five miles per hour. Wednesday: Patchy fog before eight o'clock in the morning. Mostly sunny, with a high near forty-six. Southwest wind zero to ten miles per hour. Wednesday Night, partly cloudy, low around twenty-seven. On Thursday, a chance of light snow, high near forty-three. Thursday Night, a chance of light rain, low around thirty-two. On Friday, mostly sunny, high near forty-one. Friday Night, mostly clear, low around twenty-eight. On Saturday, sunny, high near fifty-three. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-seven. Sunday Night, rain and snow likely, low around twenty-nine.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "25F",
+          "short": "Mostly Clear then Patchy Fog"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "46F",
+          "short": "Patchy Fog then Mostly Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "43F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "32F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "41F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "28F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "53F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "38F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "47F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "29F",
+          "short": "Rain And Snow Likely"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
