@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-10",
+  "date_display": "Thursday, December 10, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 338.81,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.84,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-10.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
+      "file": "02-story-01.mp3",
+      "duration": 33.98,
+      "text": "Falling energy costs helped pull down consumer prices in November versus the previous month, the Labor Department said Thursday, though broader inflation trends remained stubbornly persistent, The Wall Street Journal reported. Over the past twelve months, prices were up by three point seven percent, in line with what economists had expected to see. Over just the month of November, prices fell by zero point one percent as gasoline costs sank, while core prices climbed zero point two percent. Core inflation, which excludes the volatile food and energy categories, rose to two point nine percent, the highest reading since May."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Trump Says He Is Looking at Epstein Files Bill",
+      "file": "03-story-02.mp3",
+      "duration": 30.57,
+      "text": "President Donald Trump on Thursday told reporters he is looking at the Epstein Transparency Act II, which was recently passed by Congress and awaits the president's signature, Reuters reported. The bill aims to force the release of more files related to the late convicted sex offender Jeffrey Epstein. The Senate unanimously passed the measure on December second after it cleared the House with a four hundred nineteen to four vote. The Justice Department opposed the bill, citing concerns about violating court orders and exposing victims' identities."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Trump Says U.S. Will Extend Trade Truce With China",
+      "file": "04-story-03.mp3",
+      "duration": 20.96,
+      "text": "President Donald Trump said on Thursday that the United States will extend the trade truce with China, ahead of a meeting with President Xi Jinping next week, Reuters reported. The leaders are due to meet for a fourth time this year at the Group of twenty summit in Florida and are expected to discuss extending their trade truce, which expires on January tenth. \"We'll extend it, yeah,\" Trump said, when asked about the truce."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Opens Knesset Debate, Calls for New Leadership",
+      "file": "05-story-04.mp3",
+      "duration": 32.95,
+      "text": "Gadi Ayzenkot opened the Kuh-nesset debate on his proposed government on Thursday, saying Israeli society was \"filled with tension\" and that \"Israel needs a new leadership and needs to end the chapter which began on October seventh,\" The Times reported. Ayzenkot was heckled within minutes, and two opposition members were led out of the chamber. He pledged an official inquiry into October seventh, said his government would not allow Iran to gain a nuclear weapon, and promised to significantly increase the number of soldiers enlisting in the I D F. Benjamin Netanyahu then defended his record on Iran."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Shas Rabbonim Move to Oppose Eisenkot Government",
+      "file": "06-story-05.mp3",
+      "duration": 29.79,
+      "text": "An effort is underway to secure the signatures of the members of Shahs's Moetzet Chachmei HaTorah on a letter instructing the party's Kuh-nesset representatives to oppose the establishment of Gadi Ayzenkot's government, Matzahv reported on Thursday. On Thursday morning, Rahv Shalom Bitan visited the home of Rahv Moshe Maya, the senior member of the Moetzet, who entrusted him with a letter directing Shahs members to vote against the incoming government. Rahv Bitan is expected to visit the remaining members to obtain their signatures."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Region",
+      "title": "New York Set to Pass Amazon Delivery Worker Bill",
+      "file": "07-story-06.mp3",
+      "duration": 36.72,
+      "text": "New York City is set to pass landmark legislation regulating how e-commerce companies such as Amazon use third-party delivery workers, City Council Speaker Julie Menin said after reaching a deal with Mayor Zohran Mamdani late on Wednesday, Reuters reported on Thursday. The amended Delivery Protection Act, scheduled for a council vote on December seventeenth, bars Amazon from directing delivery routes or hiring, firing or disciplining workers employed by its third-party providers. The revised bill allows Amazon to hire workers directly, use independent delivery providers, carriers such as UPS and FedEx, or Amazon Flex contractors."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Lawmakers to Grill Nvidia Chief in Classified Briefing",
+      "file": "08-story-07.mp3",
+      "duration": 33.19,
+      "text": "Nvidia chief executive Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to China, Reuters reported. The hearing will take place in a SCIF, a heavily secured room used to store, discuss, or process classified intelligence, and will include all House Intelligence Committee members. Republican Rick Crawford said earlier formats did not allow lawmakers to put questions to Huang that hinge on classified information."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "U.S. Terminating Deportation Protections for Lebanese",
+      "file": "09-story-08.mp3",
+      "duration": 32.11,
+      "text": "Elsewhere, the United States is terminating humanitarian deportation protections for Lebanese nationals, the Department of Homeland Security said in a Federal Register notice on Thursday, Reuters reported. \"After reviewing country conditions and consulting with appropriate US Government agencies, the Secretary determined that Lebanon no longer continues to meet the conditions for designation for TPS,\" the department said. Some eleven thousand people from Lebanon are covered under the Temporary Protected Status designation, according to a twenty twenty-four estimate."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Ukraine Passes 2027 Budget With Record Defence Spending",
+      "file": "10-story-09.mp3",
+      "duration": 35.72,
+      "text": "Ukraine's parliament passed the twenty twenty-seven budget on Thursday, setting defence spending at a record forty-three point five percent of gross domestic product as the war with Russia continues, Reuters reported. Finance Minister Sergii Marchenko told lawmakers that defence spending for twenty twenty-seven would account for sixty-seven percent of total state spending, or four.nine trillion hryvnias (one hundred eight point five billion dollars ). Total budget spending is planned at seven.two trillion hryvnias, while revenue is forecast at five.six trillion hryvnias. The budget was passed by a majority of two hundred fifty-four votes."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 45.35,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Cloudy, with a high near forty-six. West wind around five miles per hour. Tonight: Rain likely between seven o'clock in the evening and four o'clock in the morning. Cloudy, with a low around thirty-four. Northwest wind five to ten miles per hour. Chance of precipitation is sixty percent. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-nine. On Monday, a chance of light snow, high near forty-two. Monday Night, a slight chance of light snow then mostly cloudy, low around twenty-six. On Tuesday, partly sunny, high near thirty-eight.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "46F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Tonight",
+          "temp": "34F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "43F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "38F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "29F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "42F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "38F",
+          "short": "Partly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
