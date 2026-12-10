@@ -1,0 +1,160 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-10",
+  "date_display": "Thursday, December 10, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 294.85,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.4,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-10.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Fed Raises Rates a Quarter Point and Signals More Hikes in 2027",
+      "file": "02-story-01.mp3",
+      "duration": 35.9,
+      "text": "The Federal Reserve voted unanimously Wednesday to raise its benchmark rate a quarter point to a range of four percent to four point two five percent, and new projections show nearly all top officials expect at least two more increases in twenty twenty-seven, Axios and The Washington Post reported. Seventeen of eighteen officials penciled in at least another half point next year, and the median expects the rate to end twenty twenty-seven near four point six percent. Chairman Kevin Warsh, who did not submit his own projection, said inflation is still too high. President Trump immediately blasted the decision on Truth Social, accusing the Fed of trying to kill the economy."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Thune Tees Up House Stopgap as Iran Fight Dooms Broad Funding Deal",
+      "file": "03-story-02.mp3",
+      "duration": 32.86,
+      "text": "Senate Majority Leader John Thune set up a vote Wednesday night on the House-passed stopgap funding bill after Democrats and a few Republicans blocked his broader package forty-five–fifty, Politico and CBS News reported. The House bill, passed three hundred forty-four–seventy-four, would fund most of the government through March nineteenth. The sticking point is Democrats’ demand to bar Pentagon funds for offensive action against Iran; President Trump wrote that Democrats want the troops brought home and that the U S is winning the war. Funding lapses at twelve oh one in the morning Saturday without action."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Justices Doubt 24-Hour Notice for Third-Country Deportations",
+      "file": "04-story-03.mp3",
+      "duration": 36.07,
+      "text": "The Supreme Court questioned Wednesday whether the Trump administration can deport migrants to third countries with only twenty-four hours’ notice, with justices from both wings raising doubts, the Los Angeles Times reported. Justice Neil Gorsuch asked why a “bare-bones” notice is enough, and Justice Brett Kavanaugh asked why not seventy-two hours. Solicitor General D. John Sauer said the delay would be a “huge problem” for the executive. Gorsuch floated a narrow ruling barring class-action suits that would leave individual migrants’ objections open. More than twenty-five thousand migrants with final orders have been sent to third countries in two years."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "FBI Director Patel Made Unannounced Trip to Moscow",
+      "file": "05-story-04.mp3",
+      "duration": 34.06,
+      "text": "FBI Director Kash Patel traveled to Moscow on Sunday and met Russian officials, Axios reported Wednesday, citing four sources; it was the first trip to Moscow by an FBI director since Robert Mueller went in twenty thirteen. Two sources said Patel met Federal Security Service director Alexander Bortnikov, and arrived on a U S government plane and left Tuesday. The FBI said only that he returned from “counterpart engagements,” and Secretary of State Marco Rubio said it is not unusual for law enforcement officials to meet foreign counterparts. The purpose of the trip is not known."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Top Stories",
+      "title": "Cyberattacks Hit Unemployment Systems in at Least 17 States",
+      "file": "06-story-05.mp3",
+      "duration": 32.78,
+      "text": "Unemployment systems in at least seventeen states have been hit by cyberattacks since December fourth, The Washington Post reported, and USA Today found benefit portals offline late Wednesday in at least eight states, including New Jersey and Maryland. The Labor Department confirmed an open criminal investigation. An analysis cited by the Post found a spike in claims with deceased-claimant indicators and unusual changes to claimants’ bank and email details, across states using different vendors. USA Today noted it is unclear whether every outage is linked to the attacks."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Knesset Votes Today on Eisenkot Government; Stark to Vote No",
+      "file": "07-story-06.mp3",
+      "duration": 36.36,
+      "text": "The Kuh-nesset votes Thursday at five thirty in the afternoon. Israel time, ten thirty in the morning in New York, on Gah-dee Ayzenkot’s government, which needs only more yes than no votes, and the Times of Israel said it is expected to pass and oust Benjamin Net-un-yah-hoo. Ayzenkot is expected to rely on Rah-ahm and possibly the Joint List. Of United Toe-ruh Judaism’s seven M Ks, five back the coalition deal signed Wednesday; El-yah-kim Stark was told by the Belzer reb-uh to vote no, and May-ir Pohroosh, who has not signed, was still awaiting his rah-boh-nim’s decision Thursday morning. Yahshar M K Elyasaf Peretz also says he will vote no."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "Colombian President Says Drone Attack Targeted His Helicopter",
+      "file": "08-story-07.mp3",
+      "duration": 36.14,
+      "text": "Elsewhere, Colombian President Abelardo De La Espriella said Wednesday that a drone attack in Pasto, in Nariño province, which killed one woman was aimed at him, Reuters reported; the drone missed his helicopter and hit a few blocks away. A second person was left in critical condition. Initial evidence pointed to the Jacobo Arenas group of former FARC rebels who reject the twenty sixteen peace deal, though the president gave no further details. Secretary of State Marco Rubio called it an attempted terrorist attack, noting De La Espriella is a dual U S citizen. Colombia has seen about five hundred drone attacks since the start of twenty twenty-four."
+    },
+    {
+      "num": 9,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "09-weather.mp3",
+      "duration": 42.5,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Partly cloudy, with a low around twenty-eight. South wind zero to five miles per hour. Thursday: Mostly cloudy, with a high near forty-six. Southwest wind zero to five miles per hour. Thursday Night, light rain likely, low around thirty-four. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-nine. On Monday, a chance of light snow, high near forty-two. Monday Night, a slight chance of light snow then mostly cloudy, low around twenty-six.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "46F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "34F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "43F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "38F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "29F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "42F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 2.78,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
