@@ -6,7 +6,7 @@
   "label": "Late Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 294.85,
+  "total_duration": 382.52,
   "tracks": [
     {
       "num": 1,
@@ -83,10 +83,37 @@
     },
     {
       "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Iran Says Two Tankers Exploded During Oil Transfer Near Hormuz",
+      "file": "09-story-08.mp3",
+      "duration": 29.26,
+      "text": "Iran’s Revolutionary Guard navy said Wednesday that two oil tankers suffered “massive” explosions and caught fire while transferring crude ship to ship east of the Strait of Hormuz, Xinhua and Anadolu reported, citing Iranian statements. The IRGC called the vessels “violating” ships and said they had disabled navigation and positioning systems to use unauthorized routes. The statement gave no vessel names, cause, crew details or casualty figures, and the claim has not been independently confirmed."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Ukrainian Strike on Taganrog Kills 8, Injures 78, Governor Says",
+      "file": "10-story-09.mp3",
+      "duration": 24.43,
+      "text": "A Ukrainian attack on the Russian city of Taganrog in Rostov region killed eight people and injured seventy-eight on Wednesday afternoon, Governor Yury Slyusar said, according to Xinhua. Four apartment buildings, a college academic block, workshops of a commercial equipment plant and more than fifty vehicles were damaged, the governor said. The strike came as Ukrainian, U S and European officials continued weekly talks on peace negotiations and security guarantees."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Other Notable",
+      "title": "Australia’s Teen Social Media Ban Turns One With Mixed Results",
+      "file": "11-story-10.mp3",
+      "duration": 33.98,
+      "text": "Australia marked one year of its world-first under-sixteen social media ban Thursday, with new data showing the share of under-16s holding accounts fell from forty-nine percent to forty-two percent, while use without an account rose from thirty-one percent to thirty-four percent, Reuters reported. Overall platform visits by the age group remained high at eighty-one percent. The eSafety Commissioner issued the first penalty tied to the ban, fining TikTok Athree hundred sixty-four thousand dollars for failing to provide compliance documents, and the government pledged action against platforms it says are undermining the law."
+    },
+    {
+      "num": 12,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "09-weather.mp3",
+      "file": "12-weather.mp3",
       "duration": 42.5,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Partly cloudy, with a low around twenty-eight. South wind zero to five miles per hour. Thursday: Mostly cloudy, with a high near forty-six. Southwest wind zero to five miles per hour. Thursday Night, light rain likely, low around thirty-four. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-nine. On Monday, a chance of light snow, high near forty-two. Monday Night, a slight chance of light snow then mostly cloudy, low around twenty-six.",
       "periods": [
@@ -148,11 +175,11 @@
       ]
     },
     {
-      "num": 10,
+      "num": 13,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "10-signoff.mp3",
+      "file": "13-signoff.mp3",
       "duration": 2.78,
       "text": "That's the latest from S B R News."
     }
