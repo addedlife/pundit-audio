@@ -6,7 +6,7 @@
   "label": "Late Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 474.45,
+  "total_duration": 560.54,
   "tracks": [
     {
       "num": 1,
@@ -14,7 +14,7 @@
       "section": "SBR News",
       "title": "This ... is SBR News (Late Brief)",
       "file": "01-intro.mp3",
-      "duration": 5.4,
+      "duration": 4.84,
       "text": "This ... is SBR News. Your Late Brief for 2026-12-10.",
       "clock_intro": "after"
     },
@@ -22,112 +22,94 @@
       "num": 2,
       "id": "story-01",
       "section": "Top Stories",
-      "title": "Fed Raises Rates a Quarter Point and Signals More Hikes in 2027",
+      "title": "Cyberattack Knocks Out Unemployment Sites in Many States",
       "file": "02-story-01.mp3",
-      "duration": 35.9,
-      "text": "The Federal Reserve voted unanimously Wednesday to raise its benchmark rate a quarter point to a range of four percent to four point two five percent, and new projections show nearly all top officials expect at least two more increases in twenty twenty-seven, Axios and The Washington Post reported. Seventeen of eighteen officials penciled in at least another half point next year, and the median expects the rate to end twenty twenty-seven near four point six percent. Chairman Kevin Warsh, who did not submit his own projection, said inflation is still too high. President Trump immediately blasted the decision on Truth Social, accusing the Fed of trying to kill the economy."
+      "duration": 43.5,
+      "text": "Unemployment insurance websites in several states were down on Wednesday, with one affected state saying the disruption was caused by a cybersecurity incident, Reuters reported late Wednesday. As of Wednesday night, labor department systems supporting unemployment benefits were unavailable in at least eight states: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Notices on the websites cited emergency maintenance and technical incidents. The total number of states whose systems were hit was at least seventeen, and seven of those states took their systems offline, the Washington Post reported, citing a Wednesday call the federal Labor Department held with state officials. Maryland said its BEACON system was temporarily offline to protect user data."
     },
     {
       "num": 3,
       "id": "story-02",
       "section": "Top Stories",
-      "title": "Thune Tees Up House Stopgap as Iran Fight Dooms Broad Funding Deal",
+      "title": "Asian Stock Markets Rise Post-Fed as AI Gains",
       "file": "03-story-02.mp3",
-      "duration": 32.86,
-      "text": "Senate Majority Leader John Thune set up a vote Wednesday night on the House-passed stopgap funding bill after Democrats and a few Republicans blocked his broader package forty-five–fifty, Politico and CBS News reported. The House bill, passed three hundred forty-four–seventy-four, would fund most of the government through March nineteenth. The sticking point is Democrats’ demand to bar Pentagon funds for offensive action against Iran; President Trump wrote that Democrats want the troops brought home and that the U S is winning the war. Funding lapses at twelve oh one in the morning Saturday without action."
+      "duration": 63.92,
+      "text": "Asian equities markets rose Thursday morning as investors took the Federal Reserve's interest-rate hike in stride and artificial intelligence-related stocks gained, the Wall Street Journal reported. While rate hikes tend to weigh on stocks, the central bank's twenty-five basis-point increase had been widely expected. Fed officials broadly agreed on the need to raise rates at least twice more next year, but some traders viewed Fed Chairman Kevin Warsh's postmeeting conference as toning down the hawkishness. South Korea's Kospi was up one point six percent, with Samsung Electronics and SK Hynix rising two percent and three point one percent. Japan's Nikkei Stock Average was zero point five percent higher as SoftBank Group advanced four point eight percent, and indexes in China, Taiwan and Hong Kong were all in the green. Gold was lower in the wake of the Fed meeting, with spot gold trading one point nine percent lower at three thousand seven hundred fifty-two dollars an ounce and silver down four percent. Bitcoin was last down two percent at forty-nine thousand twenty-one dollars, again failing to hold the closely watched fifty thousand dollars level, the Journal reported."
     },
     {
       "num": 4,
       "id": "story-03",
       "section": "Top Stories",
-      "title": "Justices Doubt 24-Hour Notice for Third-Country Deportations",
+      "title": "House Passes Energy-Permitting Fixes, Sends Bill to Trump",
       "file": "04-story-03.mp3",
-      "duration": 36.07,
-      "text": "The Supreme Court questioned Wednesday whether the Trump administration can deport migrants to third countries with only twenty-four hours’ notice, with justices from both wings raising doubts, the Los Angeles Times reported. Justice Neil Gorsuch asked why a “bare-bones” notice is enough, and Justice Brett Kavanaugh asked why not seventy-two hours. Solicitor General D. John Sauer said the delay would be a “huge problem” for the executive. Gorsuch floated a narrow ruling barring class-action suits that would leave individual migrants’ objections open. More than twenty-five thousand migrants with final orders have been sent to third countries in two years."
+      "duration": 56.42,
+      "text": "The House of Representatives on Wednesday passed a bill by voice vote that makes changes to the sweeping energy-permitting law President Donald Trump signed last week, to address concerns from tribes and landowners, Reuters reported. The measure amends the Bipartisan American Affordability and Jobs Act, which loosens federal environmental and other rules to make it easier to permit large infrastructure projects of all kinds. The bill limits the types of projects that would be excluded from historic preservation reviews, raises authorization for the Historic Preservation Fund to three hundred million dollars from two hundred million dollars, and adds protections for landowners affected by new transmission lines. The White House did not immediately say whether Trump would sign it. Representative Josh Harder of California, who introduced the bill in the House, called it \"an important first step\" toward addressing tribal sovereignty concerns raised about the law. The Indigenous Environmental Network said the bill does not meaningfully restore tribal consultation requirements."
     },
     {
       "num": 5,
       "id": "story-04",
-      "section": "Top Stories",
-      "title": "FBI Director Patel Made Unannounced Trip to Moscow",
+      "section": "Israel",
+      "title": "Netanyahu Faces Ouster in Thursday Knesset Vote",
       "file": "05-story-04.mp3",
-      "duration": 34.06,
-      "text": "FBI Director Kash Patel traveled to Moscow on Sunday and met Russian officials, Axios reported Wednesday, citing four sources; it was the first trip to Moscow by an FBI director since Robert Mueller went in twenty thirteen. Two sources said Patel met Federal Security Service director Alexander Bortnikov, and arrived on a U S government plane and left Tuesday. The FBI said only that he returned from “counterpart engagements,” and Secretary of State Marco Rubio said it is not unusual for law enforcement officials to meet foreign counterparts. The purpose of the trip is not known."
+      "duration": 62.36,
+      "text": "Benjamin Netanyahu faced being ousted as prime minister on Thursday, with his rival Gadi Ayzenkot widely expected to narrowly win a confidence vote in parliament to install a new minority government, Reuters reported Thursday. The vote in the Kuh-nesset is scheduled for five thirty in the afternoon. Israel time. Ayzenkot and his fragile coalition of right, centrist and left-wing parties would take office upon winning and then be sworn in later Thursday, leaving the seventy-seven year-old Netanyahu in opposition. In a statement late Wednesday, as his supporters were rallying, Netanyahu called the new administration \"the government of the left and supporters of terror, the enemies of Israel.\" Ayzenkot's minority government will still rely on support or abstention from two Arab-led parties to secure a simple majority. Ayzenkot is expected to take a softer tone than Netanyahu on the Palestinian issue, curbing settler attacks in the West Bank while still opposing a two-state solution, and stepping back from frequent calls to renew strikes on Iran. He remains a security hawk, Reuters reported."
     },
     {
       "num": 6,
       "id": "story-05",
-      "section": "Top Stories",
-      "title": "Cyberattacks Hit Unemployment Systems in at Least 17 States",
+      "section": "Chareidi World",
+      "title": "Asher Cites Reported Deal to Remove Attorney General",
       "file": "06-story-05.mp3",
-      "duration": 32.78,
-      "text": "Unemployment systems in at least seventeen states have been hit by cyberattacks since December fourth, The Washington Post reported, and USA Today found benefit portals offline late Wednesday in at least eight states, including New Jersey and Maryland. The Labor Department confirmed an open criminal investigation. An analysis cited by the Post found a spike in claims with deceased-claimant indicators and unusual changes to claimants’ bank and email details, across states using different vendors. USA Today noted it is unclear whether every outage is linked to the attacks."
+      "duration": 64.16,
+      "text": "United Toerah Judaism chairman M K Yahahkov Asher has reportedly told a group of roshei yesheeva that an understanding was reached with Yisrael Beiteinu chairman Avigdor Lieberman to remove Attorney General Gali Bahhahrov Meeahrah and replace her with Itay Ofir, Matzahv reported Wednesday, citing i24NEWS. \"Lieberman told me, we will bring Shkedi to the committee. And then, in parallel, there is an agreement that Gali is going home. And we will bring Itay Ofir,\" Asher reportedly said, answering roshei yesheeva who asked how the giyus legislation could pass legally. The reported understanding remains Asher's account of his conversations with Lieberman, not an officially announced agreement or a formal decision to dismiss the attorney general. The I D F Spokesperson's Office said neither the I D F nor the military advocate general has any knowledge of the matter. Rabbi Moshe Hillel Hirsch expressed opposition to the proposed political arrangement, while other roshei yesheeva raised questions about the legal feasibility of the emerging giyus legislation. The outgoing Netanyahu government's efforts to remove Bahhahrov Meeahrah have been the subject of prolonged legal and political battles."
     },
     {
       "num": 7,
       "id": "story-06",
-      "section": "Israel",
-      "title": "Knesset Votes Today on Eisenkot Government; Stark to Vote No",
+      "section": "Region",
+      "title": "Attorney General Blasts Mamdani Over Subway Attack",
       "file": "07-story-06.mp3",
-      "duration": 36.36,
-      "text": "The Kuh-nesset votes Thursday at five thirty in the afternoon. Israel time, ten thirty in the morning in New York, on Gah-dee Ayzenkot’s government, which needs only more yes than no votes, and the Times of Israel said it is expected to pass and oust Benjamin Net-un-yah-hoo. Ayzenkot is expected to rely on Rah-ahm and possibly the Joint List. Of United Toe-ruh Judaism’s seven M Ks, five back the coalition deal signed Wednesday; El-yah-kim Stark was told by the Belzer reb-uh to vote no, and May-ir Pohroosh, who has not signed, was still awaiting his rah-boh-nim’s decision Thursday morning. Yahshar M K Elyasaf Peretz also says he will vote no."
+      "duration": 60.99,
+      "text": "Attorney General Todd Blanche on Wednesday sent a scathing letter to Zohran Mamdani, accusing the mayor of not doing enough to stop violent crime in the New York City subway system in the wake of the fatal beating of a Chinese immigrant, the Wall Street Journal reported. Blanche offered to send federal agents, including members of the FBI and the Drug Enforcement Administration, to assist the NYPD in patrolling the subway system, and urged Mamdani to ask Governor Kathy Hochul to deploy National Guard troops to protect all four hundred seventy-two subway stations. The November twenty-fifth attack on Liang Jie Cai, forty-two, who died December fourth, has drawn national outcry. Mamdani met privately Wednesday with Asian-American leaders at City Hall for an hour to discuss their concerns, after criticism of his initial response. Major crime in the city's transit system has risen three point nine percent this year. The NYPD said this week it would deploy an additional one hundred officers in the subway system, and Governor Kathy Hochul said she would expand the National Guard presence to more than two hundred of the city's four hundred seventy-two stations."
     },
     {
       "num": 8,
       "id": "story-07",
-      "section": "Other Notable",
-      "title": "Colombian President Says Drone Attack Targeted His Helicopter",
+      "section": "Tech",
+      "title": "Broadcom Forecasts Revenue Above Estimates on AI Demand",
       "file": "08-story-07.mp3",
-      "duration": 36.14,
-      "text": "Elsewhere, Colombian President Abelardo De La Espriella said Wednesday that a drone attack in Pasto, in Nariño province, which killed one woman was aimed at him, Reuters reported; the drone missed his helicopter and hit a few blocks away. A second person was left in critical condition. Initial evidence pointed to the Jacobo Arenas group of former FARC rebels who reject the twenty sixteen peace deal, though the president gave no further details. Secretary of State Marco Rubio called it an attempted terrorist attack, noting De La Espriella is a dual U S citizen. Colombia has seen about five hundred drone attacks since the start of twenty twenty-four."
+      "duration": 59.81,
+      "text": "Broadcom on Wednesday forecast first-quarter revenue above Wall Street estimates, a sign of custom chip demand from Alphabet's Google and other cloud firms holding up, Reuters reported. The company forecast first-quarter revenue of about thirty-eight point seven billion dollars, while analysts were expecting thirty-seven point two one billion dollars. It reported fourth-quarter revenue of thirty-five point four four billion dollars, compared with analysts' average estimate of thirty-four point eight eight billion dollars, according to data compiled by LSEG. Broadcom designs custom A I processors for large cloud companies and A I labs, and makes the networking chips that link those processors inside data centers. Excluding items, it earned three point nine one dollars per share, compared with three point three two dollars in the third quarter. Broadcom's biggest relationships run for years: it and Alphabet's Google confirmed in April a tensor processing unit and networking supply agreement that runs until at least twenty thirty-one, and Anthropic is expected to become its largest compute customer in twenty twenty-seven."
     },
     {
       "num": 9,
       "id": "story-08",
       "section": "Other Notable",
-      "title": "Iran Says Two Tankers Exploded During Oil Transfer Near Hormuz",
+      "title": "EU Agrees Deal to Speed Troop Movement Across Bloc",
       "file": "09-story-08.mp3",
-      "duration": 49.01,
-      "text": "Iran’s Revolutionary Guard navy said Wednesday that two oil tankers suffered “massive” explosions and caught fire while transferring crude ship to ship east of the Strait of Hormuz, Xinhua and Anadolu reported, citing Iranian statements. The IRGC called the vessels “violating” ships and said they had disabled navigation and positioning systems to use unauthorized routes. The statement gave no vessel names, cause, crew details or casualty figures, and the claim has not been independently confirmed. The report came as Yemen’s Houthis claimed new strikes deep inside Saudi Arabia on Wednesday, including Riyadh’s Kingdom Centre Tower, and amid a worsening fuel shortage inside Iran after the war with the United States and Israel, which led Tehran to order closures of government offices and schools to conserve gas and curb the spread of influenza, according to Xinhua and other outlets."
+      "duration": 40.24,
+      "text": "Elsewhere, the Council of the European Union said on Thursday that it had reached a provisional deal with the European Parliament on rules to fast-track the movement of troops and military equipment across the bloc, Reuters reported. The regulation, which the European Commission proposed in November twenty twenty-five, would simplify permission procedures and create an emergency system that gives military transport priority access to roads, railways, ports and airports during a crisis. The deal comes days after U S Defense Secretary Pete Hegseth had prepared an unsigned draft memo that would halt all U S support to Ukraine and withdraw U S troops from Europe if Congress fails to agree a government spending deal."
     },
     {
       "num": 10,
       "id": "story-09",
       "section": "Other Notable",
-      "title": "Ukrainian Strike on Taganrog Kills 8, Injures 78, Governor Says",
+      "title": "China Shows New Military Capabilities at Zhuhai Air Show",
       "file": "10-story-09.mp3",
-      "duration": 49.42,
-      "text": "A Ukrainian attack on the Russian city of Taganrog in Rostov region killed eight people and injured seventy-eight on Wednesday afternoon, Governor Yury Slyusar said, according to Xinhua. Four apartment buildings, a college academic block, workshops of a commercial equipment plant and more than fifty vehicles were damaged, the governor said. The strike came as Ukrainian, U S and European officials held their weekly online meeting on the negotiating process, drafting of security-guarantee documents and plans to rebuild Ukraine after the war, Ukraine’s chief negotiator Rustem Umerov said on Telegram. Separately, Secretary of State Marco Rubio called President Volodymyr Zelensky “ungrateful” after Zelensky objected to the White House’s decision to invite Vladimir Putin, but not him, to the upcoming G20 summit in the United States, the Kyiv Independent reported."
+      "duration": 59.37,
+      "text": "China unveiled a sweeping array of new military capabilities at its biggest air show this week, from robotic soldiers to sophisticated weapons, that could challenge the United States and its allies, Reuters reported Thursday. At Zhuhai, China unveiled upgraded anti-submarine aircraft, new drone weapons, robotics and A I-powered military systems during the four trade days that end Thursday. Its J-twenty and J-thirty-five stealth fighters sported new cladding, alongside a concept for a smaller Light Dual-Mode Fighter. Analysts say the event lacked groundbreaking new aircraft designs and Washington likely retains its military edge, but China's expanding arsenal is complicating U S planning for any potential conflict over Taiwan and the South China Sea. State-owned aircraft manufacturer COMAC said this week it had secured orders for more than two hundred planes in Zhuhai from domestic airlines including Air China and Sichuan Airlines, covering its C919 narrow-body jets and C909 regional planes, though deliveries have lagged expectations."
     },
     {
       "num": 11,
-      "id": "story-10",
-      "section": "Other Notable",
-      "title": "Australia’s Teen Social Media Ban Turns One With Mixed Results",
-      "file": "11-story-10.mp3",
-      "duration": 50.95,
-      "text": "Australia marked one year of its world-first under-sixteen social media ban Thursday, with new data showing the share of under-16s holding accounts fell from forty-nine percent to forty-two percent, while use without an account rose from thirty-one percent to thirty-four percent, Reuters reported. Overall platform visits by the age group remained high at eighty-one percent. The eSafety Commissioner issued the first penalty tied to the ban, fining TikTok Athree hundred sixty-four thousand dollars for failing to provide compliance documents, and the government pledged action against platforms it says are undermining the law. The government says online harms such as cyberbullying and unsolicited sexual messages have declined, while experts warn that enforcement does not automatically mean fewer children are online. A separate survey cited by the BBC found more children on Instagram and TikTok than before the ban took effect."
-    },
-    {
-      "num": 12,
-      "id": "story-11",
-      "section": "Other Notable",
-      "title": "UK Summons Iran’s Ambassador After Man Charged With Spying on Foreign Office Staff",
-      "file": "12-story-11.mp3",
-      "duration": 30.22,
-      "text": "Britain summoned Iran’s ambassador Wednesday after Siavash Rastinifard, a forty-five year-old British-Iranian taxi driver, was charged with assisting Iranian intelligence by surveilling Foreign Office staff in the UK between May twenty twenty-five and March twenty twenty-six, according to the Guardian and The Star. Prosecutors said he received non-public CCTV images and target information from an Iran-based contact. He pleaded not guilty and was remanded in custody until a December eighteenth hearing."
-    },
-    {
-      "num": 13,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "13-weather.mp3",
-      "duration": 42.5,
-      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Partly cloudy, with a low around twenty-eight. South wind zero to five miles per hour. Thursday: Mostly cloudy, with a high near forty-six. Southwest wind zero to five miles per hour. Thursday Night, light rain likely, low around thirty-four. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-nine. On Monday, a chance of light snow, high near forty-two. Monday Night, a slight chance of light snow then mostly cloudy, low around twenty-six.",
+      "file": "11-weather.mp3",
+      "duration": 42.3,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Partly cloudy, with a low around twenty-eight. South wind zero to five miles per hour. Thursday: Mostly cloudy, with a high near forty-six. Southwest wind zero to five miles per hour. Thursday Night, light rain likely, low around thirty-four. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-nine. On Monday, a chance of light snow, high near forty-two. Monday Night, a slight chance of light snow then mostly cloudy, low around twenty-six.",
       "periods": [
         {
-          "name": "Overnight",
+          "name": "Tonight",
           "temp": "28F",
           "short": "Partly Cloudy"
         },
@@ -184,12 +166,12 @@
       ]
     },
     {
-      "num": 14,
+      "num": 12,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "14-signoff.mp3",
-      "duration": 2.78,
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
       "text": "That's the latest from S B R News."
     }
   ]
