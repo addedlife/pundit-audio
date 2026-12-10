@@ -6,7 +6,7 @@
   "label": "Night Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 459.73,
+  "total_duration": 428.13,
   "tracks": [
     {
       "num": 1,
@@ -14,7 +14,7 @@
       "section": "SBR News",
       "title": "This ... is SBR News (Night Brief)",
       "file": "01-intro.mp3",
-      "duration": 5.4,
+      "duration": 4.84,
       "text": "This ... is SBR News. Your Night Brief for 2026-12-09.",
       "clock_intro": "after"
     },
@@ -22,117 +22,90 @@
       "num": 2,
       "id": "story-01",
       "section": "Top Stories",
-      "title": "Nvidia Cuts Huang’s Salary to $1 Through Fiscal 2028",
+      "title": "Senate Fails to Advance Its Own Funding Bill",
       "file": "02-story-01.mp3",
-      "duration": 47.86,
-      "text": "Nvidia disclosed in a securities filing Wednesday that Jensen Huang agreed to cut his annual base salary to one dollars after his reinstatement as CEO, with no cash incentives and no new equity awards through the end of fiscal twenty twenty-eight, NPR and TechCrunch reported. The filing says Huang resigned November eleventh over violations of Nvidia’s code of conduct and conflict-of-interest policy and forfeited unvested stock awards valued at about one hundred eighty-nine million dollars. The compensation committee also granted fifteen million dollars retention awards to four executives, and a twenty million dollars stock grant plus a two hundred fifty thousand dollars stipend to finance chief Colette Kress for serving as interim CEO. His base salary was one point five million dollars in twenty twenty-six, per NPR."
+      "duration": 33.85,
+      "text": "The Republican-led Senate failed Wednesday to move forward on a year-end megabill that would avert a government shutdown later this week, Reuters reported. A procedural vote fell short of the required sixty vote margin needed to advance the package, which would fund federal agencies through March nineteenth and include major policy bills on agriculture, defense and other areas. The failure came after the House voted three hundred forty-four–seventy-four earlier Wednesday to extend government funding through March nineteenth, twenty twenty-seven, leaving Congress without an agreed path before funding expires at midnight Friday."
     },
     {
       "num": 3,
       "id": "story-02",
       "section": "Top Stories",
-      "title": "Senate Test Vote Fails 45–50 as Friday Shutdown Deadline Nears",
+      "title": "House Passes Ban on Officials Buying Stocks",
       "file": "03-story-02.mp3",
-      "duration": 34.73,
-      "text": "Democrats and a handful of Republicans on Wednesday blocked a forty-five–fifty Senate test vote on GOP leaders’ broader funding package, which would have added the farm bill, military pay raises and air-travel safety measures, USA Today and The Washington Post reported. The House earlier passed a stopgap through March nineteenth, but several senators of both parties said they did not favor the House approach. Democrats’ push to use the bill to rein in funding for the Iran war remained the main sticking point; Majority Leader John Thune accused Democrats of not backing “up their words with their votes.” Funding lapses after Friday."
+      "duration": 49.44,
+      "text": "The House passed legislation Wednesday to ban lawmakers, presidents, vice presidents and Supreme Court justices from buying stocks, responding to voters' concerns about insider trading by high government officials, Reuters reported. The legislation passed two hundred ninety-six–one hundred twenty-six, with eighty-three Democrats joining nearly all Republicans. It is unclear whether the Senate will attempt to pass the bill before adjourning at the end of the year, or whether President Donald Trump would sign it. Under the measure, officials could keep stocks they already hold but would have to give advance public notice of any sale, with penalties for failure to comply. Many Democrats criticized the bill for loopholes and backed forcing divestment instead. A Common Cause study counted thirteen thousand three hundred twenty-four trades by members of Congress in twenty twenty-five, totaling six hundred thirty-five point six million dollars."
     },
     {
       "num": 4,
       "id": "story-03",
       "section": "Top Stories",
-      "title": "Houthi Strike Damages Riyadh’s Kingdom Tower; 13 Hurt",
+      "title": "House Votes Unanimously to Ban Chinese Cars",
       "file": "04-story-03.mp3",
-      "duration": 32.88,
-      "text": "A strike by Yemen’s Houthis damaged the landmark Kingdom Tower in the Saudi capital Riyadh, injuring more than a dozen people. Saudi Civil Defence said thirteen were hurt, seven Saudis and six foreign nationals, after the Saudi-led coalition said two ballistic missiles were intercepted late Tuesday, BBC reported; it was unclear whether debris or another missile hit the three hundred meter tower. The Houthis had warned residents to evacuate, and owner Prince Alwaleed bin Talal ordered repairs. The attack followed a Houthi strike Sunday on another Riyadh landmark, Al Faisaliah Tower."
+      "duration": 33.06,
+      "text": "The House unanimously passed legislation by voice vote Wednesday that would ban Chinese cars in the United States until at least twenty forty-two, the most significant auto legislation in decades, Reuters reported. Lawmakers have warned that Chinese automakers could win a significant share of the U S auto market, forcing American plant closures. Republican Senator Bernie Moreno and Democrat Elissa Slotkin are trying to get fast-track approval in the Senate, but Republican Senator Rand Paul remains opposed, and the bill may not win approval before the current Congress adjourns this month."
     },
     {
       "num": 5,
       "id": "story-04",
       "section": "Israel",
-      "title": "Ra’am Will Back Eisenkot; Peretz to Vote No in Thursday’s Confidence Vote",
+      "title": "Eisenkot Unveils 25-Minister Government",
       "file": "05-story-04.mp3",
-      "duration": 38.11,
-      "text": "Rah-ahm leader Mansour Abbas said his party will vote for Gah-dee Ayzenkot’s government in Thursday’s confidence vote without joining the coalition, while Yahshar M K Elyasaf Peretz said he will vote against it, Why-net and The Times of Israel reported. The Jerusalem Post’s count late Wednesday projects about fifty-nine votes for and forty-eight or forty-nine against, with Naftali Bennett expected to abstain and the Joint List expected to abstain; only a simple majority is needed. If M K May-ir Pohroosh also votes no, the government would have about fifty-one Jewish M Ks in support. Proceedings begin Thursday at five thirty in the afternoon. Israel time (ten thirty in the morning Eastern Time)."
+      "duration": 46.39,
+      "text": "Gadi Ayzenkot unveiled the ministerial lineup for Israel's proposed 38th government Wednesday evening, ahead of Thursday's Kuh-nesset confidence vote, the Jerusalem Post reported. Avigdor Liberman will head the Defense Ministry and Yair Lapid returns as foreign minister. Ayzenkot himself takes the prime minister, interior and religious services portfolios for now, with Yoram Cohen and Yair Golan as deputy prime ministers, Golan taking charge of internal security. Oded Forer was named justice minister and Liran Avisar Ben-Horin finance minister. United Toerah Judaism's Yitzhak Goldknopf takes construction and housing, Meir Pohroosh Jerusalem affairs, and Elyakim Stark a post in the prime minister's office. The Kuh-nesset session is scheduled to begin Thursday at five thirty in the afternoon"
     },
     {
       "num": 6,
       "id": "story-05",
       "section": "Chareidi World",
-      "title": "Belzer Rebbe Tells MK Stark to Vote Against Eisenkot Government",
+      "title": "UTJ Dissenters Call Coalition Deal 'Full of Holes'",
       "file": "06-story-05.mp3",
-      "duration": 41.04,
-      "text": "The Belzer reb-uh, Rahv Yissachar Duv Rokeach, instructed U T J M K El-yah-kim Stark on Wednesday night to vote against the formation of Gah-dee Ayzenkot’s government rather than abstain, even though Stark was on the list of designated ministers, Matzahv, Kee-kar hah-shah-baht and the Jerusalem Post reported. The reb-uh reportedly insists that legislation on bnei hayeshivos be passed before Stark backs the government, The Times of Israel reported, citing Kee-kar hah-shah-baht. M K May-ir Pohroosh, slated to be Jerusalem and Jewish tradition minister, has not decided and is awaiting a decision from the rabbis. The other five U T J M Ks back the deal signed by faction chairman Yakov Asher. Itamar Ben Gvir praised Stark’s decision."
+      "duration": 52.46,
+      "text": "The internal rift within United Toerah Judaism intensified Wednesday, with associates of M Ks Meir Pohroosh and Elyakim Stark sharply criticizing the coalition agreement signed with Gadi Ayzenkot's Yahshar party, Matzahv reported. A representative of the two lawmakers said faction chairman Yahahkov Asher's signature was not given on their behalf and does not obligate either man to support the incoming government. Officials around them called the document weak and \"full of holes,\" with insufficient binding guarantees that commitments to the ha-ray-dee tzibbur will be implemented. Critics also pointed to secular parties' agreements granting financial benefits to those who serve while withholding them from those who do not, and warned provisions could be struck down by the High Court. The agreement gives U T J veto authority over religion-and-state legislation and commits NIS one.four billion annually for yesheevoes and Toerah institutions."
     },
     {
       "num": 7,
       "id": "story-06",
-      "section": "Region",
-      "title": "Mamdani Proposes Higher City Taxes on Millionaires and Corporations",
+      "section": "Tech",
+      "title": "Nvidia Files Delayed Report; Huang's Pay Cut to $1",
       "file": "07-story-06.mp3",
-      "duration": 28.82,
-      "text": "Mayor Zohran Mamdani released a plan to raise taxes on New York City’s millionaires and corporations. Unveiled at a Brooklyn rally Tuesday, the plan would raise city income tax two points for households earning one million dollars to two point five million dollars and three points above that, and lift the corporate rate two points, raising more than eight billion dollars a year, NPR and AP reported. It needs approval from the state Legislature and Governor Kathy Hochul, who proposed her own smaller increases a day earlier."
+      "duration": 57.66,
+      "text": "Nvidia filed its delayed quarterly report Wednesday and disclosed that chief executive Jensen Huang's pay had been slashed to one dollars, giving investors the fullest account yet of the fallout from the scandal involving Huang and Singapore-based customer Megaspeed, Reuters reported. Huang forfeited all his unvested equity awards, worth up to one hundred eighty-nine million dollars, agreed to a one dollars annual base salary through the end of fiscal twenty twenty-eight, and will take no cash incentives or new equity awards in the March twenty twenty-seven pay process. Nvidia granted retention awards of fifteen million dollars each to four senior executives. The company said its disclosure controls were not effective as of October twenty-fifth, citing four material weaknesses, but that the weaknesses caused no errors in past or current financial statements. Its maximum exposure under customer guarantees rose nine point five billion dollars to one hundred eighteen billion dollars, and the SEC, Justice and Commerce departments and state authorities are investigating."
     },
     {
       "num": 8,
       "id": "story-07",
-      "section": "Tech",
-      "title": "ChatGPT Will End Chats, Pause Accounts Fixated on Violence",
+      "section": "Other Notable",
+      "title": "Home Sales Plunge to Lowest Since 2010",
       "file": "08-story-07.mp3",
-      "duration": 33.43,
-      "text": "OpenAI said Wednesday ChatGPT will now issue in-chat warnings, end conversations and pause account access when a user shows “persistent and concerning interest in violence,” The Verge reported. OpenAI says accounts with the protections sent forty-three percent fewer messages flagged as a potential risk of harm to others in testing. The move came a day after amended filings in lawsuits over the Tumbler Ridge mass shooting in Canada accused OpenAI of failing to refer the suspect’s account to police; OpenAI says it rejected the prompts more than one thousand eight hundred times."
+      "duration": 43.06,
+      "text": "Elsewhere, Home sales fell in November to their lowest level in sixteen years and their second-lowest since the nineteen nineties, a sign that an already stagnant housing market is weakening further, the Wall Street Journal reported Wednesday. Sales of existing homes fell six point two percent from the previous month to a seasonally adjusted annual rate of three.forty-nine million, the National Association of Realtors said. Economists surveyed by the Journal expected a decline of four percent. Real-estate agents say the surge in mortgage rates this fall, well above seven percent and to their highest point in three years, shut the market down. Total home sales for twenty twenty-six are now likely to fall below four million, the first time since nineteen ninety-five, and the median price slid zero point one percent from a year earlier."
     },
     {
       "num": 9,
       "id": "story-08",
-      "section": "Tech",
-      "title": "Microsoft’s Brad Smith Urges Congress to Pass AI Safety Law",
+      "section": "Other Notable",
+      "title": "Britain Investigates Meta Over WhatsApp AI",
       "file": "09-story-08.mp3",
-      "duration": 33.5,
-      "text": "Microsoft President Brad Smith told Axios in an interview published Wednesday that the risk of an A I “accident” is rising, after Microsoft on Tuesday, December eighth, asked Congress to pass A I safety legislation in the first half of twenty twenty-seven. The plan calls for legal limits on the most dangerous A I capabilities, mandatory government evaluations of frontier models with power to halt a release, know-your-customer rules for cloud providers, and international cooperation. “If you worry about a bubble bursting, then you should worry about an accident bursting public confidence,” Smith said."
+      "duration": 20.65,
+      "text": "Britain's competition regulator launched an investigation into Meta on Wednesday over concerns the company may be favouring its own A I services being used via WhatsApp at the expense of rival assistants, Reuters reported. The probe adds to regulatory scrutiny of how large platforms treat third-party A I agents that reach users through their messaging services."
     },
     {
       "num": 10,
       "id": "story-09",
-      "section": "Tech",
-      "title": "Musk: Tesla and SpaceX Building Toward 100 GW of Solar Output Each",
+      "section": "Other Notable",
+      "title": "Gunmen Kidnap Students, Kill Teacher in Nigeria",
       "file": "10-story-09.mp3",
-      "duration": 40.68,
-      "text": "Elon Musk wrote on X that “China really is incredible” and that America must step up, “solar being particularly critical,” Firstpost reported Wednesday. Musk said Tesla and SpaceX are each building toward one hundred gigawatts a year of solar production capacity, “still far below China, which has a ~1500GW/year capacity, but a major step in the right direction.” He was replying to a post showing China added one hundred ten.three GW of solar in the first nine months of twenty twenty-six, versus twenty-two.two GW in the U S At Tesla’s annual shareholder meeting on December third, Musk said China is home to the only competitors he believes can mass-produce humanoid robots, Firstpost noted."
+      "duration": 37.65,
+      "text": "Gunmen abducted an unspecified number of students and killed a teacher in an attack on a school in Nigeria's central Kogi state, a federal lawmaker said Wednesday, Reuters reported. Several other teachers were wounded in Tuesday's raid on Ogga-Ogbom Grammar School in the town of Ogga, after which the gunmen fled with the abducted students to a nearby forest, said Leke Abejide, who represents the area in Nigeria's House of Representatives. Abejide said efforts were under way to rescue the students and track down those responsible, and urged authorities to tighten security around schools. Mass kidnappings by armed groups have become a major security challenge in Nigeria, with schools often targeted."
     },
     {
       "num": 11,
-      "id": "story-10",
-      "section": "Other Notable",
-      "title": "North Korea Fires Short-Range Ballistic Missiles Toward East Sea",
-      "file": "11-story-10.mp3",
-      "duration": 30.26,
-      "text": "Elsewhere, North Korea fired multiple short-range ballistic missiles from the Pyongyang area toward the East Sea on Wednesday afternoon local time, flying more than eight hundred kilometers, South Korea’s Joint Chiefs of Staff said, Yonhap reported. A South Korean official said it appeared to be a KN-twenty-three type missile with extended range. The launch followed U S–South Korea nuclear deterrence talks in Washington and Kim Jong Un’s first state visit to China last week, and came ahead of next week’s G20 summit in Miami."
-    },
-    {
-      "num": 12,
-      "id": "story-11",
-      "section": "Other Notable",
-      "title": "Far-Right AfD Takes Power in a German State for First Time Since 1945",
-      "file": "12-story-11.mp3",
-      "duration": 21.65,
-      "text": "A far-right figure was elected to lead a German state for the first time since nineteen forty-five, in a win for the Alternative for Germany party. Ulrich Siegmund, thirty-six, was elected premier of Saxony-Anhalt on Tuesday, December eighth, with forty-four of eighty-three votes in a second-round secret ballot after support from lawmakers outside his party, Reuters and AP reported."
-    },
-    {
-      "num": 13,
-      "id": "story-12",
-      "section": "Other Notable",
-      "title": "Bank of Canada Raises Rate to 2.75%, Second Straight Hike",
-      "file": "13-story-12.mp3",
-      "duration": 21.98,
-      "text": "The Bank of Canada raised its key policy rate a quarter point to two point seven five percent on Wednesday, its second consecutive increase, Reuters reported. Governor Tiff Macklem said the move puts policy in the middle of the bank’s estimated neutral range as inflation stays too high, and the bank said it is well placed to manage risks. The decision came the same day the U S Federal Reserve also raised rates."
-    },
-    {
-      "num": 14,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "14-weather.mp3",
-      "duration": 46.61,
+      "file": "11-weather.mp3",
+      "duration": 46.44,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Partly cloudy, with a low around twenty-eight. South wind around five miles per hour. Thursday: A chance of rain after three o'clock in the afternoon. Mostly cloudy, with a high near forty-five. Southwest wind five to ten miles per hour. Chance of precipitation is thirty percent. Thursday Night, a chance of light rain, low around thirty-three. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, mostly sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-seven. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-eight. On Monday, a chance of rain and snow, high near forty-three. Monday Night, a slight chance of rain and snow then mostly cloudy, low around twenty-seven.",
       "periods": [
         {
@@ -193,12 +166,12 @@
       ]
     },
     {
-      "num": 15,
+      "num": 12,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "15-signoff.mp3",
-      "duration": 2.78,
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
       "text": "That's the latest from S B R News."
     }
   ]
