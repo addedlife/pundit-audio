@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-10",
+  "date_display": "Thursday, December 10, 2026",
+  "slot": "afternoon",
+  "label": "Afternoon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 327.99,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Afternoon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.14,
+      "text": "This ... is SBR News. Your Afternoon Brief for 2026-12-10.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Dow Plunges 1,414 Points as Rate and AI Fears Mount",
+      "file": "02-story-01.mp3",
+      "duration": 31.23,
+      "text": "Stocks dramatically plunged Thursday morning after inflation data failed to quell investors' fears around higher interest rates and the rapid A I buildout, the New York Post reported. The Dow Jones Industrial Average plummeted two point eight percent, or one thousand four hundred fourteen points, by about one forty-five in the afternoon Eastern Time, while the S and P five hundred and Nasdaq tumbled two point six percent and two point seven percent, respectively. Nvidia fell five percent, and Caterpillar and CoreWeave slid seven point four percent and six point one percent."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Fed Finalizes Bank Capital Overhaul in 4-3 Vote",
+      "file": "03-story-02.mp3",
+      "duration": 32.61,
+      "text": "President Donald Trump's Republican regulators handed Wall Street banks some long-fought regulatory relief on Thursday, but Democratic opposition to the final rules raises the prospect that they could be reversed under a future administration, Reuters reported. In an unexpectedly tight vote, the Federal Reserve's seven-member board finalized the biggest overhaul of bank capital rules since the two thousand seven-nine financial crisis, with all three Democratic-appointed governors dissenting. The revamped rules would reduce big-bank capital by around four point one percent."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Trump Says Warsh Lacks Courage to Take On Fed Board",
+      "file": "04-story-03.mp3",
+      "duration": 26.53,
+      "text": "President Donald Trump says Federal Reserve Chairman Kevin Warsh does not have the courage to take on his colleagues and lead them to cut interest rates, Reuters reported on Thursday. \"Nobody has the courage to do what should be done,\" Trump told reporters Thursday, a day after the Fed increased its policy rate by a quarter of a percentage point to four point zero zero percent-four point two five percent on Wednesday. \"It's not easy for Kevin. He doesn't want to take on the Board.\""
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Netanyahu Vows to Bring Down 'Government of Fraud and Lies'",
+      "file": "05-story-04.mp3",
+      "duration": 31.17,
+      "text": "Binyamin Netanyahu vowed on Thursday to bring down Gadi Ayzenkot's incoming government, which he called a \"government of fraud and lies\" completely controlled by terror supporters, The Times reported from the Kuh-nesset debate. Ra'am leader Mansour Abbas pledged his party's eight Kuh-nesset votes to the new administration, while United Toerah Judaism leader Yitzhak Goldknopf defended his party's support, saying, \"We will fight for the right to be ha-ray-dee in the land of Israel.\" Hundreds celebrated in Tel Aviv's Habima Square as speeches continued."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Maklev Defends Coalition Deal: 'People Will Yet Say Thank You'",
+      "file": "06-story-05.mp3",
+      "duration": 33.33,
+      "text": "Former United Toerah Judaism M K Uri Maklev broke his silence Wednesday evening, revealing details of his conversations with Binyamin Netanyahu and Avigdor Lieberman and explaining why Degel Ha Toerah supported Gadi Ayzenkot's government, Matzahv reported Thursday. Maklev said Netanyahu's camp claimed it could not secure a majority for the giyus law, and that he replied, \"It's not that you can't. You don't want to.\" He said the agreement safeguards lomdei Toerah, ha-ray-dee education and the religious status quo, adding, \"People will yet say thank you very much for this agreement.\""
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Rav Yitzchok Yosef Rules Shas MK May Leave Shivah to Vote",
+      "file": "07-story-06.mp3",
+      "duration": 28.36,
+      "text": "Rahv Yitzchok Yosef issued an unusual halachic ruling Thursday morning, instructing Shahs M K Chaim Biton to temporarily leave his shivah to vote against Gadi Ayzenkot's government, Matzahv reported. Biton is sitting shivah for his father, Reb Yeshuah Biton. Rahv Yosef cited his father, Maran Rahv Ovadiah Yosef, who permitted aveilim to leave home for a communal mitzvah, and stipulated Biton wear cloth shoes, minimize conversation and return home immediately after the vote."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Nscale Pauses Anthropic Data-Center Work Over Financing",
+      "file": "08-story-07.mp3",
+      "duration": 32.4,
+      "text": "Nscale, an Nvidia-backed artificial-intelligence data-center builder, said it is pausing work on a West Virginia project that would provide computing power to Anthropic, as it works to secure the financing needed to proceed, The Wall Street Journal reported Thursday. Anthropic has agreed to spend up to forty-five billion dollars to access Nvidia chips from Nscale at the Monarch Compute Campus. Nscale said financing has not closed because current market conditions are causing it to take more time, and construction would rezoom once it did, likely in the first quarter of next year."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Putin Offers U.S. Firms Arctic Coal Mines for Data Centres",
+      "file": "09-story-08.mp3",
+      "duration": 28.62,
+      "text": "Elsewhere, Coal mines in Russia's Arctic regions should be converted into underground data centres, President Vladimir Putin said on Thursday, offering U S technology companies an opportunity to develop them, Reuters reported. \"We have an absolute competitive advantage,\" Putin told an annual televised question-and-answer session, pointing to cheap energy and an abundance of programmers and scientists. He backed a pilot project in the Arctic city of Vorkuta, where loss-making mines are closing."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Senate Panel Clears Trump EEOC Pick in Party-Line Vote",
+      "file": "10-story-09.mp3",
+      "duration": 23.85,
+      "text": "A U S Senate committee on Thursday approved President Donald Trump's nominee for a seat on the Equal Employment Opportunity Commission, paving the way for a hurried confirmation vote, Reuters reported. The Senate Health, Education, Labor and Pensions Committee voted twelve to ten to clear Matt Zandi, who was chief of staff to Harmeet Dhillon when she ran the Justice Department's Civil Rights Division. His confirmation would give Republicans a three to one edge on the commission."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 52.12,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: A slight chance of rain showers after five o'clock in the afternoon. Mostly cloudy, with a high near forty-six. West wind around five miles per hour. Chance of precipitation is twenty percent. Tonight: A chance of rain showers before four o'clock in the morning. Cloudy, with a low around thirty-four. Northwest wind five to ten miles per hour. Chance of precipitation is forty percent. On Friday, mostly sunny, high near forty-two. Friday Night, mostly clear, low around thirty-two. On Saturday, sunny, high near fifty-four. Saturday Night, light rain likely, low around forty. On Sunday, light rain likely, high near forty-four. Sunday Night, a chance of rain and snow, low around thirty. On Monday, light snow likely, high near thirty-eight. Monday Night, a chance of rain and snow, low around twenty-five. On Tuesday, a slight chance of light snow, high near thirty-five.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "46F",
+          "short": "Slight Chance Rain Showers"
+        },
+        {
+          "name": "Tonight",
+          "temp": "34F",
+          "short": "Chance Rain Showers"
+        },
+        {
+          "name": "Friday",
+          "temp": "42F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "54F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "40F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Sunday",
+          "temp": "44F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Light Snow Likely"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "25F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
