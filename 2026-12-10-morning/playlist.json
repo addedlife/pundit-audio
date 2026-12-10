@@ -1,0 +1,160 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-10",
+  "date_display": "Thursday, December 10, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 248.07,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.94,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-10.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Congress Lurches Toward a Weekend Shutdown",
+      "file": "02-story-01.mp3",
+      "duration": 29.32,
+      "text": "A divided Congress on Thursday lurched toward a possible government shutdown, with lawmakers at loggerheads over legislation to extend funding beyond a Friday midnight deadline, Reuters reported. The House on Wednesday overwhelmingly passed a stopgap bill extending funding through March nineteenth, but Senate Republicans continued pushing a broader measure covering agriculture, defense and other areas. Senate negotiations hit a hurdle over Democratic demands to limit funding for the Iran war, Reuters said."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Hezbollah Supporters Block Roads to Lebanese Cabinet",
+      "file": "03-story-02.mp3",
+      "duration": 24.08,
+      "text": "Hezbollah supporters blocked roads leading to Lebanon's seat of government on Thursday in an effort to stop the cabinet from meeting, protesting a decision to refer some of its members to the judiciary, Reuters reported. The December first decision to refer thirteen people to a top court over suspected smuggling of explosives for Hezbollah has triggered daily protests. Demonstrators blocked roads with burning tyres and trucks ahead of the cabinet session at the Grand Serail."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Putin Expects Russia to Take Full Control of Donetsk",
+      "file": "04-story-03.mp3",
+      "duration": 21.89,
+      "text": "Russian President Vladimir Putin said on Thursday he believed Russia would eventually gain full control of the Donetsk region in eastern Ukraine, adding that Moscow would then decide on its next steps, Reuters reported. Putin said Ukrainian forces still controlled eight percent of Donetsk. On Wednesday he said he expected Russia would take the whole of Ukraine's southeastern Zaporizhzhia region, Reuters reported."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Vote Appears Assured as Knesset Meets Thursday",
+      "file": "05-story-04.mp3",
+      "duration": 30.67,
+      "text": "Gadi Ayzenkot is set to present his government to the Kuh-nesset on Thursday afternoon in a bid to secure a vote of confidence, and the outcome appears assured, Le Monde reported on Thursday. Added to the forty-eight seats won by the former opposition bloc in the October twenty-seventh elections are seven votes from United Toerah Judaism and eight votes from one of the Arab parties, against forty-six for the right and far right. If he wins a simple majority, Ayzenkot becomes Israel's fifteenth prime minister and leads its 38th government."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Wins Veto on Religion and State in Coalition Deal",
+      "file": "06-story-05.mp3",
+      "duration": 34.48,
+      "text": "United Toerah Judaism secured veto power over legislation affecting religious affairs, including public transportation on Shah-biss, marriage and personal status, in the coalition agreements published Wednesday, Newsmax reported, citing a Jerusalem Post review. A new Basic Law governing military service is to be passed within ninety days, with separate legislation detailing service arrangements within one hundred eighty days. U T J's key provisions on military service, education and religion and state supersede conflicting commitments to other coalition partners, the report said."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "SpaceX Wins Approval for $50 Billion Arizona Campus",
+      "file": "07-story-06.mp3",
+      "duration": 23.95,
+      "text": "SpaceX said on Thursday that Cochise County has approved its planned roughly fifty billion dollars supercomputing campus in Arizona, as the Elon Musk-led company pushes to expand its A I computing ambitions, Reuters reported. The company expects to create about five thousand five hundred construction jobs and one thousand permanent jobs. SpaceX said the campus will use dry cooling, with no planned industrial groundwater consumption or new wells."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "FBI Hack Hit More Than 100,000 People, Lawmaker Says",
+      "file": "08-story-07.mp3",
+      "duration": 30.82,
+      "text": "Elsewhere, the hacking group ShinyHunters stole data on more than one hundred thousand people when it broke into the FBI earlier this year, including sensitive material on officials across all three branches of government, a U S lawmaker said on Thursday, Reuters reported. Representative Jamie Raskin said in a letter that the stolen material included security clearance investigation materials on White House employees, judges and congressional staffers, and that the final tally would likely be significantly higher than one hundred thousand."
+    },
+    {
+      "num": 9,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "09-weather.mp3",
+      "duration": 45.29,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Mostly cloudy, with a high near forty-six. Southwest wind zero to ten miles per hour. Tonight: A chance of rain before three o'clock in the morning. Mostly cloudy, with a low around thirty-four. Northwest wind five to ten miles per hour. Chance of precipitation is thirty percent. On Friday, mostly sunny, high near forty-three. Friday Night, mostly clear, low around thirty-two. On Saturday, sunny, high near fifty-five. Saturday Night, a chance of light rain, low around thirty-eight. On Sunday, a chance of light rain, high near forty-five. Sunday Night, a chance of rain and snow, low around twenty-nine. On Monday, a chance of light snow, high near forty-two. Monday Night, a slight chance of light snow then mostly cloudy, low around twenty-six. On Tuesday, partly sunny, high near thirty-eight.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "46F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tonight",
+          "temp": "34F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "43F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "38F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "29F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "42F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "38F",
+          "short": "Partly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
