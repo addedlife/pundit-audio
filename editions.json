@@ -398,6 +398,13 @@
    "mode": "night",
    "label": "Night",
    "front": "2026-12-10-night/front.html"
+  },
+  {
+   "slug": "2026-12-11-late",
+   "date": "2026-12-11",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-11-late/front.html"
   }
  ]
 }
