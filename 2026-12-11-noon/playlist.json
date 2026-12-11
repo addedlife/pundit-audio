@@ -1,0 +1,169 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-11",
+  "date_display": "Friday, December 11, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 408.9,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.92,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-11.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Senate Begins Voting on Funding Bill Hours Before Deadline",
+      "file": "02-story-01.mp3",
+      "duration": 50.31,
+      "text": "Senate Majority Leader John Thune dropped his plan for a sweeping year-end package on Thursday, setting up a Senate vote no later than Friday on a narrow bill to keep the government funded into March, hours ahead of a midnight Friday deadline, the Journal reported. Senators began a procedural vote on the House-passed bill at eleven forty-five in the morning Friday, with a final vote expected this evening. The House passed the narrow bill on Wednesday by three hundred forty-four to seventy-four. It would fund the Department of Veterans Affairs, military construction and the legislative branch through fiscal twenty twenty-seven and the rest of the government through March nineteenth. Thune had wanted to bundle in the annual military policy bill, a farm bill and an extension of surveillance powers, but lost five of his own party, along with all Democrats. If the Senate fails to act, it would be the third government shutdown of twenty twenty-six."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Stocks Steady After Thursday's Rout as Oil Plunges",
+      "file": "03-story-02.mp3",
+      "duration": 51.68,
+      "text": "U S stocks steadied on Friday after Thursday's rout, Reuters reported. Late on Friday morning, the Nasdaq was up zero point eight percent and the S and P five hundred was up zero point five percent, after the S and P fell two point nine percent and the Nasdaq three percent the day before. The Dow Jones Industrial Average was up one hundred twenty-eight points, or zero point three percent, as of ten thirty in the morning, the Associated Press reported. Airlines led the rebound as Brent crude dropped six point six percent to eighty-four point two five dollars a barrel, the first time in four months the most actively traded contract sank below eighty-five dollars. United Airlines climbed ten point four percent toward its best day in two years. The yield on the ten year Treasury fell to four point eight six percent from four point nine three percent late Thursday. Nvidia dipped a modest zero point two percent after falling five point five percent on Thursday."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "House Votes 213-208 to Curb Trump's Iran War Powers",
+      "file": "04-story-03.mp3",
+      "duration": 37.52,
+      "text": "The House of Representatives on Thursday voted two hundred thirteen to two hundred eight for a resolution directing President Donald Trump to remove American forces from hostilities with Iran unless Congress authorizes the war, CNN reported. It was the fourth time the House has voted to rein in the president's war powers in Iran. The resolution was put forward by Representative Thomas Massie, a Kentucky Republican. Only four Republicans voted for it, Massie, Brian Fitzpatrick, Nancy Mace and Warren Davidson, fewer than in the last vote in September. As a concurrent resolution it does not go to the president and cannot take effect without the Senate, which has not taken it up."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Vows to Bolster Military, Meets Netanyahu on First Day",
+      "file": "05-story-04.mp3",
+      "duration": 39.56,
+      "text": "Prime Minister Gadi Ayzenkot vowed on Friday to bolster the military's ranks on his first full day in office, Reuters reported, spending the day at a memorial for his son Gal, a reservist killed in Gaza two months into the war in twenty twenty-three, and in a two-hour handover meeting with his predecessor Benjamin Netanyahu in Jerusalem. He also visited the Western Wall on Friday. Speaking at the memorial, Ayzenkot said he was \"the last person who would ever compromise on meaningful military service in exchange for political gain,\" and said he would do everything to expand the military and reservist ranks, adding that \"the burden will be shared across Israeli society.\" He spoke with President Donald Trump on Thursday night, and the two agreed to meet soon."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "UTJ Deal Clock Starts: First Test December 20",
+      "file": "06-story-05.mp3",
+      "duration": 59.66,
+      "text": "The swearing-in of Israel's new government on Thursday started the clock on a series of deadlines in the coalition agreement between Prime Minister Gadi Ayzenkot's Yahshar party and United Toerah Judaism, according to a timeline compiled by the ha-ray-dee news site Keekar Hashabbat and reported by JFeed. The first test comes Sunday, December twentieth, the deadline for signing a supplementary agreement covering budgets, rabbinical courts, burial, transportation and housing; if it is not signed on time, U T J may leave the coalition without prior notice. December twenty-fourth is the target for establishing a state commission of inquiry into October seventh, and December twenty-fifth for a government decision regulating military service in the interim. March tenth, twenty twenty-seven, ninety days after the swearing-in, is the target for passing Basic Law: Service in its third and final reading, and April ninth for the first reading of the regular draft law. The budgets for twenty twenty-seven and twenty twenty-eight are targeted for May fourth, and the umbrella agreement holds them back until the Basic Law passes."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "Musk Says Grok Build Cut AMD Tool Work to About a Week",
+      "file": "07-story-06.mp3",
+      "duration": 41.07,
+      "text": "Elon Musk said on X that Grok Build, the A I coding agent from his company xAI, cut the time AMD needed to develop GPU diagnostic tools from a month to about a week, AICrier reported. xAI published the details in a customer story on December tenth and promoted it on social media the next day. The agent wrote most of the code in two to three days, and AMD engineers spent the rest of the week on integration and validation, according to the account. The tools analyze logs, build dashboards for monitoring GPU performance and automate diagnostics for AMD Instinct MI355X clusters. The numbers come from xAI's own marketing and Musk's post, and AMD has not published separate figures."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "House Passes Farm Bill 376-43, Delaying SNAP Cuts",
+      "file": "08-story-07.mp3",
+      "duration": 41.77,
+      "text": "Elsewhere, the House of Representatives passed a bipartisan farm bill on Friday by three hundred seventy-six to forty-three, USA Today reported, the first full farm bill to clear the House since twenty eighteen; the Senate is expected to take it up next week. The last farm bill fully passed in twenty eighteen, and the law has run on temporary extensions since twenty twenty-three. The bill delays by two years steep cuts to the Supplemental Nutrition Assistance Program, or SNAP, that were passed in twenty twenty-five as part of the One Big, Beautiful Bill Act, which would shift food-stamp costs onto states. It also includes hundreds of billions of dollars for core farmer aid such as crop insurance and a much-anticipated requirement for mandatory country-of-origin labeling on certain beef products."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Senate Democrats Probe Trump's $300 Million TikTok Arch Spending",
+      "file": "09-story-08.mp3",
+      "duration": 39.28,
+      "text": "Four senior Senate Democrats said on Friday they are opening an investigation into President Donald Trump's decision to use at least three hundred million dollars from a settlement with TikTok to pay for construction of his proposed triumphal arch in Washington and other projects, Reuters reported. Senators Patty Murray, Jack Reed, Jeff Merkley and Chris Van Hollen wrote to the Justice, Treasury and Interior Departments and to TikTok chief executive Shou Zi Chew, seeking answers about how settlement funds from a government lawsuit contending the social media company violated children's online privacy were directed to pay for Trump projects. \"The United States Treasury is not a slush fund for the president,\" the senators wrote."
+    },
+    {
+      "num": 10,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "10-weather.mp3",
+      "duration": 40.5,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Sunny, with a high near forty-two. Southwest wind around five miles per hour. Tonight: Mostly clear, with a low around thirty-three. South wind five to ten miles per hour. On Saturday, sunny, high near fifty-five. Saturday Night, light rain, low around thirty-nine. On Sunday, a chance of light rain then mostly cloudy, high near forty-five. Sunday Night, mostly cloudy, low around thirty. On Monday, a chance of light snow, high near thirty-nine. Monday Night, a chance of light snow, low around twenty-seven. On Tuesday, a chance of light snow, high near thirty-five. Tuesday Night, partly cloudy, low around twenty-two. On Wednesday, mostly sunny, high near thirty-six.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "42F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "33F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "39F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Chance Light Rain then Mostly Cloudy"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "39F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "27F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "35F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "22F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "36F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "11-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
