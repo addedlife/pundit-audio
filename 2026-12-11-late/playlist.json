@@ -1,0 +1,187 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-11",
+  "date_display": "Friday, December 11, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 492.11,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.9,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-11.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
+      "file": "02-story-01.mp3",
+      "duration": 49.52,
+      "text": "Asian equities declined early Friday, tracking the Wall Street selloff on artificial-intelligence funding concerns and as persistent U S inflation fueled expectations that the Federal Reserve will further tighten monetary policy. South Korea's Kospi fell four point five percent, weighed by its heavyweight chip makers Samsung Electronics and SK Hynix. Japan's Nikkei Stock Average declined three point three percent, Taiwan's Taiex shed five point two five percent, Hong Kong's Hang Seng Index dropped one point four percent, and China's Shanghai Composite retreated one point zero five percent. Meanwhile, the U S consumer-price index rose three point seven percent on year in November, cooling slightly from October but continuing to outpace wage growth. The data follows the Fed's quarter-point interest-rate increase at its December meeting and signals of additional hikes to come."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Russian Drones Kill Two in Dnipro in Early-Morning Strike",
+      "file": "03-story-02.mp3",
+      "duration": 24.12,
+      "text": "Russian drone strikes killed two people in the Ukrainian city of Dnipro in the early hours of Friday, regional Governor Oleksandr Hanzha said on Telegram, Reuters reported. Four others were injured and a fire broke out in a high-rise apartment building, he added. The strike followed Thursday evening's barrage, in which Russian forces fired sixteen ballistic missiles at Kyiv and Dnipro in under an hour, striking Kyiv's Southern Bridge and injuring four people in the capital."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Trump Blames Fed for Sharp Market Selloff",
+      "file": "04-story-03.mp3",
+      "duration": 46.09,
+      "text": "President Trump weighed in on the sharp decline in stock prices on Thursday following the Federal Reserve's quarter-point interest rate increase yesterday. \"The Federal Reserve Board just drove down the Stock Market one thousand five hundred points, or two.three Trillion Dollars. Their Interest Rate Policy is INSANE!\" Trump posted on Truth Social. \"If they would lower Rates, they would save six hundred sixty Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and immediately use that money to pay down debt.\" Trump earlier on Thursday said that he was \"disappointed\" in the Fed's decision to raise rates Wednesday and added that he thought Fed Chairman Kevin Warsh doesn't want to \"take on the board\" of the central bank. Following the U S stock slide, Trump fired off another Fed critique, declaring on Truth Social that \"THE FED IS KILLING THE MARKET!!!.\""
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Putin Doubles Down on Ukraine War Aims",
+      "file": "05-story-04.mp3",
+      "duration": 38.05,
+      "text": "President Vladimir Putin doubled down on Thursday on his war aims in Ukraine, saying it was inevitable that his forces would take the rest of the eastern Donetsk region and that Moscow would see what deals might be on the table after that, Reuters reported. \"I believe that the complete liberation of the DPR (Donetsk) is inevitable. The question, of course, is one of timing,\" Putin said during his annual televised question-and-answer session with the Russian people. Putin made no mention of the largely deadlocked U S-mediated peace process. He said Russian forces controlled ninety-two percent of Donetsk, and pledged to strengthen the economic and military resilience of Kaliningrad, Russia's Baltic exclave."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Top Stories",
+      "title": "Trump Says Epstein Files Bill Is 'Time Wasted'",
+      "file": "06-story-05.mp3",
+      "duration": 48.19,
+      "text": "President Donald Trump said on Thursday he was looking at the second Epstein Files Transparency Act, but said lawmakers were wasting time on the measure instead of focusing on other issues, Reuters reported. \"It's going to be a lot of work, a lot of time wasted. We've already seen three million pages. I really think Congress has better things to do,\" Trump told reporters. \"We're gonna look at it and see if it's worthy.\" The bill passed the House four hundred nineteen to four on December first and the Senate unanimously on December second, and would let survivors, state officials and members of Congress sue the Justice Department over withheld Epstein records. If Trump does not act within ten days, Sundays excluded, it becomes law without his signature. Representative Thomas Massie, the bill's sponsor, replied on X that it \"will become law without your signature in five days. Don't let pettiness be your legacy.\""
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Eisenkot Prays at Western Wall in First Act as Prime Minister",
+      "file": "07-story-06.mp3",
+      "duration": 38.77,
+      "text": "Gadi Ayzenkot prayed at the Western Wall in Jerusalem in his first act as prime minister, hours after the Kuh-nesset approved his government fifty-eight to fifty on Thursday night and swore him in as Israel's fifteenth prime minister. Ayzenkot said he spoke with President Donald Trump after his swearing-in, emphasized the countries' \"deep friendship\" and agreed to stay in regular and close contact. Trump told reporters earlier: \"I think he'll be excellent.\" In his first government meeting, Ayzenkot described a feeling of \"heavy responsibility\" during a tense period for Israel. He has vowed to launch a public inquiry into the failures surrounding the October seventh, twenty twenty-three, attack and to support President Trump's stalled peace plan for Gaza."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Draft Exemption Row Spills Into Eisenkot's New Government",
+      "file": "08-story-07.mp3",
+      "duration": 52.34,
+      "text": "Israel's ultra-Orthodox draft exemption spilled into the new government on Thursday, as Prime Minister Gadi Ayzenkot said his government would seek an agreement on who qualifies as a \"Toerah student\" and require those who do not to enlist, the Associated Press reported. Ayzenkot reached a last-minute agreement with United Toerah Judaism on Wednesday that helped propel him to the premiership on Thursday night, with the approval of the party's senior spiritual leader, Rahv Duv Lando. But some party members voted against the new government, highlighting how divisive the issue is. Fewer than ten percent of ultra-Orthodox men who reach the conscription age of eighteen enlist, according to a parliamentary committee, and they usually join separate units that accommodate their religious practices. For some Ayzenkot supporters, the deal jeopardizes a key campaign promise to end the draft exemptions, said Gilad Malach, a research fellow at the Israel Democracy Institute."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "Mamdani Hosts First Hanukkah Reception as Jewish Leaders Stay Away",
+      "file": "09-story-08.mp3",
+      "duration": 54.28,
+      "text": "New York Mayor Zohran Mamdani hosted his first Hah-noo-kah reception at Gracie Mansion on Thursday evening, as a number of Jewish leaders and organizations stayed away over his rhetoric about Israel, The Jerusalem Post reported. Mamdani decried antisemitism in the city he leads, saying, \"Rising antisemitism has wrought pain and fear,\" with synagogues threatened and vandalized and Jewish New Yorkers forced to endure harassment. He also touted his strategy to combat it, including the mayor's office to combat antisemitism and increased hate crime prevention funding. In place of the leaders who sat out the festivities, representatives from progressive Jewish organizations packed the room, including Jews for Racial and Economic Justice, the anti-Zionist group Jewish Voice for Peace and the liberal Zionist organization New York Jewish Agenda. Mamdani also miscounted the candles, calling out eight flames on the seventh night before laughing: \"I'm writing the rest of this speech myself.\""
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Nvidia Files Delayed 10-Q, Disclosing Probes and Partner Strain",
+      "file": "10-story-09.mp3",
+      "duration": 51.1,
+      "text": "Nvidia filed its delayed quarterly report on Wednesday, easing a major investor concern by showing no restatement of past results, while disclosing multiple federal probes and new warnings about its artificial-intelligence partners, Reuters reported. In its ten Q, Nvidia disclosed \"material weaknesses\" in its internal controls but said they did not result in a misstatement of previously issued financial reports. The company disclosed it received a grand jury subpoena in California in December twenty twenty-five seeking information about Singapore-based cloud customer Megaspeed and related entities and individuals. Nvidia also warned for the first time that A I data center partners were struggling to raise capital and secure land and power, while announcing that maximum exposure under guarantees for partners rose by nine point five billion dollars to one hundred eighteen billion dollars."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Other Notable",
+      "title": "Britain Signs £3.85 Billion Deal to Maintain Typhoon Jets",
+      "file": "11-story-10.mp3",
+      "duration": 36.21,
+      "text": "Elsewhere, Britain signed a £three.eighty-five billion contract with UK defence company BAE Systems on Friday to maintain the Royal Air Force's Typhoon fleet for the next ten years, Reuters reported. The contract will secure one thousand two hundred skilled jobs and two hundred apprenticeships across RAF Coningsby, RAF Lossiemouth and BAE Systems sites in Warton and Samlesbury, the UK said. British defence minister Wes Streeting has said the UK needs to be ready to fight or deter military action within one thousand days due to the growing Russian threat. Streeting calls the Typhoon jets \"an indispensable instrument of our security.\""
+    },
+    {
+      "num": 12,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "12-weather.mp3",
+      "duration": 45.91,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: A slight chance of rain before four o'clock in the morning. Cloudy, with a low around thirty-four. Northwest wind around ten miles per hour. Chance of precipitation is twenty percent. Friday: Mostly sunny, with a high near forty-two. West wind five to ten miles per hour. Friday Night, mostly clear, low around thirty-three. On Saturday, mostly sunny, high near fifty-five. Saturday Night, light rain, low around forty. On Sunday, light rain then mostly cloudy, high near forty-five. Sunday Night, mostly cloudy then a slight chance of light snow, low around thirty. On Monday, a chance of light snow, high near thirty-eight. Monday Night, a chance of rain and snow, low around twenty-seven. On Tuesday, a chance of light snow, high near thirty-six. Tuesday Night, a slight chance of light snow then partly cloudy, low around twenty-three.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "34F",
+          "short": "Slight Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "42F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "33F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "40F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Light Rain then Mostly Cloudy"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "27F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "23F",
+          "short": "Slight Chance Light Snow then Partly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "13-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
