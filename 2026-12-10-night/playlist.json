@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-10",
+  "date_display": "Thursday, December 10, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 518.72,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.87,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-10.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Senate to Vote Friday on House Funding Bill as Shutdown Threat Eases",
+      "file": "02-story-01.mp3",
+      "duration": 52.1,
+      "text": "Senate Majority Leader John Thune said on Thursday that the Senate would vote on Friday on the narrow stopgap funding bill the House passed overwhelmingly on Wednesday, a day after Democrats and a handful of Republicans blocked his broader package, USA TODAY reported. The House bill would fund most agencies at current levels through March nineteenth, and funding otherwise lapses on Friday night. Thune told reporters, \"We play the hand we're dealt,\" adding, \"Hopefully, we'll get the government funded and then we'll see whatever else we can get done.\" President Donald Trump endorsed the House approach, saying, \"It's just an extension, the House plan. But sometimes that's better than signing a deal that's no good.\" Senator Tim Kaine said the White House had given the green light for the stopgap, adding, \"That means no shutdown.\" Democrats had sought language curbing funding for offensive operations in the Iran war; Senator Tammy Duckworth said she would vote against the bill but would not ask her colleagues to follow her."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Russia Fires 16 Missiles at Kyiv and Dnipro; Southern Bridge Hit",
+      "file": "03-story-02.mp3",
+      "duration": 39.39,
+      "text": "Russian forces fired sixteen ballistic missiles at Kyiv and Dnipro in less than an hour on Thursday evening, President Volodymyr Zelenskyy said, Reuters reported. Kyiv Mayor Vitali Klitschko said four people were injured in the capital and that Russian forces had struck the Southern Bridge across the Dnipro, a bridge already hit several times since October. Water supplies were disrupted in some districts and the power company DTEK reported cuts. A Russian strike on a residential area of Zaporizhzhia injured sixteen people, and attacks on the Black Sea port of Odesa injured five and damaged several buildings. Air-raid alerts remained in effect intermittently through the evening, with new explosions heard closer to midnight."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Six States' Unemployment Portals Still Down After Cyberattacks",
+      "file": "04-story-03.mp3",
+      "duration": 42.96,
+      "text": "Unemployment portals in Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin were still unavailable when USA TODAY checked at about four thirty in the afternoon on Thursday, after cyberattacks disrupted state labor systems. New Jersey's Department of Labor said one hundred twelve people had personal information compromised in the attack. The department said it took its unemployment systems offline starting on December second after being told of \"unusual activity,\" and restored the system that pays benefits late on December ninth, though the portal to file a new claim was still down on Thursday. South Dakota's and South Carolina's sites were accessible again after being down on December ninth. The U S Department of Labor told USA TODAY there is an open criminal investigation into the attacks."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Principal Financial Outage Locks Workers Out of 401(k) Accounts",
+      "file": "05-story-04.mp3",
+      "duration": 52.78,
+      "text": "A multi-day outage at Principal Financial Group, one of the country's largest four hundred one(k) providers, prompted several companies to declare blackout periods restricting employees' access to their retirement savings plans, separate filings on Thursday showed, Reuters reported. McCormick, American Express, Casey's General Stores and First Community Bankshares were among the companies that announced blackouts. The blackout periods temporarily restrict employees' ability to make changes to their retirement accounts. Principal said on December second that it had identified suspicious activity in its technology environment and took customer-facing systems offline \"out of an abundance of caution.\" The blackout period began on December second and will end when the environment is deemed secure; Casey's said Principal \"has not provided an anticipated date for restoring normal account services.\" Principal said all retirement savings were secure and remain invested."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Sworn In as Prime Minister; Netanyahu Vows to Topple Him",
+      "file": "06-story-05.mp3",
+      "duration": 58.26,
+      "text": "Gadi Ayzenkot was sworn in as Israel's prime minister on Thursday after the Kuh-nesset approved his government fifty-eight to fifty, the Associated Press reported. Ayzenkot, sixty-six, a former chief of staff of the Israel Defense Forces, leads a minority government and becomes Israel's fifteenth prime minister. His cabinet includes Avigdor Lieberman as defense minister, Yair Lapid as foreign minister, Yair Golan as national security minister and Liran Avisar Ben-Horin as finance minister, the first woman to hold the post. Ayzenkot vowed to set up within weeks a public inquiry into the failures surrounding the October seventh, twenty twenty-three, attack, to support President Donald Trump's stalled peace plan for Gaza and to crack down on settler violence in the West Bank. Outgoing Prime Minister Benjamin Netanyahu, seventy-seven, vowed in his speech before the vote to lead a daily struggle to topple what he called an \"evil, leftist and dangerous government.\" Trump told reporters earlier on Thursday that he had spoken with Ayzenkot numerous times, saying, \"I think he'll be excellent.\""
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Coalition Deal Requires Chareidi Rabbis to Publicly Back Enlistment",
+      "file": "07-story-06.mp3",
+      "duration": 62.56,
+      "text": "The coalition agreement behind Gadi Ayzenkot's new government contains an explicit clause requiring the ha-ray-dee leadership to publicly declare its support for the army enlistment framework, Yahshar M K Inbar Giti said in an interview with journalist Yishai Cohen, JFeed reported. Giti was one of the lawmakers who drafted the framework with United Toerah Judaism. The statement of principles signed with U T J chairman Yahahkov Asher replaced enlistment quotas, which the ha-ray-dee parties had opposed, with an alternative under which the ha-ray-dee leadership would publicly call on young men not studying in yesheeva to enlist. \"If there is no such call, then the normative move we are making does not work for us, and we are essentially back to square one,\" Giti said. Cohen challenged her, saying his own inquiries had found no chance that Rahv Duv Lando, the leader of the Lithuanian ha-ray-dee community, would publicly call on those not learning to enlist. Giti pointed to the wording of the signed agreements, saying, \"There is an explicit clause in the coalition agreement that says there will be an explicit and public declaration by the ha-ray-dee leadership in favor of the framework in all its components.\""
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Region",
+      "title": "Mamdani Unveils Fifth Avenue Redesign With Protected Bike Lane",
+      "file": "08-story-07.mp3",
+      "duration": 49.63,
+      "text": "Mayor Zohran Mamdani on Thursday unveiled an updated vision for a transformational redesign of Manhattan's Fifth Avenue, from Bryant Park to Central Park, the Mayor's Office said. The plan expands the city's Future of Fifth project between 40th and 60th streets. The redesign would widen sidewalks from fifteen feet to twenty-one.eight feet of clear walking space on each side, add a raised, sidewalk-level protected bike lane running southbound and preserve two dedicated bus lanes serving about one hundred twenty-one thousand daily riders. It would also add hundreds of trees and plantings with seating. The project carries a price tag of about four hundred nineteen million dollars, including significant underground utility upgrades, Streetsblog reported. The city expects to complete the design phase in the summer of twenty twenty-eight, with construction slated for completion in the summer of twenty thirty-two."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Huang Faces House Intelligence Panel Over Chips Diverted to China",
+      "file": "09-story-08.mp3",
+      "duration": 65.19,
+      "text": "Nvidia chief executive Jensen Huang returned to Capitol Hill on Thursday for a closed-door interview with the House Intelligence Committee, his third appearance before Congress in about two weeks, USA TODAY reported. The classified interview lasted just shy of three hours. In his prepared opening statement, Huang said Nvidia would retain ownership of chips supplied to some foreign cloud providers to better track where every system is and who is using it. \"Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,\" he said. Representative Jim Himes of Connecticut, the committee's top Democrat, told reporters the diversion of chips to China represented \"a catastrophic failure of counterintelligence.\" The Justice Department indicted three people on December eighth for allegedly working with Megaspeed to divert Nvidia technology to China. Huang has acknowledged an affair with a Megaspeed executive; he has denied that she was a Chinese spy, and Beijing has denied the accusation. Huang resigned on November twelfth and was reinstated as chief executive on November twenty-third."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Apple Releases HomeView 27.3 With Soundscapes and a Siri App",
+      "file": "10-story-09.mp3",
+      "duration": 43.19,
+      "text": "Apple on Thursday released new twenty-seven.three software for the HomeView smart display, just a week after releasing version twenty-seven.two.two, MacRumors reported. The update arrived with no on-device release notes. The update adds a Soundscapes app for playing Apple's ambient noise — Fireplace, Forest, Night, Ocean, Rain, Stream and Soft Noise — and a Siri app that shows request history, AppleInsider reported. Siri also gained the ability to control locks and garage doors, and the update adds support for A I apps that originally worked in CarPlay. Users can now remove unwanted apps from the HomeView App Library, though apps that run natively without an iPhone — including Home, Intercom, Weather, Music, Podcasts, Settings, Timers, Alarms and World Clock — must remain. The update is available now through the Settings app."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 45.16,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: A slight chance of rain between midnight and two o'clock in the morning. Cloudy, with a low around thirty-four. Northwest wind five to ten miles per hour. Chance of precipitation is twenty percent. Friday: Mostly sunny, with a high near forty-two. West wind around five miles per hour. Friday Night, mostly clear, low around thirty-two. On Saturday, sunny, high near fifty-four. Saturday Night, light rain likely, low around forty. On Sunday, light rain likely, high near forty-four. Sunday Night, a chance of rain and snow, low around thirty. On Monday, light snow likely, high near thirty-eight. Monday Night, a chance of rain and snow, low around twenty-five. On Tuesday, a slight chance of light snow, high near thirty-five. Tuesday Night, a slight chance of light snow then partly cloudy, low around twenty-three.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "34F",
+          "short": "Cloudy then Slight Chance Light Rain"
+        },
+        {
+          "name": "Friday",
+          "temp": "42F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "32F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "54F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "40F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Sunday",
+          "temp": "44F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Light Snow Likely"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "25F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "23F",
+          "short": "Slight Chance Light Snow then Partly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
