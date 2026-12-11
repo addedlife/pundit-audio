@@ -91,12 +91,12 @@ button.ctrl:active{opacity:.75;transform:scale(.98)}
   <div class="list" id="list"></div>
 </div>
 <script>
-const TRACKS = [{"num": 1, "id": "intro", "section": "SBR News", "title": "This ... is SBR News (Morning Brief)", "file": "01-intro.mp3", "duration": 5.09, "clock_intro": "after", "src": "01-intro.mp3"}, {"num": 2, "id": "story-01", "section": "Top Stories", "title": "Stocks Plunge on Fear the Fed Will Kill the Rally", "file": "02-story-01.mp3", "duration": 42.12, "src": "02-story-01.mp3"}, {"num": 3, "id": "story-02", "section": "Top Stories", "title": "Cheaper Fuel Cools Inflation, but Not Enough", "file": "03-story-02.mp3", "duration": 28.37, "src": "03-story-02.mp3"}, {"num": 4, "id": "story-03", "section": "Top Stories", "title": "Senate Set to Vote on Stopgap Hours Before Shutdown Deadline", "file": "04-story-03.mp3", "duration": 33.7, "src": "04-story-03.mp3"}, {"num": 5, "id": "story-04", "section": "Top Stories", "title": "Putin Cites Fake Transcript to Justify Kaliningrad Buildup", "file": "05-story-04.mp3", "duration": 30.98, "src": "05-story-04.mp3"}, {"num": 6, "id": "story-05", "section": "Israel", "title": "Eisenkot Takes Office After Knesset Ousts Netanyahu", "file": "06-story-05.mp3", "duration": 32.62, "src": "06-story-05.mp3"}, {"num": 7, "id": "story-06", "section": "Israel", "title": "Netanyahu, Now in Opposition, Says He Would Back an Iran Strike", "file": "07-story-06.mp3", "duration": 22.56, "src": "07-story-06.mp3"}, {"num": 8, "id": "story-07", "section": "Chareidi World", "title": "UTJ Faces a 10-Day Clock to Sign Its Supplementary Deal", "file": "08-story-07.mp3", "duration": 62.74, "src": "08-story-07.mp3"}, {"num": 9, "id": "story-08", "section": "Region", "title": "NYC Council to Vote Dec. 17 on Bill Reshaping Amazon Deliveries", "file": "09-story-08.mp3", "duration": 33.53, "src": "09-story-08.mp3"}, {"num": 10, "id": "story-09", "section": "Region", "title": "Jewish Leaders Sit Out Mamdani's First Gracie Mansion Hanukkah Party", "file": "10-story-09.mp3", "duration": 32.09, "src": "10-story-09.mp3"}, {"num": 11, "id": "story-10", "section": "Tech", "title": "Nvidia Says It Will Own the Systems It Sends to Regional Clouds", "file": "11-story-10.mp3", "duration": 32.54, "src": "11-story-10.mp3"}, {"num": 12, "id": "story-11", "section": "Tech", "title": "Grok Bot Arrives on Apple Watch With Voice Calling", "file": "12-story-11.mp3", "duration": 27.48, "src": "12-story-11.mp3"}, {"num": 13, "id": "story-12", "section": "Other Notable", "title": "Judge Clears Mangione State Murder Trial Despite Federal Plea", "file": "13-story-12.mp3", "duration": 29.78, "src": "13-story-12.mp3"}, {"num": 14, "id": "story-13", "section": "Other Notable", "title": "Former UFC Fighters Charged With Rigging Bouts for Gamblers", "file": "14-story-13.mp3", "duration": 34.87, "src": "14-story-13.mp3"}, {"num": 15, "id": "story-14", "section": "Other Notable", "title": "Don McLean, Singer of 'American Pie,' Dies at 81", "file": "15-story-14.mp3", "duration": 16.68, "src": "15-story-14.mp3"}, {"num": 16, "id": "weather", "section": "Weather", "title": "South Bend, IN Forecast & 5-Day Outlook", "file": "16-weather.mp3", "duration": 42.89, "src": "16-weather.mp3"}, {"num": 17, "id": "signoff", "section": "SBR News", "title": "That's the latest from SBR News", "file": "17-signoff.mp3", "duration": 2.69, "src": "17-signoff.mp3"}];
+const TRACKS = [{"num": 1, "id": "intro", "section": "SBR News", "title": "This ... is SBR News (Morning Brief)", "file": "01-intro.mp3", "duration": 5.02, "clock_intro": "after", "src": "01-intro.mp3"}, {"num": 2, "id": "story-01", "section": "Top Stories", "title": "Senate to Vote Friday on Funding Bill as Shutdown Looms", "file": "02-story-01.mp3", "duration": 47.1, "src": "02-story-01.mp3"}, {"num": 3, "id": "story-02", "section": "Top Stories", "title": "Putin Cites Fake Transcript to Justify Arms Buildup on NATO Border", "file": "03-story-02.mp3", "duration": 47.52, "src": "03-story-02.mp3"}, {"num": 4, "id": "story-03", "section": "Top Stories", "title": "JetBlue Hits Financial Turbulence", "file": "04-story-03.mp3", "duration": 46.75, "src": "04-story-03.mp3"}, {"num": 5, "id": "story-04", "section": "Israel", "title": "Eisenkot's First Day: Netanyahu Calls for Saturday Protest", "file": "05-story-04.mp3", "duration": 47.56, "src": "05-story-04.mp3"}, {"num": 6, "id": "story-05", "section": "Chareidi World", "title": "UTJ Deal Gives It the Decisive Say, Kikar Editorial Says", "file": "06-story-05.mp3", "duration": 60.64, "src": "06-story-05.mp3"}, {"num": 7, "id": "story-06", "section": "Region", "title": "Mamdani and Council Strike Amazon Delivery Deal; Vote Set for Dec. 17", "file": "07-story-06.mp3", "duration": 49.22, "src": "07-story-06.mp3"}, {"num": 8, "id": "story-07", "section": "Tech", "title": "Anthropic and OpenAI Bankroll a $240 Million San Francisco Housing Fund", "file": "08-story-07.mp3", "duration": 61.38, "src": "08-story-07.mp3"}, {"num": 9, "id": "story-08", "section": "Other Notable", "title": "UFC Fight-Fixing Charges Unsealed in Brooklyn", "file": "09-story-08.mp3", "duration": 60.98, "src": "09-story-08.mp3"}, {"num": 10, "id": "story-09", "section": "Other Notable", "title": "Don McLean, Voice of 'American Pie,' Dies at 81", "file": "10-story-09.mp3", "duration": 35.42, "src": "10-story-09.mp3"}, {"num": 11, "id": "story-10", "section": "Other Notable", "title": "Mangione Can Face State Murder Trial, Judge Rules", "file": "11-story-10.mp3", "duration": 50.65, "src": "11-story-10.mp3"}, {"num": 12, "id": "weather", "section": "Weather", "title": "South Bend, IN Forecast & 5-Day Outlook", "file": "12-weather.mp3", "duration": 42.83, "src": "12-weather.mp3"}, {"num": 13, "id": "signoff", "section": "SBR News", "title": "That's the latest from SBR News", "file": "13-signoff.mp3", "duration": 2.63, "src": "13-signoff.mp3"}];
 const CLOCK_ABS = "https://addedlife.github.io/pundit-audio/clock/";
 const CLOCK_BASE = false ? CLOCK_ABS : (location.protocol === 'file:' ? CLOCK_ABS : '../clock/');
 const CLOCK_VER = '2026-12-03-ampm';
 const SLEEP_MANIFEST_VER = '2026-12-03-c';
-const WHOLE_BRIEF = {"clock_label": "7:00 AM", "clock_suffix": "07-00-am", "files": [{"file": "whole-brief.mp3", "bytes": 4179500, "duration": 522.41, "label": "Play whole brief"}], "total_duration": 522.41, "total_bytes": 4179500, "sequence": ["station+time (7:00 AM)", "intro", "story-01", "story-02", "story-03", "time-check after story-03", "story-04", "story-05", "story-06", "time-check after story-06", "story-07", "story-08", "story-09", "time-check after story-09", "story-10", "story-11", "story-12", "time-check after story-12", "story-13", "story-14", "weather", "signoff", "closer time", "gap", "station line"]};
+const WHOLE_BRIEF = {"clock_label": "7:00 AM", "clock_suffix": "07-00-am", "files": [{"file": "whole-brief.mp3", "bytes": 4551597, "duration": 568.86, "label": "Play whole brief"}], "total_duration": 568.86, "total_bytes": 4551597, "sequence": ["station+time (7:00 AM)", "intro", "story-01", "story-02", "story-03", "time-check after story-03", "story-04", "story-05", "story-06", "time-check after story-06", "story-07", "story-08", "story-09", "time-check after story-09", "story-10", "weather", "signoff", "closer time", "gap", "station line"]};
 const TIME_CHECK_EVERY = 3;
 const SILENT_WAV = 'data:audio/wav;base64,UklGRmQBAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==';
 
@@ -800,20 +800,26 @@ function renderSleepUI(){
   }
 }
 function shuffleOrder(n){
-  const tl = sleepTracks();
+  // True uniform shuffle for both lists, every time music starts.
+  // No weighting: weighting pushed the same high-score pieces to the front.
   const a = Array.from({length: n}, (_, i) => i);
-  if (sleepList === 'lively' && tl.length === n) {
-    // Weighted shuffle (Efraimidis–Spirakis): higher excitement_score is more likely to appear earlier.
-    a.sort(function(i, j){
-      const wi = Math.max(0.2, Number(tl[i].excitement_score) || 0.5);
-      const wj = Math.max(0.2, Number(tl[j].excitement_score) || 0.5);
-      return Math.pow(Math.random(), 1 / wj) - Math.pow(Math.random(), 1 / wi);
-    });
-  } else {
-    for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  // Keep the first few from repeating across sessions: remember the last
+  // session's opening five and move any of them out of this opening five.
+  const key = 'sbr_sleep_opening_' + sleepList;
+  let recent = [];
+  try { recent = JSON.parse(lsGet(key, '[]')) || []; } catch (e) { recent = []; }
+  const head = Math.min(5, Math.floor(n / 2));
+  if (head > 0 && recent.length) {
+    const recentSet = new Set(recent);
+    for (let p = 0; p < head; p++) {
+      if (!recentSet.has(a[p])) continue;
+      for (let q = head; q < n; q++) {
+        if (!recentSet.has(a[q])) { const t = a[p]; a[p] = a[q]; a[q] = t; break; }
+      }
+    }
   }
-  const last = parseInt(lsGet('sbr_sleep_first_' + sleepList, '-1'), 10);
-  if (n > 1 && a[0] === last) { const j = 1 + Math.floor(Math.random() * (n - 1)); const t = a[0]; a[0] = a[j]; a[j] = t; }
+  lsSet(key, JSON.stringify(a.slice(0, 5)));
   lsSet('sbr_sleep_first_' + sleepList, String(a[0]));
   return a;
 }

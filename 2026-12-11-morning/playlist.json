@@ -6,7 +6,7 @@
   "label": "Morning Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 510.73,
+  "total_duration": 557.7,
   "tracks": [
     {
       "num": 1,
@@ -14,7 +14,7 @@
       "section": "SBR News",
       "title": "This ... is SBR News (Morning Brief)",
       "file": "01-intro.mp3",
-      "duration": 5.09,
+      "duration": 5.02,
       "text": "This ... is SBR News. Your Morning Brief for 2026-12-11.",
       "clock_intro": "after"
     },
@@ -22,135 +22,99 @@
       "num": 2,
       "id": "story-01",
       "section": "Top Stories",
-      "title": "Stocks Plunge on Fear the Fed Will Kill the Rally",
+      "title": "Senate to Vote Friday on Funding Bill as Shutdown Looms",
       "file": "02-story-01.mp3",
-      "duration": 42.12,
-      "text": "Major U S stock indexes all fell about three percent on Thursday as investors acted on fears that further interest-rate increases sufficient to slow growth might suffocate the four-year market rally, the Journal reported. The Dow dropped one,five hundred eighty-six.fifty-eight points, or three point one three percent, to forty-nine,one hundred forty-eight.fifty-nine, its worst day since November fifth; the S and P five hundred fell two point nine one percent and the Nasdaq three point zero three percent, CNBC reported. The Fed raised its benchmark rate a quarter point on Wednesday and signaled at least two more increases in twenty twenty-seven. Nscale's decision to pause construction of a West Virginia data center tied to Anthropic added to worries about the A I buildout, CBS News reported."
+      "duration": 47.1,
+      "text": "Senate Majority Leader John Thune dropped his plan for a sweeping year-end package on Thursday, setting up a Senate vote no later than Friday on a narrow bill to keep the government funded into March, hours ahead of a midnight Friday deadline, the Journal reported. The House passed the narrow bill on Wednesday by three hundred forty-four to seventy-four. It would fund the Department of Veterans Affairs, military construction and the legislative branch through fiscal twenty twenty-seven and the rest of the government through March nineteenth. Thune had wanted to bundle in the annual military policy bill, a farm bill and an extension of surveillance powers, but lost five of his own party - Sens. Mike Lee, Rand Paul, Eric Schmitt, Rick Scott and John Kennedy - along with all Democrats. If the Senate fails to act, it would be the third government shutdown of twenty twenty-six."
     },
     {
       "num": 3,
       "id": "story-02",
       "section": "Top Stories",
-      "title": "Cheaper Fuel Cools Inflation, but Not Enough",
+      "title": "Putin Cites Fake Transcript to Justify Arms Buildup on NATO Border",
       "file": "03-story-02.mp3",
-      "duration": 28.37,
-      "text": "Falling energy costs helped consumer prices edge lower in November from the prior month, but broader inflation trends that prompted the Fed to raise rates on Wednesday remain stubbornly persistent, the Journal reported. Prices fell zero point one percent from October and rose three point seven percent from a year earlier, both in line with forecasts, CNBC reported. AP said food and rent costs kept pressure on household budgets, with inflation still far above the Fed's two percent target."
+      "duration": 47.52,
+      "text": "President Vladimir Putin raised the specter of Russia's nuclear arsenal at his annual press conference on Thursday, citing a purported transcript of a call between French President Emmanuel Macron and British Prime Minister Andy Burnham to justify adding military assets to NATO's borders, the Journal reported. The transcript, which first appeared on December first on Medium under the name 'Well-wisher81' and in Japanese on an obscure blog, purported to show the two leaders discussing Kaliningrad and Western aid to Ukraine until at least twenty twenty-nine. The Elysee Palace and Downing Street say the call never happened. Putin said Russia would place resources on the border that 'I hope, will prevent anyone from thinking about annexing Kaliningrad,' and claimed Russia's nuclear potential was 'many times bigger than all the countries of Nato put together.'"
     },
     {
       "num": 4,
       "id": "story-03",
       "section": "Top Stories",
-      "title": "Senate Set to Vote on Stopgap Hours Before Shutdown Deadline",
+      "title": "JetBlue Hits Financial Turbulence",
       "file": "04-story-03.mp3",
-      "duration": 33.7,
-      "text": "Senate Majority Leader John Thune dropped a megabill plan, setting up a vote no later than Friday on a narrow measure to keep the government funded into March. Reuters said a procedural vote was scheduled for late Friday morning, ahead of a midnight deadline, with strong bipartisan support expected. The House-passed bill funds most agencies at current levels through March nineteenth and carries full-year funding for Veterans Affairs, military construction and the legislative branch, NPR reported. Thune said he still hopes to pass defense and farm bills before lawmakers leave for the year-end break next week."
+      "duration": 46.75,
+      "text": "JetBlue Airways first took flight in two thousand promising to bring 'humanity back to air travel.' Now the carrier carries more than eight billion dollars in debt, has not turned a profit since twenty nineteen, and saw its fuel bill come in one point three billion dollars higher than expected in twenty twenty-six, the Journal reported. Some of JetBlue's bonds traded as low as forty cents on the dollar in October after the Journal reported creditors had hired financial and legal advisers. The airline, valued at about one point two five billion dollars, has started offering first-class seats this week, opened its first lounges and is launching new routes. Chief Executive Joanna Geraghty said in October, 'We're not filing for bankruptcy,' and analysts say the carrier is financially stable enough to keep going for years, with a return to profit forecast next year."
     },
     {
       "num": 5,
       "id": "story-04",
-      "section": "Top Stories",
-      "title": "Putin Cites Fake Transcript to Justify Kaliningrad Buildup",
+      "section": "Israel",
+      "title": "Eisenkot's First Day: Netanyahu Calls for Saturday Protest",
       "file": "05-story-04.mp3",
-      "duration": 30.98,
-      "text": "Putin raised the specter of Russia's nuclear arsenal to deter enemies as he invoked a fake transcript of a call between European leaders to justify adding military assets to NATO's borders, the Journal reported. At his year-end news conference on Thursday he vowed to strengthen the defense of Kaliningrad. French President Emmanuel Macron and British Prime Minister Andy Burnham have denied the purported call in a joint statement. The Guardian described Putin's remarks as a veiled nuclear threat made while he doubled down on the war in Ukraine."
+      "duration": 47.56,
+      "text": "Gadi Ayzenkot spent his first day as prime minister on Friday attending a memorial service in Herzliya marking three years since his son was killed in Jabaliya, Gaza, during a failed hostage-rescue operation, after being sworn in on Thursday night by a fifty-eight to fifty Kuh-nesset vote, the Times reported. Benjamin Netanyahu posted on X on Friday calling supporters to 'save our country' and attend a rally on Saturday in Tel Aviv against the new government. Ayzenkot, Israel's fifteenth prime minister and the head of its first minority government, held his first government meeting and set the security cabinet. He has spoken with President Trump, who said he expects to see him 'very soon,' and Reuters reported the new leader offers Trump openings on Gaza and Iran diplomacy, with a more restrained style and a willingness to crack down on settler violence."
     },
     {
       "num": 6,
       "id": "story-05",
-      "section": "Israel",
-      "title": "Eisenkot Takes Office After Knesset Ousts Netanyahu",
+      "section": "Chareidi World",
+      "title": "UTJ Deal Gives It the Decisive Say, Kikar Editorial Says",
       "file": "06-story-05.mp3",
-      "duration": 32.62,
-      "text": "Gadi Ayzenkot became Israel's prime minister on Thursday night after the Kuh-nesset approved his government fifty-eight to fifty, ending Benjamin Netanyahu's long tenure. The Journal said the diverse government has promised to try to restore the country's international standing. At its first meeting late Thursday the new cabinet approved an eight-member security cabinet, the Times of Israel reported. Ayzenkot then visited the Western Wall and on Friday spoke with President Trump, who told Axios he had invited him to the White House, though Ayzenkot's office did not mention an invitation."
+      "duration": 60.64,
+      "text": "United Toerah Judaism secured decisive say over the military draft, ha-ray-dee education and religion and state in its coalition agreement, along with NIS one.four billion a year for yesheevas, a Keekar Hashabbat editorial said as the government was sworn in on Thursday. Under the deal, the kosher phones law stays and any change needs the consent of the Councils of Toerah Sages; commerce and public transport on Shah-biss, conversion and marriage now depend on U T J approval; and a U T J representative will chair the committee selecting rabbinical judges. Section eight gives U T J's agreement precedence over every other coalition agreement on the draft, education and religion and state, and Section seven frees U T J from all coalition obligations if core clauses are harmed. The government must adopt a resolution on service within fifteen days, a Basic Law within ninety days and a first reading of the draft bill within one hundred twenty days. Reservists' groups said the plan ran counter to Ayzenkot's 'conscription for all' pledge; Ayzenkot agreed to review results within four months and drop the plan if it failed."
     },
     {
       "num": 7,
       "id": "story-06",
-      "section": "Israel",
-      "title": "Netanyahu, Now in Opposition, Says He Would Back an Iran Strike",
+      "section": "Region",
+      "title": "Mamdani and Council Strike Amazon Delivery Deal; Vote Set for Dec. 17",
       "file": "07-story-06.mp3",
-      "duration": 22.56,
-      "text": "Netanyahu, in his first interview as opposition leader on Channel fourteen, said it was 'a difficult day, but a good day' and promised his road back to power 'will not be long,' adding that the fate of the Ayzenkot government is 'to fall,' the Times of Israel reported. He said it is 'not too late' to attack Iran and that he would support it fully, even acting alone if necessary, and that he would brief Ayzenkot on threats at their handover meeting on Friday."
+      "duration": 49.22,
+      "text": "Mayor Zohran Mamdani and City Council Speaker Julie Menin reached an amended compromise on Wednesday evening on the Delivery Protection Act, the bill set to upend Amazon's delivery business in New York, with a vote set for December seventeenth, the Journal reported. The compromise drops the strict direct-hire mandate. Amazon can hire drivers directly, use common carriers such as UPS and FedEx, use Amazon Flex gig drivers, or use third-party Delivery Service Partners with independent authority over routes, hiring and discipline. New York would be the first U S city to license and regulate last-mile e-commerce delivery. Amazon had campaigned warning the bill could add up to five dollars per order - about six hundred sixty-four dollars a year for a typical customer - and cost jobs. Other progressive cities are now looking to Mamdani as a model for cracking down on large tech firms."
     },
     {
       "num": 8,
       "id": "story-07",
-      "section": "Chareidi World",
-      "title": "UTJ Faces a 10-Day Clock to Sign Its Supplementary Deal",
+      "section": "Tech",
+      "title": "Anthropic and OpenAI Bankroll a $240 Million San Francisco Housing Fund",
       "file": "08-story-07.mp3",
-      "duration": 62.74,
-      "text": "United Toerah Judaism can quit Prime Minister Ayzenkot's coalition without advance notice if a supplementary agreement with his Yahshar party is not signed within ten days of Thursday's swearing-in, a deadline around December twentieth, according to Maariv as reported by JFeed and the Jerusalem Post. The open issues include permanent funding in the base budget, public transportation, housing, employment, religious services, rabbinical courts, tax credit points, health, food security, welfare and the Savings for Every Child program. The coalition deal U T J signed Wednesday secures about NIS two.three billion for ha-ray-dee institutions, including NIS one.four billion a year for yesheevas in twenty twenty-seven and twenty twenty-eight, and gives U T J veto power over legislation on religion and state, the Times of Israel reported. The government must also pass Basic Law: Service within ninety days. Two U T J M Ks, Meir Pohroosh and Eliyakim Stark, did not sign and broke with the party to vote against the government, yesheeva World News reported."
+      "duration": 61.38,
+      "text": "Anthropic and OpenAI got together to help bankroll a two hundred forty million dollars fund to jumpstart residential construction in San Francisco, a city undergoing an acute housing crisis, the Journal reported. The San Francisco Housing Catalyst Fund, announced on Thursday, pairs one hundred million dollars from Anthropic and one hundred million dollars from OpenAI with forty million dollars from philanthropic individuals and nonprofits, and aims to underwrite as many as two thousand five hundred already-approved homes stalled by construction costs and interest rates. Only five hundred forty-five homes were built in San Francisco in twenty twenty-six, the fewest in at least two decades and down from more than five thousand in twenty twenty, while asking rents are up nearly twenty percent since twenty twenty-four, surpassing New York City. The fund, overseen by the Housing Accelerator Fund, will mostly make low-interest loans, with about eighty percent of the capital going to market-rate housing; its first investment is Alma Cove, a one hundred home affordable senior community on Treasure Island."
     },
     {
       "num": 9,
       "id": "story-08",
-      "section": "Region",
-      "title": "NYC Council to Vote Dec. 17 on Bill Reshaping Amazon Deliveries",
+      "section": "Other Notable",
+      "title": "UFC Fight-Fixing Charges Unsealed in Brooklyn",
       "file": "09-story-08.mp3",
-      "duration": 33.53,
-      "text": "New York City leaders are on the brink of passing a bill that could force major changes to Amazon's delivery model in the nation's largest city, the Journal reported. The Council filed an amended Delivery Protection Act on Thursday after Mayor Zohran Mamdani and the Council reached a deal, with a vote set for December seventeenth where it is likely to pass, Gothamist reported. Amazon said it still opposes the bill, which it says targets a single operating model and the small businesses that run it, CNBC reported. The Council says New York would become the first city to license and regulate delivery companies."
+      "duration": 60.98,
+      "text": "Elsewhere, Federal prosecutors charged multiple UFC fighters with fixing bouts to aid bettors, a scandal in a sport that has closely aligned itself with the White House, the Journal reported. The indictment, unsealed on Thursday in Brooklyn federal court, charges former fighter-turned-coach James Krause, fighters Darrick Minner and Jeffrey Molina, and gamblers Brett Steigh and Shalom 'Shay' Weingarten, with fighter Isaac Dulgarian charged separately and expected to enter a plea. Prosecutors say the scheme ran from January twenty twenty-two to May twenty twenty-six: Minner agreed to throw his November fifth, twenty twenty-two fight against Shayilan Nuerdanbieke for a one hundred fifty thousand dollars bribe, and Dulgarian agreed in November twenty twenty-five to take more than two hundred thousand dollars to throw a fight. The defendants also allegedly tried to bribe UFC judges. Each faces up to twenty years on wire fraud conspiracy, five years on sports bribery and twenty years on money laundering conspiracy. The UFC said it cut ties with Krause and released Minner in twenty twenty-two, Molina in twenty twenty-three and Dulgarian in twenty twenty-five."
     },
     {
       "num": 10,
       "id": "story-09",
-      "section": "Region",
-      "title": "Jewish Leaders Sit Out Mamdani's First Gracie Mansion Hanukkah Party",
+      "section": "Other Notable",
+      "title": "Don McLean, Voice of 'American Pie,' Dies at 81",
       "file": "10-story-09.mp3",
-      "duration": 32.09,
-      "text": "Mayor Mamdani hosted his first Hah-noo-kah reception at Gracie Mansion on Thursday, the seventh night, with Rabbi Roly Matalon of B'nai Jeshurun leading the menorah lighting, the New York Jewish Week reported. A number of Jewish leaders and organizations sat out over his rhetoric about Israel, while progressive Jewish groups packed the room. Mamdani said rising antisemitism has brought pain and fear and pointed to the mayor's office to combat antisemitism and more hate-crime prevention funding. He also briefly miscounted the nights of the holiday before guests corrected him."
+      "duration": 35.42,
+      "text": "Don McLean, the singer-songwriter best known for his one thousand nine hundred seventy-one hit 'American Pie,' died on Thursday at the age of eighty-one, Reuters reported. McLean died at Desert Regional Medical Center in Palm Springs, California, of cardiac arrest brought on by complications of heart disease, his representative Kirt Webster confirmed. 'American Pie,' an eight-and-a-half-minute folk rock song about the February third, nineteen fifty-nine plane crash that killed Buddy Holly, Ritchie Valens and J.P. 'The Big Bopper' Richardson, became one of the defining songs of its era. McLean was also known for 'Vincent' and 'And I Love You So.'"
     },
     {
       "num": 11,
       "id": "story-10",
-      "section": "Tech",
-      "title": "Nvidia Says It Will Own the Systems It Sends to Regional Clouds",
+      "section": "Other Notable",
+      "title": "Mangione Can Face State Murder Trial, Judge Rules",
       "file": "11-story-10.mp3",
-      "duration": 32.54,
-      "text": "Nvidia CEO Jensen Huang told the House Intelligence Committee in a closed-door hearing that the company will retain ownership of the computer systems it supplies to regional cloud providers, with physical inspections and end-user disclosure, The Verge reported from his prepared remarks. Huang said the model would have addressed the Megaspeed diversion case because a cloud provider cannot resell systems it does not own, and that Nvidia will offer its newest Vera Rubin chips to regional clouds only under it. He apologized for his affair and for how he handled his devices."
+      "duration": 50.65,
+      "text": "A New York judge cleared the way for Luigi Mangione to stand trial for murder in state court despite his guilty plea to federal charges in connection with the killing of UnitedHealthcare Chief Executive Brian Thompson, the Journal reported. Manhattan Supreme Court Justice Gregory Carro ruled on Thursday that the state murder and weapons case can proceed, rejecting double-jeopardy arguments after Mangione's August guilty plea to two federal stalking charges, in which he admitted killing Thompson in Manhattan on December fourth, twenty twenty-four. Carro wrote that the stalking statutes protect people from fear, intimidation and harassment, while the homicide statute addresses the intentional causing of death. The state trial is set for February ninth, twenty twenty-seven; Mangione's federal sentencing is December eighteenth, with prosecutors seeking life and the defense requesting no more than twenty-five years."
     },
     {
       "num": 12,
-      "id": "story-11",
-      "section": "Tech",
-      "title": "Grok Bot Arrives on Apple Watch With Voice Calling",
-      "file": "12-story-11.mp3",
-      "duration": 27.48,
-      "text": "Grok Bot, the A I agent from SpaceX Super Intelligence, formerly xAI, now has an Apple Watch app that lets users call their bots by voice from the wrist, with mute and end-call controls and replies shown as text, Gadgets three hundred sixty reported, citing the team's post on X. The app needs watchOS twenty-six.zero or later and an updated Grok Bot mobile app. Gadgets three hundred sixty noted that Claude and Muse recently came to the Apple Watch as well."
-    },
-    {
-      "num": 13,
-      "id": "story-12",
-      "section": "Other Notable",
-      "title": "Judge Clears Mangione State Murder Trial Despite Federal Plea",
-      "file": "13-story-12.mp3",
-      "duration": 29.78,
-      "text": "Elsewhere, a New York judge cleared the way for Luigi Mangione to stand trial for murder in state court despite his guilty plea to federal charges in connection with the killing of UnitedHealthcare Chief Executive Brian Thompson, the Journal reported. Judge Gregory Carro rejected the double-jeopardy argument on Thursday, saying he was not persuaded by the defense. Mangione is due to be sentenced in federal court on December eighteenth, and a state conviction could add up to life in prison, Bloomberg Law reported."
-    },
-    {
-      "num": 14,
-      "id": "story-13",
-      "section": "Other Notable",
-      "title": "Former UFC Fighters Charged With Rigging Bouts for Gamblers",
-      "file": "14-story-13.mp3",
-      "duration": 34.87,
-      "text": "Federal prosecutors charged multiple UFC fighters with fixing bouts to aid bettors, a scandal in a sport that has closely aligned itself with the White House, the Journal reported. CBS News said an unsealed Eastern District of New York indictment alleges former fighters took part in a scheme to benefit two men who allegedly run illegal gambling rings. BBC Sport named James Krause, Jeff Molina and Darrick Minner among those accused; prosecutors said Isaac Dulgarian will plead guilty. The charges cover roughly January twenty twenty-two to May twenty twenty-six, and none of the men had appeared in court yet."
-    },
-    {
-      "num": 15,
-      "id": "story-14",
-      "section": "Other Notable",
-      "title": "Don McLean, Singer of 'American Pie,' Dies at 81",
-      "file": "15-story-14.mp3",
-      "duration": 16.68,
-      "text": "Don McLean, the singer-songwriter whose 'American Pie' became a nostalgic anthem for generations, died Thursday at eighty-one of cardiac arrest, AP reported. The New Rochelle native's boyhood memory of Buddy Holly's death helped inspire the song, according to the announcement on his website."
-    },
-    {
-      "num": 16,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "16-weather.mp3",
-      "duration": 42.89,
+      "file": "12-weather.mp3",
+      "duration": 42.83,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Mostly sunny, with a high near forty-two. West wind five to ten miles per hour. Tonight: Mostly clear, with a low around thirty-three. South wind five to ten miles per hour. On Saturday, mostly sunny, high near fifty-five. Saturday Night, light rain, low around forty. On Sunday, light rain then mostly cloudy, high near forty-five. Sunday Night, mostly cloudy then a slight chance of light snow, low around thirty. On Monday, a chance of light snow, high near thirty-eight. Monday Night, a chance of rain and snow, low around twenty-seven. On Tuesday, a chance of light snow, high near thirty-six. Tuesday Night, a slight chance of light snow then partly cloudy, low around twenty-three. On Wednesday, mostly sunny, high near thirty-seven.",
       "periods": [
         {
@@ -211,12 +175,12 @@
       ]
     },
     {
-      "num": 17,
+      "num": 13,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "17-signoff.mp3",
-      "duration": 2.69,
+      "file": "13-signoff.mp3",
+      "duration": 2.63,
       "text": "That's the latest from S B R News."
     }
   ]
