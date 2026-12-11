@@ -309,11 +309,11 @@
    "front": "2026-12-07-night-pilot/front.html"
   },
   {
-   "slug": "2026-12-08-late",
+   "slug": "2026-12-08-morning",
    "date": "2026-12-08",
-   "mode": "late",
-   "label": "Late",
-   "front": "2026-12-08-late/front.html"
+   "mode": "morning",
+   "label": "Morning",
+   "front": "2026-12-08-morning/front.html"
   },
   {
    "slug": "2026-12-08-noon",
@@ -321,13 +321,6 @@
    "mode": "noon",
    "label": "Noon",
    "front": "2026-12-08-noon/front.html"
-  },
-  {
-   "slug": "2026-12-08-afternoon",
-   "date": "2026-12-08",
-   "mode": "afternoon",
-   "label": "Afternoon",
-   "front": "2026-12-08-afternoon/front.html"
   },
   {
    "slug": "2026-12-08-evening",
@@ -344,11 +337,18 @@
    "front": "2026-12-08-night/front.html"
   },
   {
-   "slug": "2026-12-09-late",
-   "date": "2026-12-09",
+   "slug": "2026-12-08-afternoon",
+   "date": "2026-12-08",
+   "mode": "afternoon",
+   "label": "Afternoon",
+   "front": "2026-12-08-afternoon/front.html"
+  },
+  {
+   "slug": "2026-12-08-late",
+   "date": "2026-12-08",
    "mode": "late",
    "label": "Late",
-   "front": "2026-12-09-late/front.html"
+   "front": "2026-12-08-late/front.html"
   },
   {
    "slug": "2026-12-09-morning",
@@ -365,13 +365,6 @@
    "front": "2026-12-09-noon/front.html"
   },
   {
-   "slug": "2026-12-09-afternoon",
-   "date": "2026-12-09",
-   "mode": "afternoon",
-   "label": "Afternoon",
-   "front": "2026-12-09-afternoon/front.html"
-  },
-  {
    "slug": "2026-12-09-evening",
    "date": "2026-12-09",
    "mode": "evening",
@@ -386,11 +379,32 @@
    "front": "2026-12-09-night/front.html"
   },
   {
-   "slug": "2026-12-10-late",
-   "date": "2026-12-10",
+   "slug": "2026-12-09-afternoon",
+   "date": "2026-12-09",
+   "mode": "afternoon",
+   "label": "Afternoon",
+   "front": "2026-12-09-afternoon/front.html"
+  },
+  {
+   "slug": "2026-12-09-late",
+   "date": "2026-12-09",
    "mode": "late",
    "label": "Late",
-   "front": "2026-12-10-late/front.html"
+   "front": "2026-12-09-late/front.html"
+  },
+  {
+   "slug": "2026-12-10-morning",
+   "date": "2026-12-10",
+   "mode": "morning",
+   "label": "Morning",
+   "front": "2026-12-10-morning/front.html"
+  },
+  {
+   "slug": "2026-12-10-noon",
+   "date": "2026-12-10",
+   "mode": "noon",
+   "label": "Noon",
+   "front": "2026-12-10-noon/front.html"
   },
   {
    "slug": "2026-12-10-night",
@@ -398,6 +412,27 @@
    "mode": "night",
    "label": "Night",
    "front": "2026-12-10-night/front.html"
+  },
+  {
+   "slug": "2026-12-10-afternoon",
+   "date": "2026-12-10",
+   "mode": "afternoon",
+   "label": "Afternoon",
+   "front": "2026-12-10-afternoon/front.html"
+  },
+  {
+   "slug": "2026-12-10-late",
+   "date": "2026-12-10",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-10-late/front.html"
+  },
+  {
+   "slug": "2026-12-11-morning",
+   "date": "2026-12-11",
+   "mode": "morning",
+   "label": "Morning",
+   "front": "2026-12-11-morning/front.html"
   },
   {
    "slug": "2026-12-11-late",
