@@ -1,0 +1,223 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-11",
+  "date_display": "Friday, December 11, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 510.73,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.09,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-11.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Stocks Plunge on Fear the Fed Will Kill the Rally",
+      "file": "02-story-01.mp3",
+      "duration": 42.12,
+      "text": "Major U S stock indexes all fell about three percent on Thursday as investors acted on fears that further interest-rate increases sufficient to slow growth might suffocate the four-year market rally, the Journal reported. The Dow dropped one,five hundred eighty-six.fifty-eight points, or three point one three percent, to forty-nine,one hundred forty-eight.fifty-nine, its worst day since November fifth; the S and P five hundred fell two point nine one percent and the Nasdaq three point zero three percent, CNBC reported. The Fed raised its benchmark rate a quarter point on Wednesday and signaled at least two more increases in twenty twenty-seven. Nscale's decision to pause construction of a West Virginia data center tied to Anthropic added to worries about the A I buildout, CBS News reported."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Cheaper Fuel Cools Inflation, but Not Enough",
+      "file": "03-story-02.mp3",
+      "duration": 28.37,
+      "text": "Falling energy costs helped consumer prices edge lower in November from the prior month, but broader inflation trends that prompted the Fed to raise rates on Wednesday remain stubbornly persistent, the Journal reported. Prices fell zero point one percent from October and rose three point seven percent from a year earlier, both in line with forecasts, CNBC reported. AP said food and rent costs kept pressure on household budgets, with inflation still far above the Fed's two percent target."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Senate Set to Vote on Stopgap Hours Before Shutdown Deadline",
+      "file": "04-story-03.mp3",
+      "duration": 33.7,
+      "text": "Senate Majority Leader John Thune dropped a megabill plan, setting up a vote no later than Friday on a narrow measure to keep the government funded into March. Reuters said a procedural vote was scheduled for late Friday morning, ahead of a midnight deadline, with strong bipartisan support expected. The House-passed bill funds most agencies at current levels through March nineteenth and carries full-year funding for Veterans Affairs, military construction and the legislative branch, NPR reported. Thune said he still hopes to pass defense and farm bills before lawmakers leave for the year-end break next week."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Putin Cites Fake Transcript to Justify Kaliningrad Buildup",
+      "file": "05-story-04.mp3",
+      "duration": 30.98,
+      "text": "Putin raised the specter of Russia's nuclear arsenal to deter enemies as he invoked a fake transcript of a call between European leaders to justify adding military assets to NATO's borders, the Journal reported. At his year-end news conference on Thursday he vowed to strengthen the defense of Kaliningrad. French President Emmanuel Macron and British Prime Minister Andy Burnham have denied the purported call in a joint statement. The Guardian described Putin's remarks as a veiled nuclear threat made while he doubled down on the war in Ukraine."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Takes Office After Knesset Ousts Netanyahu",
+      "file": "06-story-05.mp3",
+      "duration": 32.62,
+      "text": "Gadi Ayzenkot became Israel's prime minister on Thursday night after the Kuh-nesset approved his government fifty-eight to fifty, ending Benjamin Netanyahu's long tenure. The Journal said the diverse government has promised to try to restore the country's international standing. At its first meeting late Thursday the new cabinet approved an eight-member security cabinet, the Times of Israel reported. Ayzenkot then visited the Western Wall and on Friday spoke with President Trump, who told Axios he had invited him to the White House, though Ayzenkot's office did not mention an invitation."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Netanyahu, Now in Opposition, Says He Would Back an Iran Strike",
+      "file": "07-story-06.mp3",
+      "duration": 22.56,
+      "text": "Netanyahu, in his first interview as opposition leader on Channel fourteen, said it was 'a difficult day, but a good day' and promised his road back to power 'will not be long,' adding that the fate of the Ayzenkot government is 'to fall,' the Times of Israel reported. He said it is 'not too late' to attack Iran and that he would support it fully, even acting alone if necessary, and that he would brief Ayzenkot on threats at their handover meeting on Friday."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "UTJ Faces a 10-Day Clock to Sign Its Supplementary Deal",
+      "file": "08-story-07.mp3",
+      "duration": 62.74,
+      "text": "United Toerah Judaism can quit Prime Minister Ayzenkot's coalition without advance notice if a supplementary agreement with his Yahshar party is not signed within ten days of Thursday's swearing-in, a deadline around December twentieth, according to Maariv as reported by JFeed and the Jerusalem Post. The open issues include permanent funding in the base budget, public transportation, housing, employment, religious services, rabbinical courts, tax credit points, health, food security, welfare and the Savings for Every Child program. The coalition deal U T J signed Wednesday secures about NIS two.three billion for ha-ray-dee institutions, including NIS one.four billion a year for yesheevas in twenty twenty-seven and twenty twenty-eight, and gives U T J veto power over legislation on religion and state, the Times of Israel reported. The government must also pass Basic Law: Service within ninety days. Two U T J M Ks, Meir Pohroosh and Eliyakim Stark, did not sign and broke with the party to vote against the government, yesheeva World News reported."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "NYC Council to Vote Dec. 17 on Bill Reshaping Amazon Deliveries",
+      "file": "09-story-08.mp3",
+      "duration": 33.53,
+      "text": "New York City leaders are on the brink of passing a bill that could force major changes to Amazon's delivery model in the nation's largest city, the Journal reported. The Council filed an amended Delivery Protection Act on Thursday after Mayor Zohran Mamdani and the Council reached a deal, with a vote set for December seventeenth where it is likely to pass, Gothamist reported. Amazon said it still opposes the bill, which it says targets a single operating model and the small businesses that run it, CNBC reported. The Council says New York would become the first city to license and regulate delivery companies."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Region",
+      "title": "Jewish Leaders Sit Out Mamdani's First Gracie Mansion Hanukkah Party",
+      "file": "10-story-09.mp3",
+      "duration": 32.09,
+      "text": "Mayor Mamdani hosted his first Hah-noo-kah reception at Gracie Mansion on Thursday, the seventh night, with Rabbi Roly Matalon of B'nai Jeshurun leading the menorah lighting, the New York Jewish Week reported. A number of Jewish leaders and organizations sat out over his rhetoric about Israel, while progressive Jewish groups packed the room. Mamdani said rising antisemitism has brought pain and fear and pointed to the mayor's office to combat antisemitism and more hate-crime prevention funding. He also briefly miscounted the nights of the holiday before guests corrected him."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Nvidia Says It Will Own the Systems It Sends to Regional Clouds",
+      "file": "11-story-10.mp3",
+      "duration": 32.54,
+      "text": "Nvidia CEO Jensen Huang told the House Intelligence Committee in a closed-door hearing that the company will retain ownership of the computer systems it supplies to regional cloud providers, with physical inspections and end-user disclosure, The Verge reported from his prepared remarks. Huang said the model would have addressed the Megaspeed diversion case because a cloud provider cannot resell systems it does not own, and that Nvidia will offer its newest Vera Rubin chips to regional clouds only under it. He apologized for his affair and for how he handled his devices."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Tech",
+      "title": "Grok Bot Arrives on Apple Watch With Voice Calling",
+      "file": "12-story-11.mp3",
+      "duration": 27.48,
+      "text": "Grok Bot, the A I agent from SpaceX Super Intelligence, formerly xAI, now has an Apple Watch app that lets users call their bots by voice from the wrist, with mute and end-call controls and replies shown as text, Gadgets three hundred sixty reported, citing the team's post on X. The app needs watchOS twenty-six.zero or later and an updated Grok Bot mobile app. Gadgets three hundred sixty noted that Claude and Muse recently came to the Apple Watch as well."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "Judge Clears Mangione State Murder Trial Despite Federal Plea",
+      "file": "13-story-12.mp3",
+      "duration": 29.78,
+      "text": "Elsewhere, a New York judge cleared the way for Luigi Mangione to stand trial for murder in state court despite his guilty plea to federal charges in connection with the killing of UnitedHealthcare Chief Executive Brian Thompson, the Journal reported. Judge Gregory Carro rejected the double-jeopardy argument on Thursday, saying he was not persuaded by the defense. Mangione is due to be sentenced in federal court on December eighteenth, and a state conviction could add up to life in prison, Bloomberg Law reported."
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Other Notable",
+      "title": "Former UFC Fighters Charged With Rigging Bouts for Gamblers",
+      "file": "14-story-13.mp3",
+      "duration": 34.87,
+      "text": "Federal prosecutors charged multiple UFC fighters with fixing bouts to aid bettors, a scandal in a sport that has closely aligned itself with the White House, the Journal reported. CBS News said an unsealed Eastern District of New York indictment alleges former fighters took part in a scheme to benefit two men who allegedly run illegal gambling rings. BBC Sport named James Krause, Jeff Molina and Darrick Minner among those accused; prosecutors said Isaac Dulgarian will plead guilty. The charges cover roughly January twenty twenty-two to May twenty twenty-six, and none of the men had appeared in court yet."
+    },
+    {
+      "num": 15,
+      "id": "story-14",
+      "section": "Other Notable",
+      "title": "Don McLean, Singer of 'American Pie,' Dies at 81",
+      "file": "15-story-14.mp3",
+      "duration": 16.68,
+      "text": "Don McLean, the singer-songwriter whose 'American Pie' became a nostalgic anthem for generations, died Thursday at eighty-one of cardiac arrest, AP reported. The New Rochelle native's boyhood memory of Buddy Holly's death helped inspire the song, according to the announcement on his website."
+    },
+    {
+      "num": 16,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "16-weather.mp3",
+      "duration": 42.89,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Mostly sunny, with a high near forty-two. West wind five to ten miles per hour. Tonight: Mostly clear, with a low around thirty-three. South wind five to ten miles per hour. On Saturday, mostly sunny, high near fifty-five. Saturday Night, light rain, low around forty. On Sunday, light rain then mostly cloudy, high near forty-five. Sunday Night, mostly cloudy then a slight chance of light snow, low around thirty. On Monday, a chance of light snow, high near thirty-eight. Monday Night, a chance of rain and snow, low around twenty-seven. On Tuesday, a chance of light snow, high near thirty-six. Tuesday Night, a slight chance of light snow then partly cloudy, low around twenty-three. On Wednesday, mostly sunny, high near thirty-seven.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "42F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "33F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Saturday",
+          "temp": "55F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "40F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Light Rain then Mostly Cloudy"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "27F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "23F",
+          "short": "Slight Chance Light Snow then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "37F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "17-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
