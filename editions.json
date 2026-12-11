@@ -386,13 +386,6 @@
    "front": "2026-12-09-night/front.html"
   },
   {
-   "slug": "2026-12-10-morning",
-   "date": "2026-12-10",
-   "mode": "morning",
-   "label": "Morning",
-   "front": "2026-12-10-morning/front.html"
-  },
-  {
    "slug": "2026-12-10-late",
    "date": "2026-12-10",
    "mode": "late",
@@ -400,18 +393,11 @@
    "front": "2026-12-10-late/front.html"
   },
   {
-   "slug": "2026-12-10-noon",
+   "slug": "2026-12-10-night",
    "date": "2026-12-10",
-   "mode": "noon",
-   "label": "Noon",
-   "front": "2026-12-10-noon/front.html"
-  },
-  {
-   "slug": "2026-12-10-afternoon",
-   "date": "2026-12-10",
-   "mode": "afternoon",
-   "label": "Afternoon",
-   "front": "2026-12-10-afternoon/front.html"
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-12-10-night/front.html"
   }
  ]
 }
