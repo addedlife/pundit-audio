@@ -50,6 +50,13 @@
    "front": "2026-12-11-morning/front.html"
   },
   {
+   "slug": "2026-12-11-noon",
+   "date": "2026-12-11",
+   "mode": "noon",
+   "label": "Noon",
+   "front": "2026-12-11-noon/front.html"
+  },
+  {
    "slug": "2026-12-11-late",
    "date": "2026-12-11",
    "mode": "late",
