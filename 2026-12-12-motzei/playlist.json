@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-12",
+  "date_display": "Saturday, December 12, 2026",
+  "slot": "motzei",
+  "label": "Motzei Shabbos Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 463.24,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Motzei Shabbos Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.49,
+      "text": "This ... is SBR News. Your Motzei Shabbos Brief for 2026-12-12.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump Signs Funding Bill After Senate Passes It 82-14",
+      "file": "02-story-01.mp3",
+      "duration": 46.54,
+      "text": "The Senate passed a stopgap spending bill to keep the government funded into March and avert a shutdown over the holidays. President Donald Trump told reporters on Saturday, December twelfth, that he had signed the continuing resolution, USA Today reported, after the Senate approved it eighty-two to fourteen just hours before midnight on Friday. The bill funds most federal agencies through March nineteenth, and the Veterans Affairs Department, military construction and the legislative branch through fiscal twenty twenty-seven, the Journal reported. Final passage was held up for hours Friday after Senator Rick Scott of Florida insisted on a commitment for a vote on making daylight-saving time permanent; he dropped the demand after speaking with Trump and Senate Majority Leader John Thune, while saying he still expects that vote before the end of the year."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Trump Says Putin Agreed to Holiday Ceasefires, Prisoner Swap",
+      "file": "03-story-02.mp3",
+      "duration": 55.35,
+      "text": "President Donald Trump said Russian President Vladimir Putin agreed on Friday to a pair of holiday ceasefires in Ukraine and completed arrangements for an exchange of thousands of Russian and Ukrainian prisoners next week, the Associated Press reported. The ceasefires cover the New Year's holiday from December thirty-first through January second and Orthodox Christmas from January sixth through January eighth, with a further break on December twenty-fourth, twenty-five and twenty-six being considered by both sides. The exchange, agreed in negotiations in Abu Dhabi, will allow three thousand four hundred four prisoners, half from Russia and half from Ukraine, to return home on December fifteenth and sixteen, Putin aide Yuri Ushakov said. Ukrainian President Volodymyr Zelenskyy said he also spoke with Trump for more than fifty minutes about the ceasefires and the swap. Putin separately said Trump had agreed to free a Russian journalist arrested by the Department of Homeland Security this month."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Serbia Explosives Plant Blasts Kill Seven, Injure 1,300",
+      "file": "04-story-03.mp3",
+      "duration": 46.48,
+      "text": "A series of blasts at a Serbian defence facility killed seven people and injured one thousand three hundred early on Saturday, Reuters reported. An early official count put the injured at seven hundred, with others killed, Luka Causic, head of the interior ministry's department for emergency situations, said on Saturday. The blasts ripped through an explosives manufacturing plant in Baric, about twelve miles southwest of Belgrade, causing mass injuries and evacuations, Reuters reported. The complex is the sole plant of Prva Iskra-Namenska Proizvodnja, a critical supplier that makes high explosives including TNT, RDX and HMX for Serbia's defence industry. The site was heavily damaged in NATO airstrikes in nineteen ninety-nine and has suffered multiple deadly industrial blasts over the decades."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Rival Tel Aviv Rallies Mark Eisenkot's First Weekend",
+      "file": "05-story-04.mp3",
+      "duration": 53.31,
+      "text": "Thousands of supporters of Prime Minister Gadi Ayzenkot celebrated his new government at Hostages Square in Tel Aviv on Saturday night, while a smaller group backing Benjamin Netanyahu blocked the Ayalon Highway and vowed to overthrow it, the Associated Press reported. Police said sixteen anti-government protesters were arrested following violent disturbances, stone-throwing and attacks on police officers, and at least four officers were injured. The pro-government rally, titled Yes for Change, No for Hatred, was led by families of former hostages and bereaved families of October seventh, who pressed Ayzenkot to establish the state commission of inquiry he has pledged, expected as early as this week. Netanyahu did not attend the rival protest but called Ayzenkot's government, in a video message, the most dangerous government in Israel's history. On Saturday Ayzenkot also named Ron Prosor, Israel's ambassador to Germany, as ambassador to the United States."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Liberman Predicts Shas Will Join; Deri Says No Way",
+      "file": "06-story-05.mp3",
+      "duration": 48.09,
+      "text": "Defense Minister Avigdor Liberman said on Saturday he expects Shahs to join Prime Minister Gadi Ayzenkot's government within the next month or two, after United Toerah Judaism entered the coalition and broke its longstanding alliance with Benjamin Netanyahu. In an interview with Maariv, Liberman said additional ministerial portfolios remained available for the party led by Aryeh Deri, and that once Shahs understands the coalition is here to stay for four years, it will join as well. Deri ruled that out on Saturday night, saying Shahs made an absolute commitment not to enter and not to accept positions, and that he himself has resigned from the Kuh-nesset and will accept no post. He said Shahs would still support from the opposition a beneficial conscription law regulating the status of Toerah students, in line with the ruling of its Council of Toerah Sages."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Region",
+      "title": "Family of Slain Subway Chef Arrives for Funeral",
+      "file": "07-story-06.mp3",
+      "duration": 29.96,
+      "text": "The family of a Chinese immigrant who died after being beaten by teenagers on a New York City subway has arrived in the United States and will attend his funeral, President Donald Trump said on Saturday, Reuters reported. Trump said in a social media post that it was his great honor to bring the family of Jacky Liang to the United States, that they had just arrived and would be at the funeral on Friday, and he thanked Chinese President Xi Jinping for making it possible. The killing has become a flashpoint over transit safety and youth crime in the city."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Musk Builds 64-Foot Wall to Quiet Colossus Data Centers",
+      "file": "08-story-07.mp3",
+      "duration": 40.88,
+      "text": "SpaceX plans to build a six-story, sixty-four foot wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers, which power the Grok chatbot, TechCrunch reported on Friday. Southaven Mayor Darren Musselwhite said the wall is meant to reduce noise and is expected to be operational by the end of January. Neighbors have complained about the noise for well over a year and have filed a lawsuit alleging near-constant noise, while the company has reportedly offered to buy some neighbors out of their homes. A recent MIT study found nitrogen oxide emissions around Colossus two average eight hundred seventy kilograms per hour, nineteen times what gas turbines with standard emissions controls would be expected to release, TechCrunch reported."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Trump Holds Saudi Nuclear Deal to Israel Normalization",
+      "file": "09-story-08.mp3",
+      "duration": 43.92,
+      "text": "Elsewhere, Trump is insisting that Saudi Arabia establish diplomatic relations with Israel before it can access U S civil nuclear technology. A senior U S official told the Journal on Friday that the deal's finalization is subject to Saudi Arabia joining the Abraham Accords, and that the final step, an exchange of notes, has not occurred and will not occur until Saudi Arabia satisfies that requirement. The stipulation was not in the text of the so-called one hundred twenty-three Agreement sent to Congress in August, and the Senate on Tuesday rejected a resolution that would have blocked it. Saudi Arabia has not signed the accords because it wants an irreversible path to a Palestinian state before recognizing Israel. The deal calls for AP1000 reactors worth tens of billions of dollars, benefiting Westinghouse."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Gunman Kills One in Targeted Milwaukee Mosque Attack",
+      "file": "10-story-09.mp3",
+      "duration": 44.2,
+      "text": "A nineteen year-old man fatally shot a person and wounded another in what police said was a targeted attack at a Milwaukee mosque. The gunman later died at a hospital. The shooting began shortly after one o'clock in the afternoon Friday in the parking lot of the Milwaukee Islamic Dawah Center during Friday prayer, and a volunteer security guard shot the attacker, CNN reported. Dawud Alston, twenty-one, who was volunteering as a security guard for the first time, was killed, and Antonio McGee, forty, was wounded. Police recovered multiple firearms and ballistic armor with a swastika on it, and the FBI is assisting the investigation. More than seven hundred fifty thousand dollars had been raised by Saturday afternoon for funeral, medical and family support costs. President Trump on Saturday praised the man who killed the shooter."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 46.39,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Rain showers likely. Mostly cloudy, with a low around thirty-seven. Southwest wind ten to twenty miles per hour, with gusts as high as thirty-five miles per hour. Chance of precipitation is sixty percent. Sunday: Partly sunny, with a high near forty-five. West wind five to ten miles per hour. Sunday Night, mostly cloudy, low around thirty. On Monday, light snow, high near thirty-seven. Monday Night, light snow, low around twenty-seven. On Tuesday, a slight chance of light snow, high near thirty-five. Tuesday Night, a slight chance of light snow then partly cloudy, low around twenty. On Wednesday, sunny, high near thirty-four. Wednesday Night, a chance of light snow, low around twenty-four. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-six.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "37F",
+          "short": "Rain Showers Likely"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "37F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "27F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "20F",
+          "short": "Slight Chance Light Snow then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "34F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "24F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
