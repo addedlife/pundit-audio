@@ -71,6 +71,13 @@
    "front": "2026-12-12-motzei/front.html"
   },
   {
+   "slug": "2026-12-13-morning",
+   "date": "2026-12-13",
+   "mode": "morning",
+   "label": "Morning",
+   "front": "2026-12-13-morning/front.html"
+  },
+  {
    "slug": "2026-12-13-late",
    "date": "2026-12-13",
    "mode": "late",
