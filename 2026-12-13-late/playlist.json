@@ -1,0 +1,178 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-13",
+  "date_display": "Sunday, December 13, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 513.28,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.95,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-13.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Democrats Finish With 260 House Seats as GOP Wins Louisiana Runoffs",
+      "file": "02-story-01.mp3",
+      "duration": 53.61,
+      "text": "Republican House candidates Gabe Firment and Blake Miguez prevailed in runoff elections in Louisiana on Saturday, the Associated Press said, a rare piece of good news for the GOP, which was swamped by a blue wave in the midterms. With the final House races now finished, the balance of power in the next Congress is set. Democrats will have a majority of two hundred sixty to one hundred seventy-five, their largest since the nineteen ninety election. The big pickups will help support Democrats' agenda, with plans to investigate President Trump and his family, reverse planned Medicaid spending cuts and reviving expired health-insurance subsidies. In Louisiana, Firment will fill the seat being vacated by Republican Senator-elect Julia Letlow, while Miguez will succeed Democratic Representative Cleo Fields, who declined to run again after his district was redrawn. The result marked one of the largest swings, a net of forty-five seats, in the past thirty years, the Journal reported."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Serbia Blast Toll Rises to 11 Dead, 1,772 Seeking Hospital Help",
+      "file": "03-story-02.mp3",
+      "duration": 57.03,
+      "text": "Serbia declared three days of mourning starting Sunday after a series of powerful blasts at an explosives factory early Saturday killed at least eleven people and injured more than one thousand seven hundred, the Associated Press reported in an update Saturday night. Outgoing Prime Minister Djuro Macut said one thousand seven hundred seventy-two people had sought help in hospitals. The first blast occurred around three forty in the morning at the Prva Iskra Baric factory in Baric, eighteen miles from Belgrade, and a two.eight magnitude tremor was detected. Defense Minister Bratislav Gasic said authorities were not excluding any possible causes, including sabotage, and Serbia's prosecutor for organized crime was investigating with the police and army. The factory complex on the bank of the Sava River appeared leveled, the town of about six thousand was evacuated, and the injured included forty-one children, the Health Ministry said. The blast came during a political transition after a student movement defeated the long-ruling government in an October election."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Houthis Claim Five Attacks on Saudi Port and Oil Pipeline",
+      "file": "04-story-03.mp3",
+      "duration": 35.66,
+      "text": "Yemen's Houthis said on Saturday they had carried out five operations against Saudi targets, including Jeddah's port and a pumping station on the kingdom's East-West oil pipeline, according to the group's military spokesperson, Reuters reported. There was no immediate comment from Saudi Arabia. The Iran-aligned Houthis have previously claimed attacks on Saudi infrastructure amid escalating tit-for-tat strikes. The East-West pipeline transports crude oil from Saudi Arabia's eastern oilfields to the Red Sea port of Yanbu, bypassing the Strait of Hormuz, Reuters reported. The claim was unconfirmed by Saudi Arabia on Saturday."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Netanyahu After Kaplan Rally: 'We Have Only Just Begun'",
+      "file": "05-story-04.mp3",
+      "duration": 51.31,
+      "text": "Opposition leader Benjamin Netanyahu thanked thousands of right-wing protesters who rallied on Kaplan Street in Tel Aviv on Saturday night against Prime Minister Gadi Ayzenkot's new government, writing on X after the demonstration that the struggle had only just begun. The Jerusalem Post reported that Netanyahu said, in a further statement as the protest drew to a close in the early hours of Sunday, that they had just begun. Later Saturday night, protesters from the Kaplan rally blocked the Ayalon Highway in both directions, and it was still closed between the Rokach and Kibbutz Galuyot interchanges as of eleven fifty-five at night, the Post reported. Police used a water cannon, stun grenades and mounted officers. A few hundred meters away, supporters of the government gathered at Hostages Square, where the rally's central demand is expected to be met as soon as Monday with approval of a state commission of inquiry into October seventh."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Deri Defends Netanyahu on Draft Law: 'Murderer of Souls'",
+      "file": "06-story-05.mp3",
+      "duration": 52.08,
+      "text": "Shahs chairman Aryeh Deri defended opposition leader Binyamin Netanyahu on Motzoei Shah-biss, rejecting accusations that the former prime minister deliberately failed to advance the giyus law, Matzahv reported. Speaking on Channel fourteen's The Patriots, Deri said Netanyahu had genuinely sought to resolve the status of lomdei Toerah but encountered obstacles within his own government and from the judicial establishment. Deri recalled fierce personal attacks from elements within the ha-ray-dee community, saying they called him a murderer of souls. He dismissed Defense Minister Avigdor Liberman's assertions that Shahs would eventually join the Ayzenkot government as a maneuver to entice Leekood lawmakers to defect, and said the Moetzet Chachmei HaTorah had unanimously opposed even entering coalition negotiations. Asked about United Toerah Judaism in the government, he declined to criticize the party, citing respect for gedolei Yissroel."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Region",
+      "title": "Mamdani Rejects Plea for 580 More NYPD Officers After Subway Killing",
+      "file": "07-story-06.mp3",
+      "duration": 51.87,
+      "text": "Mayor Zohran Mamdani refused Council Speaker Julie Menin's request to hire five hundred eighty more NYPD officers, the New York Post reported Saturday, even as the city expects seven point five billion dollars in extra tax revenue over the next two years. Menin doubled down on Saturday, arguing that the fatal beating of Jie Cai Liang on a Brooklyn subway platform last month must be a wake-up call, with ten subway murders so far this year compared with four through the same period last year. Mamdani said on Friday that he continues to believe the NYPD's thirty-five thousand officers are enough to deliver on the needs of New Yorkers, and the department has deployed one hundred extra officers into the subway system since Liang, a forty-two year-old chef attacked on November twenty-fifth, died of his injuries on December fourth. A City Council forecast released Friday predicts the extra revenue thanks to an A I boom and a Wall Street windfall."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Skyhorse Sues SpaceX AI Unit Over Books Used to Train Grok",
+      "file": "08-story-07.mp3",
+      "duration": 55.74,
+      "text": "Skyhorse Publishing sued SpaceX's artificial-intelligence unit on December eleventh in federal court in Northern California, alleging that the company formerly known as xAI trained its Grok chatbot on Skyhorse books copied from pirate websites and on print editions it scanned without a licence. The independent publisher, with more than twelve thousand titles in print, is suing on its own behalf rather than through a class action and seeks unspecified damages and a jury trial. The forty-five page complaint names SpaceX Super Intelligence Corp., SpaceX Super Intelligence LLC and SpaceX Super Intelligence Holdings LLC, and alleges books were taken from shadow libraries including Books3, LibGen, Z-Library and Anna's Archive, as well as from physical books that were scanned. It is the second copyright suit over Grok's training data from a publisher in less than a week. None of the allegations has been tested in court, and no response from SpaceX was reported."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Other Notable",
+      "title": "Vance Urges Executives to Share AI Wealth With Workers",
+      "file": "09-story-08.mp3",
+      "duration": 56.2,
+      "text": "Elsewhere, Vice President JD Vance delivered a warning to some of the world's most powerful corporate leaders: If tech titans don't find a way to more equitably share the spoils of the artificial-intelligence boom, voters may upend the system altogether. Vance told the Business Roundtable at Trump National Doral Miami, two days before President Trump welcomes world leaders there for the Group of twenty Summit, that a productivity boom without higher workers' wages would build the most productive economy in history and the angriest population to go along with it. He asked executives to share success through stock ownership and higher wages, add to employees' children's Trump Accounts, and fill open jobs with U S citizens. Vance offered no government policy proposals to raise incomes, rejected raising taxes except on offshoring, and rejected a government-funded universal basic income. The Commerce Department reported last month that pay and benefits fell to forty-nine point six percent of gross domestic income in the third quarter, the Journal reported."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Other Notable",
+      "title": "Puigdemont Returns to Spain After Nine Years in Exile",
+      "file": "10-story-09.mp3",
+      "duration": 45.29,
+      "text": "Carles Puigdemont returned to Spain on Saturday after nine years of exile in Belgium, arriving in Barcelona on a charter flight from Brussels and going to the regional parliament, where thousands of supporters had gathered, Reuters reported. The former Catalan president, who led Catalonia's failed bid for independence in twenty seventeen, promised to reinvigorate the separatist movement as a right-wing government takes shape in Madrid. His return was made possible by a Supreme Court decision in late November to apply an amnesty law and shelve the remaining criminal case against him; he had faced up to twelve years in prison on a charge of aggravated misuse of public funds, the Associated Press reported. Puigdemont has promised to unveil plans for a new independence drive on December seventeenth and called for a government of national confrontation in Catalonia."
+    },
+    {
+      "num": 11,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "11-weather.mp3",
+      "duration": 46.91,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: A chance of rain before four o'clock in the morning. Cloudy, with a low around thirty-seven. Southwest wind ten to twenty miles per hour, with gusts as high as thirty-five miles per hour. Chance of precipitation is forty percent. Sunday: Partly sunny, with a high near forty-five. West wind five to ten miles per hour. Sunday Night, mostly cloudy, low around thirty. On Monday, light snow, high near thirty-seven. Monday Night, light snow, low around twenty-seven. On Tuesday, a slight chance of light snow, high near thirty-five. Tuesday Night, a slight chance of light snow then partly cloudy, low around twenty. On Wednesday, sunny, high near thirty-four. Wednesday Night, a chance of light snow, low around twenty-four. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-six.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "37F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Sunday",
+          "temp": "45F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "30F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "37F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "27F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "20F",
+          "short": "Slight Chance Light Snow then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "34F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "24F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "12-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
