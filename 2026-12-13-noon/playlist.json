@@ -1,0 +1,196 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-13",
+  "date_display": "Sunday, December 13, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 472.03,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.97,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-13.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Pope Leo to Appoint First Seven Cardinals, Including New York's Hicks",
+      "file": "02-story-01.mp3",
+      "duration": 36.05,
+      "text": "Pope Leo announced Sunday he will appoint seven new cardinals, the first of his papacy, including New York Archbishop Ronald Hicks, Reuters reported. The clerics will join the group that will one day choose his successor. The Vatican ceremony to install the new appointees will be held February twenty-second, the first US-born pope said during his weekly noon prayer with pilgrims in Saint Peter's Square. The others are Vatican official Archbishop Filippo Iannone, Paris Archbishop Laurent Ulrich, London Archbishop Charles Moth, Saurimo Archbishop José Manuel Imbamba, Zagreb Archbishop Drazen Kutlesa and Addis Abeba Archbishop Tesfaye Tadesse Gebresilasie."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Behind Xi's Purge of Shanghai Boss: Clashes Over AI Policy",
+      "file": "03-story-02.mp3",
+      "duration": 41.9,
+      "text": "Xi Jinping's purge of Shanghai party chief Chen Jining followed clashes over A I policy: visiting Shanghai in July for the World Artificial Intelligence Conference, Xi compared the city's progress unfavorably with Hangzhou's and worried its A I growth was outpacing the Communist Party's oversight, the Journal reported. Four months later Chen was placed under a corruption investigation and ousted. Party investigators have begun calling in executives from some of Shanghai's most prominent A I companies for questioning, examining hundreds of millions of dollars in technology subsidies and whether Shanghai's A I blueprint diverged from Beijing's national strategy. Chen, sixty-two, was last seen in public November nineteenth; the investigation was announced five days later."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Carl Icahn Is Fighting to Save His Crumbling Empire",
+      "file": "04-story-03.mp3",
+      "duration": 38.51,
+      "text": "Carl Icahn, ninety, is fighting to save Icahn Enterprises, the public company holding his stockholdings and decades of assembled companies, the Journal reported. Its investment portfolio is on the verge of losing more than one billion dollars this year, and shares are down nearly sixty percent this year, a ninety-eight percent drop from their twenty thirteen high. Most pressing is a one point four billion dollars debt payment due in May; the company warned last month it cannot guarantee refinancing \"on acceptable terms or at all,\" and two groups of bondholders have formed and hired counsel. Icahn, who owns eighty-seven percent of the stock, lost his billionaire status earlier this month, according to Bloomberg as cited by the Journal."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot to Launch State Inquiry Into Oct. 7 Failures",
+      "file": "05-story-04.mp3",
+      "duration": 39.36,
+      "text": "Prime Minister Gadi Ayzenkot said Sunday his Cabinet will approve a state commission of inquiry on Monday into the security failures preceding the Hamas-led attack of October seventh, twenty twenty-three, the Associated Press reported. He told Supreme Court Chief Justice Isaac Amit of the plan, the prime minister's office said. Former Prime Minister Benjamin Netanyahu had resisted such an inquiry despite public demand. In the October seventh, twenty twenty-three attack, Hamas-led militants killed more than one thousand two hundred people, mainly civilians, and took two hundred fifty-one hostages. Gaza's Health Ministry said Israeli strikes have killed at least fifteen people since Friday, Ayzenkot's first day as prime minister."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Lapid Rules Out Palestinian Statehood 'in the Coming Years'",
+      "file": "06-story-05.mp3",
+      "duration": 41.03,
+      "text": "Foreign Minister Yair Lapid ruled out Palestinian statehood Sunday \"in the coming years\" in his first major policy speech since taking office, Reuters reported. \"It is not feasible from a security standpoint, and following October seventh, it also lacks majority support within Israel,\" he told Foreign Ministry employees in Jerusalem, while saying relations with the Palestinians are not a \"zero-sum game.\" Lapid vowed the Ayzenkot government would \"put an end\" to militant settler violence in the West Bank, calling perpetrators criminals and terrorists. He also pledged to revive the Abraham Accords and Negev Forum, return Israel's ambassador to Spain, and tell Ireland Israel wishes to reopen its Dublin embassy."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Who Had the Majority? Moetzes Secretary and Porush Dispute Backing",
+      "file": "07-story-06.mp3",
+      "duration": 41.39,
+      "text": "Moetzes secretary Yahahkov Waltzer claimed Sunday most Rebbes backed joining the Ayzenkot government, in a signed statement on Hamodeeah's front page asserting most members of the Moetzes Gedolei HaTorah approved the coalition agreement and instructed Agoo-das Yissroel M Ks to vote for establishing the government, Matzahv reported. M Ks Meir Pohroosh and Elikim Stark categorically dispute that account, maintaining their opposing position held the majority. The two voted against the government Thursday and forfeited positions earmarked for them, over concerns about the arrangement protecting bnei hayeshivos from conscription. Waltzer's notice answered a Friday Hamevaser report that Pohroosh and Stark had voted against on the Moetzes members' directives."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Yated: 'The Masks Come Off' — Gedolim Gave MKs Full Backing",
+      "file": "08-story-07.mp3",
+      "duration": 37.89,
+      "text": "Yahted Ne'eman accused the Israeli right Sunday of longstanding hostility toward the ha-ray-dee community, in a blistering editorial saying the partnership was based solely on self-interest, Matzahv reported. It rejected attempts to separate the M Ks from the gedolei Yissroel whose directives they follow. The editorial pointed to Motzoei Shah-biss meetings of Degel Ha Toerah M Ks with Rabbi Duv Landau and Rabbi Moshe Hillel Hirsch as proof of full backing, quoting the message: \"You are our emissaries. Continue your mission on behalf of the Toerah world and do not be affected by the slander.\" Degel Ha Toerah's course, it said, is set by the gedolei Yissroel, not permanent allegiance to the right."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "OpenAI Reportedly Sees Major Revenue Slowdown",
+      "file": "09-story-08.mp3",
+      "duration": 37.26,
+      "text": "OpenAI missed most of its November revenue targets, with enterprise sales forty-two percent below target and corporate-customer sales growing a reported one percent month over month, the Journal reported Saturday, according to TechCrunch. Consumer subscriptions also fell short of goals, though consumer business grew six percent. The report linked the slowdown in part to price cuts introduced earlier this year and a lackluster GPT six.two launch, which chief executive Sam Altman acknowledged drew complaints. OpenAI is now hoping the newly launched six.three Astra can turn things around, after annualized revenue hovered around fifty billion dollars at the end of November."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "GitHub Puts Decision Models in Copilot Public Preview",
+      "file": "10-story-09.mp3",
+      "duration": 36.0,
+      "text": "GitHub put decision models into public preview Saturday across the Copilot SDK and all Copilot clients and plans, for programmatic and headless use, the company announced. They answer structured yes-no, multiple-choice and scoring questions with probabilities for each answer in a single pass. Through the Copilot SDK, developers can ask up to thirty-two structured questions over shared context in one request; named models include gpt-six luna-decisions and microsoft-decision-one to one. The models do not appear in interactive model pickers, and are aimed at fast classification and routing calls without spending a full chat turn."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Other Notable",
+      "title": "Canada Concludes Free-Trade Talks With India",
+      "file": "11-story-10.mp3",
+      "duration": 33.6,
+      "text": "Elsewhere, Canada concluded free-trade negotiations with India Saturday, Prime Minister Mark Carney announced during Indian Prime Minister Narendra Modi's visit to Ottawa, Reuters reported. It was Modi's first bilateral visit to Canada in more than a decade. \"Today, Prime Minister, on your first bilateral visit to Canada in more than a decade, we can announce the conclusion of negotiations on a comprehensive free trade agreement,\" Carney said. The deal is his latest step to diversify trade away from the United States after President Trump's tariffs hit Canada's exports and slowed its economy."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "PepsiCo Board Considers Replacements for CEO Laguarta",
+      "file": "12-story-11.mp3",
+      "duration": 36.84,
+      "text": "PepsiCo's board is considering replacements for Chief Executive Ramon Laguarta and other strategic changes amid growing dissatisfaction with the company's financial performance, the Journal reported Saturday, citing people familiar with the matter. The board is planning to evaluate internal candidates. Laguarta, sixty-three, has led PepsiCo for roughly eight years; in October the company cut its full-year earnings outlook, and its stock is down about thirty-two percent from its twenty twenty-three peak. The board also discussed refranchising bottling operations at its November meeting. PepsiCo said strategy and succession are regular topics at board meetings."
+    },
+    {
+      "num": 13,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "13-weather.mp3",
+      "duration": 44.6,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly cloudy, with a high near forty-five. West wind zero to five miles per hour. Tonight: Cloudy, with a low around thirty-two. Northeast wind around zero miles per hour. On Monday, light snow, high near thirty-nine. Monday Night, light snow, low around twenty-six. On Tuesday, a chance of light snow then a chance of snow showers, high near thirty-six. Tuesday Night, a chance of snow showers then partly cloudy, low around nineteen. On Wednesday, sunny, high near thirty-two. Wednesday Night, mostly cloudy then a slight chance of light snow, low around twenty-two. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-six. On Friday, a slight chance of light snow, high near thirty-five.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "45F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tonight",
+          "temp": "32F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "39F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow then Chance Snow Showers"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "19F",
+          "short": "Chance Snow Showers then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "32F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "22F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "14-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
