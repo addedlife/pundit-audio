@@ -85,6 +85,13 @@
    "front": "2026-12-13-noon/front.html"
   },
   {
+   "slug": "2026-12-13-afternoon",
+   "date": "2026-12-13",
+   "mode": "afternoon",
+   "label": "Afternoon",
+   "front": "2026-12-13-afternoon/front.html"
+  },
+  {
    "slug": "2026-12-13-late",
    "date": "2026-12-13",
    "mode": "late",
