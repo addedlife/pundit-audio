@@ -1,0 +1,196 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-13",
+  "date_display": "Sunday, December 13, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 556.02,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.99,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-13.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump Opens G20 Night Meetings, Says Iran Strikes Are Israel's Call",
+      "file": "02-story-01.mp3",
+      "duration": 47.78,
+      "text": "President Trump arrived in Miami Sunday evening for the Group of twenty summit at his Doral resort and said he would meet world leaders through the night, starting with Saudi Defense Minister Prince Khalid bin Salman, Reuters reported. He said he would also meet the leaders of France and Italy, some Sunday night and some Monday morning, before the summit opens Monday. At the start of his meeting with Prince Khalid, Trump said Israel would decide whether to rezoom strikes on Iran, declining to say whether he thought it would or should, The Jerusalem Post reported Sunday. Asked about trade talks with India, whose Prime Minister Narendra Modi is at the summit, Trump told reporters the two countries were getting very close to an agreement. Crown Prince Mohammed bin Salman canceled his trip over fighting with Yemen's Houthis, Axios reported, and Prince Khalid was expected to urge de-escalation with Iran."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Man, 19, Killed in Bloomington Mall Shooting; Suspect Fled",
+      "file": "03-story-02.mp3",
+      "duration": 51.17,
+      "text": "A nineteen year-old man was fatally shot Sunday afternoon inside a Foot Locker store at College Mall in Bloomington, Indiana, about two miles east of Indiana University, the Associated Press and USA Today reported. Police responded around four forty-seven in the afternoon to multiple nine hundred eleven calls reporting gunfire, found the man with a gunshot wound and multiple spent shell casings, and said lifesaving measures failed. Indiana University police issued an active-shooter alert shortly before five o'clock in the afternoon urging people to shelter in place, then said after more than an hour that there was no imminent threat. Bloomington police said the suspect fled the mall shortly after the shooting and remained at large Sunday night, no one else was believed injured, and investigators preliminarily believed the shooting stemmed from an earlier disturbance involving the victim and other males. The victim's name had not been released."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Democrats Pick Philadelphia for 2028 Convention",
+      "file": "04-story-03.mp3",
+      "duration": 44.35,
+      "text": "Democrats chose Philadelphia on Sunday to host their twenty twenty-eight national convention, the Democratic National Committee announced, Reuters and the Associated Press reported. The convention, where the party's presidential nominee will formally accept the nomination, is set for August seventh to ten, twenty twenty-eight, at Xfinity Mobile Arena in South Philadelphia. DNC Chair Ken Martin said he was thrilled Philadelphia would host after Democrats' historic midterm wins up and down the ballot, including in Pennsylvania. Philadelphia beat Boston and Denver, the other finalists; Atlanta and Chicago had earlier been in contention. The choice returns the convention to the arena where Democrats nominated Hillary Clinton in twenty sixteen, in a battleground state the party hopes to build on after its twenty twenty-six midterm gains."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Names Ron Prosor Ambassador to Washington",
+      "file": "05-story-04.mp3",
+      "duration": 42.27,
+      "text": "Prime Minister Gadi Ayzenkot appointed veteran diplomat Ron Prosor on Saturday, December twelfth, as Israel's ambassador to the United States, the Prime Minister's Office announced. Prosor, sixty-eight, has served as ambassador to Germany since twenty twenty-two and previously represented Israel at the United Nations and in Britain, with four decades in the Foreign Service. He succeeds Yechiel Leiter, who told Ayzenkot on Friday he would step down in the coming weeks. Ayzenkot said the strategic alliance with the United States is a central pillar of Israel's national security and that Prosor would represent Israel's interests before the U S administration and strengthen ties between the two countries, ahead of Ayzenkot's planned meeting with President Trump in Florida later this month."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Israeli Strike Kills Four in Central Gaza, Medics Say",
+      "file": "06-story-05.mp3",
+      "duration": 40.02,
+      "text": "An Israeli air strike killed at least four Palestinians in central Gaza on Sunday, Palestinian medics said, Reuters reported. An Israeli military spokesperson said the military had carried out a strike targeting militants. Israel has continued frequent air strikes in Gaza since the October twenty twenty-five ceasefire. The strike came as Foreign Minister Yair Lapid, in his first major policy speech Sunday, called Palestinian suffering in Gaza a human tragedy that did nothing to improve Israel's security, while saying Hamas still had weapons and retained control in the territory and that Israel would have to address it. Lapid also ruled out Palestinian statehood in the coming years and vowed to end militant settler violence in the West Bank."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "28 Bochurim Spent Zos Chanukah in Military Prison",
+      "file": "07-story-06.mp3",
+      "duration": 42.92,
+      "text": "Twenty-eight bakhureem and yungeleit spent Shah-biss, December twelfth, Zos Hah-noo-kah, in Israeli military prison, Matzahv reported Motzoei Shah-biss. They were incarcerated for refusing to enlist, having heeded the directives of their rabbeim and continued learning in yesheevoes and kollelim, separated from their families and botei medrash over the final day of Hah-noo-kah. Ahead of Shah-biss, a special appeal was issued to devote tefillos on Zos Hah-noo-kah on behalf of those behind bars, and the names of the twenty-eight were publicized for tefillah. The count is down from the thirty-six detainees reported over Shah-biss Parshas Vayeitzei, but the arrests of bnei Toerah continue even as United Toerah Judaism sits in Prime Minister Gadi Ayzenkot's new government and the draft arrangement remains unsettled."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Rav Landau and Rav Hirsch Give Chizuk to Degel MKs",
+      "file": "08-story-07.mp3",
+      "duration": 43.27,
+      "text": "Rahv Duv Landau and Rahv Moshe Hillel Hirsch received Degel Ha Toerah M Ks at their homes Motzoei Shah-biss, December twelfth, two days after the vote establishing Prime Minister Gadi Ayzenkot's government, Matzahv reported Sunday. Video footage released Sunday morning showed the gedoleem giving emphatic chizuk amid fierce criticism from figures on the political right. United Toerah Judaism chairman M K Yahahkov Asher raised the criticism the party's representatives have faced since Thursday's Kuh-nesset vote, and Rahv Landau responded: Don't be afraid at all. The visits came as the M Ks embark on their responsibilities under the new coalition, with the draft law and yesheeva funding still to be settled and Shahs, by its Moetzet Chachmei HaTorah's directive, remaining in the opposition."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "Mamdani Rips GOP Silence on Milwaukee Mosque Shooting",
+      "file": "09-story-08.mp3",
+      "duration": 45.09,
+      "text": "Mayor Zohran Mamdani blasted Republicans on Sunday for their silence following a deadly mosque shooting in Milwaukee, the New York Post reported. On NBC's Meet the Press, Mamdani said prominent figures, especially within the Republican Party, had treated the attack not as a moment of mourning but as one of silence, and called it the natural conclusion of rhetoric portraying Muslims as invaders and outsiders. Queens Councilman Phil Wong answered that it took the mayor seven days to publicly acknowledge the brutal attack on Jacky Liang, one of his own constituents, yet he responded the same day to the Milwaukee shooting, which Wong also condemned. Mamdani apologized Wednesday to Asian American leaders for his slow response to Liang, the Brooklyn chef beaten November twenty-fifth who died December fourth, and said Sunday there is no evidence of hate animus in that attack."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "First Starship Booster Rolls Ashore at Kennedy",
+      "file": "10-story-09.mp3",
+      "duration": 42.83,
+      "text": "SpaceX's first Super Heavy booster bound for a Florida launch rolled off its transport barge at Kennedy Space Center on Sunday morning, Spaceflight Now reported. Booster twenty-four traveled from Starbase in South Texas aboard the barge You'll Thank Me Later, arrived Saturday at Kennedy's turn basin, and headed for the company's Gigabay processing building without its thirty-three engines. Once at the Gigabay, the booster will be prepared for testing at Launch Complex 39A, where SpaceX has built a Starship launch tower its vice president of launch called complete and ready for liftoff. SpaceX has announced no date for the first Florida Starship launch, and the upper stage is expected to follow from Texas in January, since only one stage can be shipped at a time. All fifteen Starship flights so far have launched from Texas."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Tesla Holiday Update Brings Grok to Older Model 3 and Y",
+      "file": "11-story-10.mp3",
+      "duration": 44.44,
+      "text": "Tesla's Holiday Update began reaching owners Saturday, December twelfth, as software twenty twenty-six.forty-four.twenty-five, bringing Grok to Intel-computer Model three and Model Y cars for the first time, Drive Tesla reported. The package includes Grok Bots and hands-free text messaging once a phone is paired over Bluetooth, ending the exclusion of older cars since Grok first arrived in Teslas. Intel cars miss the visual and game features limited to the newer AMD Ryzen computer, including Santa Mode, paint decals and the rear-camera view, and Full Self-Driving v15, the headline of Tesla's December eighth announcement, is not in the customer build. Trackers counted about one.seven to one.nine percent of tracked cars on the update by Sunday, and Intel Model S and Model X cars are not included in the Grok rollout."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "Australia Marks First Anniversary of Bondi Hanukkah Shooting",
+      "file": "12-story-11.mp3",
+      "duration": 46.23,
+      "text": "Elsewhere, Lifeguards raised their oars in tribute at Sydney's Bondi Beach on Monday, December fourteenth, as mourners laid flowers and the national flag flew at half-mast to mark the first anniversary of the shooting at a Jewish Hah-noo-kah celebration that killed sixteen people, Reuters reported. Fifteen people attending the festival were killed on December fourteenth, twenty twenty-five, and one elderly victim died of her wounds in November. Prime Minister Anthony Albanese, in Florida for the G20 summit, paid tribute Sunday to the victims and said more needed to be done to combat antisemitism, promising to review the Royal Commission findings on Friday. Australians were invited to observe a minute's silence at six forty-two in the evening Monday, the time of the attack a year earlier. One alleged gunman was shot dead by police and another faces seventy-eight charges including murder and a terrorist act."
+    },
+    {
+      "num": 13,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "13-weather.mp3",
+      "duration": 58.03,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Cloudy, with a low around twenty-nine. Northeast wind around zero miles per hour. Monday: Snow after eight o'clock in the morning. Cloudy. High near thirty-eight, with temperatures falling to around thirty-three in the afternoon. Northeast wind five to ten miles per hour, with gusts as high as twenty-five miles per hour. Chance of precipitation is ninety percent. New snow accumulation of one to two inches possible. Monday Night, light snow, low around twenty-six. On Tuesday, a chance of light snow then a chance of snow showers, high near thirty-six. Tuesday Night, a chance of snow showers then partly cloudy, low around nineteen. On Wednesday, sunny, high near thirty-two. Wednesday Night, partly cloudy then a slight chance of light snow, low around twenty-two. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-six. On Friday, a slight chance of light snow, high near thirty-five. Friday Night, mostly cloudy, low around twenty-one.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "29F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow then Chance Snow Showers"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "19F",
+          "short": "Chance Snow Showers then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "32F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "22F",
+          "short": "Partly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "21F",
+          "short": "Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "14-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
