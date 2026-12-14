@@ -1,0 +1,142 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-14",
+  "date_display": "Monday, December 14, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 247.65,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.94,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-14.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "G20 Opens at Doral Monday With Putin on Video, Xi Dinner Tuesday",
+      "file": "02-story-01.mp3",
+      "duration": 43.58,
+      "text": "World leaders gather Monday at President Trump's Doral resort near Miami for two days of G20 talks on growth, artificial intelligence, trade and the wars in Ukraine and Iran, the Associated Press and Agence France-Presse reported. Trump is to welcome the leaders, lead the first session, meet Turkish President Recep Tayyip Erdogan, sign a trade deal with Vietnam and host a dinner at Mar-a-Lago. Russian President Vladimir Putin, who declined to attend in person, is to join by video while Foreign Minister Sergey Lavrov attends, and Ukrainian President Volodymyr Zelenskyy was not invited. British Prime Minister Andy Burnham said he would stay in the room and call out the invasion. Trump and Chinese President Xi Jinping are due to dine Tuesday, with a trade-truce extension expected but no major announcements."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Israel",
+      "title": "Eisenkot Holds Four-Hour Iran Assessment; Cabinet to Vote on Oct. 7 Inquiry",
+      "file": "03-story-02.mp3",
+      "duration": 46.66,
+      "text": "Prime Minister Gadi Ayzenkot held his first security assessment since taking office on Sunday with the heads of the I D F, Mossad and Sheen Bet, a discussion of more than four hours centered on Iran, The Jerusalem Post reported. Israeli assessments believe an aerial target intercepted over Syria on Thursday, hours before the government was sworn in, was an Iranian drone, Kan News reported; Iran denied launching one. Ayzenkot also told Supreme Court President Yitzhak Amit that his cabinet would approve a state commission of inquiry into the October seventh, twenty twenty-three attack on Monday, the Associated Press reported. Ynet reported the draft calls for a five-member commission with a twenty-five million shekel budget, examining the period from August twenty-sixth, twenty fourteen to January twenty-sixth, twenty twenty-six, with power to recommend individual accountability."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Chareidi World",
+      "title": "Waltzer, Porush and Stark Dispute Moetzes Majority on Government Vote",
+      "file": "04-story-03.mp3",
+      "duration": 38.35,
+      "text": "Hamodeeah published a statement Sunday from Moetzes Gedolei HaTorah secretary Yahahkov Waltzer saying most members of the Moetzes approved the coalition agreement and instructed Agoo-das Yissroel's Kuh-nesset members to vote for the Ayzenkot government, Matzahv reported. M Ks Meir Pohroosh and Elikim Stark, who voted against the government Thursday and forfeited the positions earmarked for them, disputed the account, saying most members of the Moetzes backed their opposition, over the arrangement protecting bnei hayeshivos from conscription. Their camp questioned Waltzer's authority and why no formal Moetzes meeting was convened before the vote, and Keekar Hashabbat reported their joint letter Monday morning."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Region",
+      "title": "Marlboro Adds Police at Shuls After Menorahs Vandalized",
+      "file": "05-story-04.mp3",
+      "duration": 23.52,
+      "text": "Marlboro, New Jersey, is stepping up police presence and security at local synagogues after antisemitic acts, including menorahs vandalized in the township and neighboring towns, Mayor Jonathan Hornik said, according to JNS as relayed by the Lakewood Journal on Sunday. Hornik said Marlboro has zero tolerance for hate and called the acts reprehensible, and urged anyone who sees vandalism or suspicious activity to report it to local police."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Tech",
+      "title": "Musk: Grok Bots Now Reachable From Tesla Cars",
+      "file": "06-story-05.mp3",
+      "duration": 29.54,
+      "text": "Elon Musk posted Monday that owners can now access their Grok Bots from their Tesla, with a post he amplified saying the bots can send text messages, including emojis, and that owners can talk to each Bot directly and check its status at a glance. The feature follows Tesla's Holiday Update, which began reaching owners Saturday, December twelfth, and brought Grok to Intel-computer Model three and Model Y cars, as the night brief reported. Musk also wrote that Starship's Super Heavy booster has arrived at the Cape."
+    },
+    {
+      "num": 7,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "07-weather.mp3",
+      "duration": 58.37,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Cloudy, with a low around twenty-nine. Northeast wind around zero miles per hour. Monday: Snow after eight o'clock in the morning. Cloudy. High near thirty-eight, with temperatures falling to around thirty-three in the afternoon. Northeast wind five to ten miles per hour, with gusts as high as twenty-five miles per hour. Chance of precipitation is ninety percent. New snow accumulation of one to two inches possible. Monday Night, light snow, low around twenty-six. On Tuesday, a chance of light snow then a chance of snow showers, high near thirty-six. Tuesday Night, a chance of snow showers then partly cloudy, low around nineteen. On Wednesday, sunny, high near thirty-two. Wednesday Night, partly cloudy then a slight chance of light snow, low around twenty-two. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-six. On Friday, a slight chance of light snow, high near thirty-five. Friday Night, mostly cloudy, low around twenty-one.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "29F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow then Chance Snow Showers"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "19F",
+          "short": "Chance Snow Showers then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "32F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "22F",
+          "short": "Partly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "21F",
+          "short": "Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "08-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
