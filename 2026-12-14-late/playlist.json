@@ -6,7 +6,7 @@
   "label": "Late Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 247.65,
+  "total_duration": 380.52,
   "tracks": [
     {
       "num": 1,
@@ -30,47 +30,74 @@
     {
       "num": 3,
       "id": "story-02",
-      "section": "Israel",
-      "title": "Eisenkot Holds Four-Hour Iran Assessment; Cabinet to Vote on Oct. 7 Inquiry",
+      "section": "Top Stories",
+      "title": "Futures Rise After Losing Week; Nvidia Probe, PPI and Oracle in Focus",
       "file": "03-story-02.mp3",
-      "duration": 46.66,
-      "text": "Prime Minister Gadi Ayzenkot held his first security assessment since taking office on Sunday with the heads of the I D F, Mossad and Sheen Bet, a discussion of more than four hours centered on Iran, The Jerusalem Post reported. Israeli assessments believe an aerial target intercepted over Syria on Thursday, hours before the government was sworn in, was an Iranian drone, Kan News reported; Iran denied launching one. Ayzenkot also told Supreme Court President Yitzhak Amit that his cabinet would approve a state commission of inquiry into the October seventh, twenty twenty-three attack on Monday, the Associated Press reported. Ynet reported the draft calls for a five-member commission with a twenty-five million shekel budget, examining the period from August twenty-sixth, twenty fourteen to January twenty-sixth, twenty twenty-six, with power to recommend individual accountability."
+      "duration": 50.26,
+      "text": "U S stock futures edged higher late Sunday, with Dow futures up about zero.five percent and S and P five hundred futures up about zero.five percent, reversing a week of losses that pressured technology shares, Yahoo Finance reported. The Dow closed Friday at forty-eight,nine hundred ninety-three.eighty-eight, down zero.thirty-one percent, while the S and P five hundred rose zero.twenty-eight percent to seven,sixty-six.seventeen and the Nasdaq rose one.nine percent. The biggest drag has been the investigation into Nvidia chips diverted to China, with Nvidia shares down more than eight percent last week and Commerce Secretary Howard Lutnick due to testify to the Senate on the matter later this week. Investors await November producer prices on Tuesday, Oracle earnings Monday after the close and Micron results Thursday, after the Federal Reserve's unanimous quarter-point rate increase last week."
     },
     {
       "num": 4,
       "id": "story-03",
-      "section": "Chareidi World",
-      "title": "Waltzer, Porush and Stark Dispute Moetzes Majority on Government Vote",
+      "section": "Israel",
+      "title": "Eisenkot Holds Four-Hour Iran Assessment; Cabinet to Vote on Oct. 7 Inquiry",
       "file": "04-story-03.mp3",
-      "duration": 38.35,
-      "text": "Hamodeeah published a statement Sunday from Moetzes Gedolei HaTorah secretary Yahahkov Waltzer saying most members of the Moetzes approved the coalition agreement and instructed Agoo-das Yissroel's Kuh-nesset members to vote for the Ayzenkot government, Matzahv reported. M Ks Meir Pohroosh and Elikim Stark, who voted against the government Thursday and forfeited the positions earmarked for them, disputed the account, saying most members of the Moetzes backed their opposition, over the arrangement protecting bnei hayeshivos from conscription. Their camp questioned Waltzer's authority and why no formal Moetzes meeting was convened before the vote, and Keekar Hashabbat reported their joint letter Monday morning."
+      "duration": 46.66,
+      "text": "Prime Minister Gadi Ayzenkot held his first security assessment since taking office on Sunday with the heads of the I D F, Mossad and Sheen Bet, a discussion of more than four hours centered on Iran, The Jerusalem Post reported. Israeli assessments believe an aerial target intercepted over Syria on Thursday, hours before the government was sworn in, was an Iranian drone, Kan News reported; Iran denied launching one. Ayzenkot also told Supreme Court President Yitzhak Amit that his cabinet would approve a state commission of inquiry into the October seventh, twenty twenty-three attack on Monday, the Associated Press reported. Ynet reported the draft calls for a five-member commission with a twenty-five million shekel budget, examining the period from August twenty-sixth, twenty fourteen to January twenty-sixth, twenty twenty-six, with power to recommend individual accountability."
     },
     {
       "num": 5,
       "id": "story-04",
-      "section": "Region",
-      "title": "Marlboro Adds Police at Shuls After Menorahs Vandalized",
+      "section": "Israel",
+      "title": "Lapid Meets Board of Peace Counselor; Liberia Eyes Gaza Force",
       "file": "05-story-04.mp3",
-      "duration": 23.52,
-      "text": "Marlboro, New Jersey, is stepping up police presence and security at local synagogues after antisemitic acts, including menorahs vandalized in the township and neighboring towns, Mayor Jonathan Hornik said, according to JNS as relayed by the Lakewood Journal on Sunday. Hornik said Marlboro has zero tolerance for hate and called the acts reprehensible, and urged anyone who sees vandalism or suspicious activity to report it to local police."
+      "duration": 43.2,
+      "text": "Foreign Minister Yair Lapid met informally with Board of Peace counselor Josh Halpern on Sunday, and senior board adviser Josh Gruenbaum told The Jerusalem Post the meeting reaffirmed that the Ayzenkot government intends to fully implement the commitments the Netanyahu government made under President Trump's twenty point Gaza plan. Gruenbaum called the meeting warm and constructive. The comments come as Ayzenkot is expected to meet Trump at Mar-a-Lago next week, a U S official told the Post. Liberia is exploring joining the Gaza International Stabilization Force after an eight-member delegation visited Israel last week, and the force is preparing to deploy its first troops within two months, with up to five hundred troops during the initial period, according to its commander, U S Army Major General Jasper Jeffers III."
     },
     {
       "num": 6,
       "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Waltzer, Porush and Stark Dispute Moetzes Majority on Government Vote",
+      "file": "06-story-05.mp3",
+      "duration": 38.35,
+      "text": "Hamodeeah published a statement Sunday from Moetzes Gedolei HaTorah secretary Yahahkov Waltzer saying most members of the Moetzes approved the coalition agreement and instructed Agoo-das Yissroel's Kuh-nesset members to vote for the Ayzenkot government, Matzahv reported. M Ks Meir Pohroosh and Elikim Stark, who voted against the government Thursday and forfeited the positions earmarked for them, disputed the account, saying most members of the Moetzes backed their opposition, over the arrangement protecting bnei hayeshivos from conscription. Their camp questioned Waltzer's authority and why no formal Moetzes meeting was convened before the vote, and Keekar Hashabbat reported their joint letter Monday morning."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Region",
+      "title": "Marlboro Adds Police at Shuls After Menorahs Vandalized",
+      "file": "07-story-06.mp3",
+      "duration": 23.52,
+      "text": "Marlboro, New Jersey, is stepping up police presence and security at local synagogues after antisemitic acts, including menorahs vandalized in the township and neighboring towns, Mayor Jonathan Hornik said, according to JNS as relayed by the Lakewood Journal on Sunday. Hornik said Marlboro has zero tolerance for hate and called the acts reprehensible, and urged anyone who sees vandalism or suspicious activity to report it to local police."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Region",
+      "title": "Lakewood Zoning Board to Adopt Resolution for New Hampshire Avenue Yeshiva",
+      "file": "08-story-07.mp3",
+      "duration": 39.58,
+      "text": "Lakewood's Zoning Board of Adjustment is scheduled Monday, December fourteenth, to adopt a formal resolution approving a yesheeva building at seven hundred twelve New Hampshire Avenue, with dorm rooms on the second floor and a dining hall in the basement, according to the board's draft agenda reported by the Lakewood Journal. The application for Congregation Bais Medrash Kerem Shlomo was first listed as new business on the board's November ninth agenda, and the agenda does not give the vote or any conditions. The board is also set to hear the Lakewood Township MUA's request for a height variance for a one hundred foot lattice tower at eight Four Seasons Drive. The agenda is a draft with no start time, and items can be carried to a later date."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
       "section": "Tech",
       "title": "Musk: Grok Bots Now Reachable From Tesla Cars",
-      "file": "06-story-05.mp3",
+      "file": "09-story-08.mp3",
       "duration": 29.54,
       "text": "Elon Musk posted Monday that owners can now access their Grok Bots from their Tesla, with a post he amplified saying the bots can send text messages, including emojis, and that owners can talk to each Bot directly and check its status at a glance. The feature follows Tesla's Holiday Update, which began reaching owners Saturday, December twelfth, and brought Grok to Intel-computer Model three and Model Y cars, as the night brief reported. Musk also wrote that Starship's Super Heavy booster has arrived at the Cape."
     },
     {
-      "num": 7,
+      "num": 10,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "07-weather.mp3",
-      "duration": 58.37,
-      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Cloudy, with a low around twenty-nine. Northeast wind around zero miles per hour. Monday: Snow after eight o'clock in the morning. Cloudy. High near thirty-eight, with temperatures falling to around thirty-three in the afternoon. Northeast wind five to ten miles per hour, with gusts as high as twenty-five miles per hour. Chance of precipitation is ninety percent. New snow accumulation of one to two inches possible. Monday Night, light snow, low around twenty-six. On Tuesday, a chance of light snow then a chance of snow showers, high near thirty-six. Tuesday Night, a chance of snow showers then partly cloudy, low around nineteen. On Wednesday, sunny, high near thirty-two. Wednesday Night, partly cloudy then a slight chance of light snow, low around twenty-two. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-six. On Friday, a slight chance of light snow, high near thirty-five. Friday Night, mostly cloudy, low around twenty-one.",
+      "file": "10-weather.mp3",
+      "duration": 58.2,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Cloudy, with a low around twenty-nine. North wind zero to five miles per hour. Monday: Snow after eight o'clock in the morning. Cloudy. High near thirty-eight, with temperatures falling to around thirty-three in the afternoon. Northeast wind five to ten miles per hour, with gusts as high as twenty-five miles per hour. Chance of precipitation is ninety percent. New snow accumulation of one to two inches possible. Monday Night, light snow, low around twenty-six. On Tuesday, a chance of light snow then a chance of snow showers, high near thirty-six. Tuesday Night, a chance of snow showers then partly cloudy, low around nineteen. On Wednesday, sunny, high near thirty-two. Wednesday Night, partly cloudy then a slight chance of light snow, low around twenty-two. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-six. On Friday, a slight chance of light snow, high near thirty-five. Friday Night, mostly cloudy, low around twenty-one.",
       "periods": [
         {
           "name": "Overnight",
@@ -130,11 +157,11 @@
       ]
     },
     {
-      "num": 8,
+      "num": 11,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "08-signoff.mp3",
+      "file": "11-signoff.mp3",
       "duration": 2.69,
       "text": "That's the latest from S B R News."
     }
