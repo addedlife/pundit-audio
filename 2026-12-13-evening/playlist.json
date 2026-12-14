@@ -1,0 +1,196 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-13",
+  "date_display": "Sunday, December 13, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 586.26,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.09,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-12-13.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Iran Says Five Tankers Hit Naval Mines in Strait of Hormuz",
+      "file": "02-story-01.mp3",
+      "duration": 47.23,
+      "text": "Iran said Sunday five tankers struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, the Revolutionary Guards navy said in two statements, Reuters reported. The Guards said the incidents occurred despite U S military aircraft escorting some of the vessels; Reuters could not independently verify the reports. In the first statement, the Guards said one tanker was hit in the eastern part of the strait and two others north of Ghannam Island, off Oman's Musandam Peninsula, while using routes Iran considers unauthorised. A second statement later Sunday said two more tankers, one north of Qeshm Island and one in the eastern strait, were engulfed in flames after colliding with naval mines. The Guards also claimed the U S military lost another MQ-nine drone overnight, a claim Reuters could not verify."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "U.S. Threatens to Raise China Travel Alert to Win Prisoner Releases",
+      "file": "03-story-02.mp3",
+      "duration": 53.03,
+      "text": "The Trump administration is threatening to raise the State Department's official risk warning about visitor safety in China to pressure Beijing into releasing imprisoned Americans, people knowledgeable about the situation told The Wall Street Journal. Elevating the advisory to its Covid-era level, recommending Americans reconsider travel to China, would likely anger Beijing and deter corporate travelers, students and tour groups. President Trump has repeatedly asked Chinese leader Xi Jinping to grant clemency to Americans and others the U S views as wrongly held, with limited success. Xi arrived Sunday in Florida for the Group of twenty summit, a possible chance for Trump to press him again in their fourth face-to-face meeting this year. Beijing rejects such notices as foreign interference and says there are no wrongful detentions; a senior U S official said Saturday that securing the detainees' release is an extraordinarily important priority."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Burnham Vows to Call Out Putin at G20 if He Dials In",
+      "file": "04-story-03.mp3",
+      "duration": 42.58,
+      "text": "British Prime Minister Andy Burnham vowed Sunday to call out Russia's illegal invasion of Ukraine at the G20 if Russian President Vladimir Putin dials into the leaders' summit as expected, Reuters reported. On his way to Miami, Burnham said Britain's support for Ukraine and President Volodymyr Zelenskyy, who was not invited by the U S hosts, is unshakeable. Asked whether he would walk out if Putin dialed in, Burnham told reporters on his plane he had thought carefully and would stay in the room, unequivocally call out the invasion and demand an immediate ceasefire. Putin was invited to the G20 but is sending Foreign Minister Sergei Lavrov instead. Burnham said future peace talks should be on neutral territory, after reports President Trump told Zelenskyy he should go to Moscow to meet Putin."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Violent Tel Aviv Protest Signals Challenge for Eisenkot Government",
+      "file": "05-story-04.mp3",
+      "duration": 46.31,
+      "text": "Hundreds of hard-line protesters chanting anti-Arab slogans clashed with police in Tel Aviv on Saturday night, December twelfth, after Benjamin Netanyahu urged Israelis to take to the streets, The Wall Street Journal reported Sunday. Thousands took part; masked protesters set fires on the main highway, and police used water cannons and stun grenades against a crowd that at times screamed death to Arabs. It was the first demonstration since Prime Minister Gadi Ayzenkot was sworn in Thursday. Netanyahu did not attend but praised the protesters, writing that the campaign to return the state to the Jewish people and its loyal partners had begun. Police detained thirty people and five officers needed medical attention. Public Security Minister Yair Golan said freedom to protest is not a license to incite violence, and police are investigating damage to cars belonging to Arabs."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Picks Nitzan Alon to Head National Security Council",
+      "file": "06-story-05.mp3",
+      "duration": 41.67,
+      "text": "Prime Minister Gadi Ayzenkot announced Sunday he will appoint Major General (res.) Nitzan Alon as head of the National Security Council, replacing Shmuel Ben Ezra, who agreed to end his term in the coming weeks, JFeed reported. Alon headed the military's Hostages and Missing Persons Headquarters during the war against Hamas. Ayzenkot said Alon brings a rare combination of strategic thinking and exceptional experience, and that he wants the council to chart national strategy with scrutiny and long-term planning. The appointment goes in the coming days to the senior appointments committee headed by the Civil Service Commissioner, then needs government approval. Ayzenkot also announced Sunday that his military secretary, Major General Guy Markizano, will be replaced by Brig. General Amir Farhi."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Eisenkot Seeks More Time Before Draft-Evader Sanctions",
+      "file": "07-story-06.mp3",
+      "duration": 52.66,
+      "text": "Prime Minister Gadi Ayzenkot reportedly planned Sunday evening to ask the High Court for more time before eliminating municipal property-tax discounts for ha-ray-deem classified as draft evaders, Matzahv reported, citing i24NEWS journalist Avishai Grinzaig. A court deadline required Ayzenkot, who also holds the interior portfolio, to decide by the end of Sunday; the finance and transportation ministers face a similar obligation on reduced transit fares. Professional officials recommended proceeding with the cancellations, Grinzaig reported, even as the government seeks time to consider its options. The move contrasts with campaign pledges by Ayzenkot's Yahshar party and Yair Lapid's Yesh Atid to implement the sanctions without delay, and it is an early test of the coalition partnership with United Toerah Judaism. Grinzaig said the ruling is final and the ministers simply need to sign off on revoking the benefit."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "UTJ Fires Back at Deri Over Silence on Lapid's Chillul Shabbos",
+      "file": "08-story-07.mp3",
+      "duration": 50.89,
+      "text": "United Toerah Judaism officials fired back Motzoei Shah-biss, December twelfth, at Shahs chairman Aryeh Deri, defending their decision not to publicly condemn Foreign Minister Yair Lapid's chillul Shah-biss, Matzahv reported. Lapid published no fewer than thirteen announcements and updates on social media over Shah-biss, and Shahs issued a sharp condemnation, while U T J, which joined the government alongside Lapid days earlier, stayed silent. We know what we entered into. This is not our natural government, but we took a dramatic step to save the olam haTorah. That is the directive of the gedolei Yissroel, U T J officials said. They said they will convey their message to Lapid directly but will not be dragged along by Deri: he shouldn't preach to us, they said, noting that even in Shahs there are rabbonim who favor influencing the government from within. Shahs, by its Moetzet Chachmei HaTorah's directive, remains in the opposition."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "Mamdani Blames Albany Laws in Liang Subway Killing",
+      "file": "09-story-08.mp3",
+      "duration": 49.36,
+      "text": "Mayor Zohran Mamdani blamed Albany on Sunday for the state laws limiting punishment in the fatal subway beating of chef Jacky Liang, the New York Post reported. Asked on NBC's Meet the Press about Homeland Security Secretary Markwayne Mullin accusing him of wanting to release criminals on the streets, Mamdani said the maximum charge is eighteen months for a child who was twelve at the time of the attack, and that his job is to pursue justice to the fullest the law provides. Liang, forty-two, was beaten at Brooklyn's Fort Hamilton Parkway station on November twenty-fifth and died December fourth. An adult convicted of the same crime would face twenty-five years to life. Mamdani has also refused President Trump's offer of federal law enforcement in the five boroughs. Liang's death and the December fourth Bronx stabbing death of Michael Brown brought subway murders to ten this year, more than double last year's number."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Vance Warns AI Titans to Share the Wealth With Workers",
+      "file": "10-story-09.mp3",
+      "duration": 51.44,
+      "text": "Vice President JD Vance warned corporate leaders Saturday in Doral, Florida, that if tech titans do not share the spoils of the artificial-intelligence boom, voters may upend the system, The Wall Street Journal reported Sunday. Super intelligence will cause productivity to explode, he told the Business Roundtable, but without higher workers' wages the result will be the most productive economy in history and the angriest population. Vance asked the tech, finance, energy and infrastructure leaders, including Anthropic chief Dario Amodei and Apple executive chairman Tim Cook, to give employees stock ownership and higher wages and to add to the Trump Accounts of employees' children. He rejected raising taxes except on offshoring, and redistribution. Pay and benefits fell to forty-nine point six percent of gross domestic income in the third quarter, on track for the first year since nineteen twenty-nine that workers received less than half."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Cryptographers Press Anthropic and OpenAI to Ease Crypto Limits",
+      "file": "11-story-10.mp3",
+      "duration": 52.29,
+      "text": "More than two hundred cryptography researchers have signed an open letter dated December eleventh asking Anthropic and OpenAI to give the cryptography community access to their most capable models under narrow safeguards against misuse, Sulat News reported Sunday. Signers include Turing Award winner Martin Hellman, Harvard's Cynthia Dwork, Stanford's Dan Boneh, Bruce Schneier and the Rijndael designers Vincent Rijmen and Joan Daemen; the published list had grown to two hundred thirteen names. The letter answers restrictions the labs imposed after their December fifth joint statement on A I-found weaknesses in widely used cryptography. Anthropic's December eighth safeguards apply to all customers, including its Cyber Verification Program, so a verified researcher gets no different treatment on cryptanalysis. The signers argue the limits block the people whose job is to check cryptography for flaws, while attackers simply use other models."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "BP Reaches Gas Deal With Azerbaijan's SOCAR at G20",
+      "file": "12-story-11.mp3",
+      "duration": 46.26,
+      "text": "Elsewhere, BP said Sunday its U S onshore business, BPX Energy, reached an agreement with SOCAR Haynesville Energy, a subsidiary of Azerbaijan's state oil company, for natural-gas assets in north Louisiana and east Texas, Reuters reported. SOCAR will acquire a non-operated interest in a north Louisiana gas development while BPX keeps operatorship; drilling is expected to be completed in twenty twenty-seven. The companies also signed a framework agreement on the possible sale of certain non-operated working interests in north Louisiana and further development of about twelve thousand acres in east Texas. BP did not disclose financial terms. The agreements were signed on the sidelines of the G20 summit in Miami in the presence of Azerbaijani President Ilham Aliyev. BP and SOCAR have worked together in Azerbaijan for more than thirty years."
+    },
+    {
+      "num": 13,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "13-weather.mp3",
+      "duration": 44.82,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Mostly cloudy, with a high near forty-five. Southwest wind around zero miles per hour. Tonight: Cloudy, with a low around thirty-two. Northeast wind around zero miles per hour. On Monday, light snow, high near thirty-eight. Monday Night, light snow, low around twenty-six. On Tuesday, a chance of light snow then a chance of snow showers, high near thirty-six. Tuesday Night, a chance of snow showers then partly cloudy, low around nineteen. On Wednesday, sunny, high near thirty-two. Wednesday Night, partly cloudy then a slight chance of light snow, low around twenty-two. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-six. On Friday, a slight chance of light snow, high near thirty-five.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "45F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tonight",
+          "temp": "32F",
+          "short": "Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "38F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "26F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow then Chance Snow Showers"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "19F",
+          "short": "Chance Snow Showers then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "32F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "22F",
+          "short": "Partly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "14-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
