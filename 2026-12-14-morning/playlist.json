@@ -1,0 +1,169 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-14",
+  "date_display": "Monday, December 14, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 344.67,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.06,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-14.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Serbia Tightens Arms-Plant Security After Blasts Kill 14; Sabotage Not Ruled Out",
+      "file": "02-story-01.mp3",
+      "duration": 46.37,
+      "text": "Serbia ordered heightened security at all military installations and defense-industry facilities Sunday as investigators sought to establish what caused a series of blasts that devastated a major explosives factory near Belgrade, the Wall Street Journal reported. The disaster at the Prva Iskra factory has killed at least fourteen people and injured more than one thousand seven hundred, and has prompted fears of sabotage as European governments face a Russian campaign of covert operations against businesses supporting Ukraine. Serbian authorities said they had no evidence of foreign involvement but would not rule anything out. Acting President Aleksandar Cupic said, \"No cause is being ruled out in advance.\" Krusik, another large ammunition maker, suspends production Monday through Friday for safety checks."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Iran Escalates Campaign Against Western Assets, Forcing U.S. to Rethink Base Protection",
+      "file": "03-story-02.mp3",
+      "duration": 22.73,
+      "text": "The regime in Tehran is escalating its efforts to target Western assets, a campaign that has compelled the U S to rethink where its armed forces are stationed and how they are protected. The Wall Street Journal's front-page report ties the push to a failed attack on a U K air base that U S prosecutors say Iran-backed operatives planned, with a bomb-laden van meant for RAF Fairford, where U S B-one bombers had been based."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Vance Urges Corporate Leaders at G-20 to Share AI Spoils More Equitably",
+      "file": "04-story-03.mp3",
+      "duration": 17.42,
+      "text": "Vance counseled corporate leaders at the G-twenty to more equitably share the spoils of the A I boom. The Wall Street Journal's front page also describes Miami as the newest U S epicenter of wealth and power, with billionaire and cabinet-level events packing venues around the G-twenty at Trump's Doral resort."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Earthquake in Northwest China Kills at Least 37",
+      "file": "05-story-04.mp3",
+      "duration": 6.29,
+      "text": "An earthquake in northwest China killed at least thirty-seven people and injured eighty-eight."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot Cabinet Unanimously Approves State Inquiry Into Oct. 7",
+      "file": "06-story-05.mp3",
+      "duration": 67.39,
+      "text": "Prime Minister Gadi Ayzenkot's cabinet on Monday unanimously approved a state commission of inquiry into the October seventh, twenty twenty-three, Hamas attack and the years leading up to it, its first major act since taking office, the Times of Israel and the Associated Press reported. The decision came one thousand one hundred sixty-four days after the massacre. \"For too long we have been left with question marks,\" Ayzenkot said, adding that an independent, professional state commission is the best way to begin to provide answers. The previous government under Benjamin Netanyahu had refused to appoint one, and more than seventy percent of the public supports it. In its first meeting the cabinet also approved seven deputy ministers, including United Toerah Judaism's Yahahkov Asher at the Interior Ministry and Moshe Rosenthal at Education, and Ayzenkot held a first working meeting with Attorney General Gali Bahhahrov Meeahrah, whom the last government had tried to fire. Ayzenkot is expected to meet President Trump at Mar-a-Lago in the week of December twentieth, his first trip abroad as prime minister, with Iran, Gaza and Saudi ties on the agenda, the Associated Press and the Jerusalem Post reported."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Hard-Line Protesters Fight Police in Tel Aviv, Testing Eisenkot's New Government",
+      "file": "07-story-06.mp3",
+      "duration": 21.48,
+      "text": "Hundreds of hard-line demonstrators chanting anti-Arab slogans fought with police in Tel Aviv, testing the nerve of Prime Minister Ayzenkot's new government. Police said they arrested thirty-two protesters after stone-throwing and attacks on officers on the Ayalon highway, with five officers hurt, Time reported; National Security Minister Yair Golan said calls such as \"death to Arabs\" are a red line."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Porush and Stark: Most of Moetzes Told Us to Vote Against Government",
+      "file": "08-story-07.mp3",
+      "duration": 51.34,
+      "text": "M Ks Meir Pohroosh and Elyakim Stark published a notice in Monday's Hamevaser headed \"Setting the Record Straight\" saying a majority of the Moetzes Gedolei HaTorah told them to vote against Gadi Ayzenkot's government, directly contradicting Sunday's Hamodeeah notice from Moetzes secretary Rahv Yahahkov Waltzer, Israel National News reported. An accompanying Hamevaser editorial argued that membership of the Moetzes is set by the party bylaws filed in nineteen ninety-four, not by its secretary or newspaper editors, and said a count of the full list, which includes the Boyan, Biala, Belz, Gur, Vizhnitz, Modzitz, Sadigura, Slonim, Seret-Vizhnitz, Erlau and Sanz rebbes, shows a clear majority opposed. Neither paper said how any individual Rehbeh ruled, and VIN News noted that five of seven United Toerah Judaism M Ks voted for the government Thursday, fifty-eight to fifty."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "SpaceX to Build 64-Foot Wall Around Power Plant Serving Colossus Data Centers",
+      "file": "09-story-08.mp3",
+      "duration": 45.53,
+      "text": "SpaceX plans to build a six-story, sixty-four foot wall around the Southaven, Mississippi, power plant that supplies its Colossus A I data centers to cut noise, Southaven Mayor Darren Musselwhite told Fox13 Memphis, according to The A I Insider. He said it should be in place by the end of January. Residents have sued over near-constant noise, and SpaceX has reportedly offered to buy out neighbors. The wall will not address air pollution: a recent MIT study found nitrogen oxide emissions around Colossus two average eight hundred seventy kilograms per hour, nineteen times what turbines with standard controls would be expected to release. Separately, SpaceX moved Super Heavy Booster twenty-four to Kennedy Space Center in Florida for pre-launch testing, Spaceflight Now reported, advancing the first Florida Starship launch planned for early twenty twenty-seven."
+    },
+    {
+      "num": 10,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "10-weather.mp3",
+      "duration": 58.37,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Snow after eight o'clock in the morning. Cloudy, with a high near thirty-six. Northeast wind five to ten miles per hour, with gusts as high as twenty-five miles per hour. Chance of precipitation is ninety percent. New snow accumulation of one to two inches possible. Tonight: Snow. Cloudy, with a low around twenty-five. Northwest wind zero to ten miles per hour. Chance of precipitation is eighty percent. New snow accumulation of one to three inches possible. On Tuesday, a chance of light snow, high near thirty-six. Tuesday Night, mostly cloudy, low around sixteen. On Wednesday, sunny, high near thirty-one. Wednesday Night, mostly cloudy then a slight chance of light snow, low around twenty. On Thursday, light snow likely, high near thirty-six. Thursday Night, light snow likely, low around twenty-six. On Friday, a slight chance of light snow, high near thirty-four. Friday Night, mostly cloudy, low around twenty-one. On Saturday, partly sunny then a slight chance of light snow, high near thirty-five.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "36F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tonight",
+          "temp": "25F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "16F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "31F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Light Snow Likely"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Light Snow Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "34F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "21F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "35F",
+          "short": "Partly Sunny then Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "11-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
