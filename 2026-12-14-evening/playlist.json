@@ -1,0 +1,151 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-14",
+  "date_display": "Monday, December 14, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 318.79,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.11,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-12-14.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "U.S. and India Sign Trade Deal at G20; Vietnam Deal Ends Nearly All Tariffs on American Goods",
+      "file": "02-story-01.mp3",
+      "duration": 46.2,
+      "text": "The United States and India signed a trade deal Monday on the sidelines of the G20 summit at Trump National Doral, after months of negotiation, Al Jazeera reported, citing Reuters. India will buy about five hundred billion dollars of U S goods over five years, including energy, aircraft, aircraft engines and GPUs and other data-center equipment, with a concessional tariff pathway for Indian toys and leather and preferential access for Indian diamonds and jewelry. The deal takes effect after the final text is signed and Indian legal procedures are completed, and analysts cautioned that many details were not yet public. The Associated Press reported that U S and Vietnamese leaders earlier signed a deal that included Boeing purchases and ending nearly all tariffs on American goods, Trump said."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Trump: Turkey Agreed to Give Up Russian S-400s, Clearing Path to F-35s",
+      "file": "03-story-02.mp3",
+      "duration": 35.35,
+      "text": "President Trump told reporters at the G20 Monday that Turkey had agreed to get rid of its Russian-made S-four hundred air-defense systems, a key U S condition for lifting restrictions on F-thirty-five transfers, Al-Monitor reported. \"They've actually done it,\" he said, but declined to name the country that would receive the systems. The announcement could end nearly five years of tension and allow Turkey to receive F-35s it has already paid for and buy more. Middle East Eye had reported a Turkish sale to Indonesia, but an Indonesian Defense Ministry spokesman said earlier Monday that Jakarta has no plans to acquire the S-four hundred."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Stocks Close Lower as Banks and Tech Slide; Oracle Reports After the Bell",
+      "file": "04-story-03.mp3",
+      "duration": 50.93,
+      "text": "Wall Street gave up an early rally and finished lower Monday, CNBC reported. The Dow Jones Industrial Average fell four hundred ninety-four.thirty-three points, or one.one percent, to forty-eight,four hundred ninety-nine.fifty-five, the S and P five hundred lost one.fifteen percent to six,nine hundred eighty-four.fifty-eight and the Nasdaq Composite lost one.eighteen percent to twenty-three,three hundred eight.seventy-five. JPMorgan shed almost three percent, while Bank of America and Wells Fargo fell about two percent each. Worries over financing the artificial intelligence build-out and a Federal Reserve outlook that includes more rate increases weighed on stocks. After the close, Oracle reported fiscal second-quarter revenue up thirty-eight percent to twenty-two point one billion dollars, above estimates, but with negative free cash flow of twenty-four point four billion dollars, ETF.net reported. Its shares rose in after-hours trading."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "U.S. Says Iranian Drones Aimed at Troops in Kuwait Were Intercepted; Iran Cites Hengam Island Strike",
+      "file": "05-story-04.mp3",
+      "duration": 41.16,
+      "text": "U S forces intercepted all attempted Iranian drone attacks on American troops in Kuwait over recent hours, a U S official told Fox News Monday, adding that the Revolutionary Guard's claims of damage \"are false.\" The Guard said it hit a radio command-and-control center for U S drones at Ali Al Salem Air Base and cast the attack as retaliation for a U S airstrike on a communications tower on Hengam Island the night before, which U S officials had not confirmed. Kuwait's Foreign Ministry condemned a \"flagrant\" violation of its sovereignty, and Saudi Arabia, the UAE, Jordan and the Gulf Cooperation Council issued statements of solidarity. Stars and Stripes reported at least ten attacks this month on commercial vessels near the Strait of Hormuz."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Liberman and Witkoff Speak on Iran and Gaza, Agree to Meet Soon",
+      "file": "06-story-05.mp3",
+      "duration": 39.62,
+      "text": "Defense Minister Avigdor Liberman spoke by phone Monday evening with Steve Witkoff, President Trump's special envoy, reviewing the international and regional agenda, Liberman's office said, as reported by JFeed. They agreed to stay in contact and to meet face to face soon to discuss Iran's nuclear program, the Gaza Strip and the expansion of regional arrangements. The call came hours after Liberman's first working meeting with Foreign Minister Yair Lapid since the government was formed, and a day before the new government's first security cabinet meeting, set for Tuesday. Former Defense Minister Israel Katz has claimed that Prime Minister Gadi Ayzenkot blocked a joint U S-Israeli strike plan on Iran before taking office."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Eisenkot, UTJ Reportedly Agree to De Facto Freeze on Yeshiva-Student Arrests",
+      "file": "07-story-06.mp3",
+      "duration": 39.17,
+      "text": "Prime Minister Gadi Ayzenkot agreed to give United Toerah Judaism a de facto freeze on arrests of bnei yesheevoes, with the cabinet expected to approve a \"change in enforcement priorities,\" probably Sunday, that in practice would halt arrests until a draft law passes, The yesheeva World reported Monday afternoon. The terms have not been published by the government. The reported understanding follows the first arrest of a yesheeva student for draft evasion since the government was sworn in last week. Housing and Construction Minister Yitzhak Goldknopf of U T J called that arrest \"a disgrace in a Jewish state\" on Sunday and said blocking such arrests is why he joined the coalition, The Times of Israel reported."
+    },
+    {
+      "num": 8,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "08-weather.mp3",
+      "duration": 58.56,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Snow. Cloudy, with a high near thirty-six. North wind around ten miles per hour, with gusts as high as twenty-five miles per hour. Chance of precipitation is ninety percent. New snow accumulation of less than one inch possible. Tonight: Snow. Cloudy, with a low around twenty-five. Northwest wind zero to ten miles per hour. Chance of precipitation is eighty percent. New snow accumulation of one to three inches possible. On Tuesday, a chance of light snow, high near thirty-six. Tuesday Night, mostly cloudy, low around sixteen. On Wednesday, sunny, high near thirty-one. Wednesday Night, mostly cloudy then a slight chance of light snow, low around twenty. On Thursday, rain and snow likely, high near thirty-six. Thursday Night, rain and snow likely, low around twenty-four. On Friday, a slight chance of light snow then mostly cloudy, high near thirty-four. Friday Night, mostly cloudy, low around nineteen. On Saturday, partly sunny then a slight chance of light snow, high near thirty-four.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "36F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tonight",
+          "temp": "25F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "16F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "31F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Rain And Snow Likely"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "24F",
+          "short": "Rain And Snow Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "34F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "19F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "34F",
+          "short": "Partly Sunny then Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "09-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
