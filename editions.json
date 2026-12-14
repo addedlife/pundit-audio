@@ -1,6 +1,20 @@
 {
  "editions": [
   {
+   "slug": "2026-12-12-motzei",
+   "date": "2026-12-12",
+   "mode": "motzei",
+   "label": "Motzei",
+   "front": "2026-12-12-motzei/front.html"
+  },
+  {
+   "slug": "2026-12-13-late",
+   "date": "2026-12-13",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-13-late/front.html"
+  },
+  {
    "slug": "2026-12-13-morning",
    "date": "2026-12-13",
    "mode": "morning",
@@ -29,18 +43,18 @@
    "front": "2026-12-13-evening/front.html"
   },
   {
-   "slug": "2026-12-13-late",
-   "date": "2026-12-13",
-   "mode": "late",
-   "label": "Late",
-   "front": "2026-12-13-late/front.html"
-  },
-  {
    "slug": "2026-12-13-night",
    "date": "2026-12-13",
    "mode": "night",
    "label": "Night",
    "front": "2026-12-13-night/front.html"
+  },
+  {
+   "slug": "2026-12-14-late",
+   "date": "2026-12-14",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-14-late/front.html"
   }
  ]
 }
