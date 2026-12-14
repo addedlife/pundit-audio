@@ -1,20 +1,6 @@
 {
  "editions": [
   {
-   "slug": "2026-12-12-motzei",
-   "date": "2026-12-12",
-   "mode": "motzei",
-   "label": "Motzei",
-   "front": "2026-12-12-motzei/front.html"
-  },
-  {
-   "slug": "2026-12-13-late",
-   "date": "2026-12-13",
-   "mode": "late",
-   "label": "Late",
-   "front": "2026-12-13-late/front.html"
-  },
-  {
    "slug": "2026-12-13-morning",
    "date": "2026-12-13",
    "mode": "morning",
@@ -27,13 +13,6 @@
    "mode": "noon",
    "label": "Noon",
    "front": "2026-12-13-noon/front.html"
-  },
-  {
-   "slug": "2026-12-13-afternoon",
-   "date": "2026-12-13",
-   "mode": "afternoon",
-   "label": "Afternoon",
-   "front": "2026-12-13-afternoon/front.html"
   },
   {
    "slug": "2026-12-13-evening",
@@ -50,11 +29,18 @@
    "front": "2026-12-13-night/front.html"
   },
   {
-   "slug": "2026-12-14-late",
-   "date": "2026-12-14",
+   "slug": "2026-12-13-afternoon",
+   "date": "2026-12-13",
+   "mode": "afternoon",
+   "label": "Afternoon",
+   "front": "2026-12-13-afternoon/front.html"
+  },
+  {
+   "slug": "2026-12-13-late",
+   "date": "2026-12-13",
    "mode": "late",
    "label": "Late",
-   "front": "2026-12-14-late/front.html"
+   "front": "2026-12-13-late/front.html"
   },
   {
    "slug": "2026-12-14-morning",
