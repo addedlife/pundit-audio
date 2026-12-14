@@ -55,6 +55,13 @@
    "mode": "late",
    "label": "Late",
    "front": "2026-12-14-late/front.html"
+  },
+  {
+   "slug": "2026-12-14-morning",
+   "date": "2026-12-14",
+   "mode": "morning",
+   "label": "Morning",
+   "front": "2026-12-14-morning/front.html"
   }
  ]
 }
