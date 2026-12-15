@@ -6,7 +6,7 @@
   "label": "Night Brief",
   "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
   "arad_delivery": "off",
-  "total_duration": 310.73,
+  "total_duration": 385.63,
   "tracks": [
     {
       "num": 1,
@@ -65,10 +65,28 @@
     },
     {
       "num": 7,
+      "id": "story-06",
+      "section": "Tech",
+      "title": "Tesla's Holiday Update Retires Voice Commands; Grok Takes Over One-Tap Voice Control",
+      "file": "07-story-06.mp3",
+      "duration": 45.0,
+      "text": "With the twenty twenty-six Holiday Update, Grok fully takes over voice controls in Tesla vehicles in regions where it is available, and a single tap of the voice button now opens it, Not a Tesla App reported Monday. Previously a tap brought up Tesla's traditional voice commands and Grok required pressing and holding the button. The change applies to every Model three, Model Y, twenty twenty-one-and-later Model S and Model X, and Cybertruck where Grok is offered. Regions without Grok and legacy Model S and X vehicles keep the old system for now. The update also adds text messaging to Grok, the last major function only the old system handled, and brings Grok to Intel-based Model three and Model Y vehicles that lacked it. The outlet noted Musk has said Grok will be able to control FSD, such as choosing a route or where to park, which has not yet arrived."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Other Notable",
+      "title": "Australia Vows to 'Stamp Out' Antisemitism One Year After Bondi Hanukkah Massacre",
+      "file": "08-story-07.mp3",
+      "duration": 29.9,
+      "text": "Elsewhere, Australia must \"stamp out\" antisemitism, the acting prime minister said on the first anniversary of the Bondi Beach attack on a Hah-noo-kah gathering, AFP reported in The Times of Israel's liveblog. Fifteen people were killed when a father and son opened fire on the crowded community event, in the nation's worst mass shooting in decades, and dozens were wounded. A sixteenth victim died last month of complications from her wounds. Dignitaries laid flowers at a memorial event in Sydney on Monday marking the anniversary."
+    },
+    {
+      "num": 9,
       "id": "weather",
       "section": "Weather",
       "title": "South Bend, IN Forecast & 5-Day Outlook",
-      "file": "07-weather.mp3",
+      "file": "09-weather.mp3",
       "duration": 58.87,
       "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Snow. Cloudy, with a low around twenty-five. Northwest wind zero to ten miles per hour. Chance of precipitation is ninety percent. New snow accumulation of one to two inches possible. Tuesday: A chance of snow before five o'clock in the afternoon. Mostly cloudy, with a high near thirty-six. West wind zero to five miles per hour. Chance of precipitation is thirty percent. New snow accumulation of less than one inch possible. Tuesday Night, mostly cloudy, low around sixteen. On Wednesday, sunny, high near thirty-one. Wednesday Night, mostly cloudy then a slight chance of light snow, low around twenty. On Thursday, rain and snow likely, high near thirty-six. Thursday Night, rain and snow likely, low around twenty-four. On Friday, a slight chance of light snow then mostly cloudy, high near thirty-four. Friday Night, mostly cloudy, low around nineteen. On Saturday, partly sunny then a slight chance of light snow, high near thirty-four. Saturday Night, a slight chance of light snow, low around twenty-seven.",
       "periods": [
@@ -130,11 +148,11 @@
       ]
     },
     {
-      "num": 8,
+      "num": 10,
       "id": "signoff",
       "section": "SBR News",
       "title": "That's the latest from SBR News",
-      "file": "08-signoff.mp3",
+      "file": "10-signoff.mp3",
       "duration": 2.69,
       "text": "That's the latest from S B R News."
     }
