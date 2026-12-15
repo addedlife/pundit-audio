@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-15",
+  "date_display": "Tuesday, December 15, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 491.74,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.12,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-15.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Judge Throws Out Third Comey Prosecution",
+      "file": "02-story-01.mp3",
+      "duration": 37.46,
+      "text": "A judge threw out charges that ex-FBI Director Comey leaked classified information in twenty sixteen, rejecting the Justice Department's third attempt to prosecute him. U S District Judge Trevor McFadden, a Trump appointee, dismissed the case Monday in Washington, Reuters and The Wall Street Journal reported. Prosecutors had used an unusual criminal information filing in October as a placeholder to stop the ten year statute of limitations from expiring. Judge McFadden held that the window required a grand-jury indictment and called the information a legal nullity. The department said the ruling was not on the merits, and a separate case against Comey remains ongoing."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Britain Accuses Russia of Energy Cyberattack",
+      "file": "03-story-02.mp3",
+      "duration": 37.14,
+      "text": "Britain accused Russia of carrying out a June cyberattack on its energy sector, drawing attention to Moscow's aggression toward countries that support Ukraine. The accusation, made Monday, was the first time Britain has directly accused Moscow of targeting the United Kingdom in its hybrid campaign, The Wall Street Journal reported. London said it was almost certain that FSB Center sixteen, a cyber unit of Russia's domestic intelligence agency, carried out the June attack. The impact was limited and never threatened energy supply. Britain sanctioned Center sixteen and held urgent talks with energy company heads, while the Kremlin denied the accusation as absolutely groundless."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Cook Hearing Moves to White House",
+      "file": "04-story-03.mp3",
+      "duration": 34.15,
+      "text": "Trump's sixteen month effort to remove Lisa Cook from the Fed's board was expected to move to the White House, where a committee of his appointees planned to hold a hearing on whether he has grounds to fire her. The closed-door hearing was set for Monday, and Cook declined to attend, Reuters reported. The committee told Cook's lawyer that the Justice Department is not actively investigating her alleged false statements on mortgage documents. Her lawyer, Abbe Lowell, wrote Sunday that if there is not even probable cause to charge her, there cannot be legal cause to remove her. The Supreme Court ruled in June that a Fed governor can be fired only for cause."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "EU Chief Sees New Footing With Israel",
+      "file": "05-story-04.mp3",
+      "duration": 35.06,
+      "text": "The European Union's foreign policy chief said Tuesday in Jerusalem that she saw an opportunity to put relations with Israel on a new footing, days after the new government was appointed, Reuters reported. Kaja Kallas spoke at a joint press conference with Foreign Minister Yair Lapid. She welcomed the new government's stated priorities: implementing the Gaza peace plan, tackling settler violence, and restoring diplomatic ties with some European Union member states. Lapid said the European relationship was a priority even where they disagree. The European Union is Israel's biggest trading partner, about a third of its goods trade last year."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Israel Strikes Hezbollah Sites in Bekaa",
+      "file": "06-story-05.mp3",
+      "duration": 29.2,
+      "text": "Israel's military said Monday it struck underground infrastructure it said Hezbollah was using in eastern Lebanon's Bekaa, days after Prime Minister Gadi Ayzenkot took office, Reuters reported. The military said it acted after identifying Hezbollah activity at the sites. No evacuation warnings were issued and there was no immediate report of casualties. Israel had carried out rare strikes in eastern Lebanon in November, and it continues strikes in southern Lebanon despite the June ceasefire with Hezbollah."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Government Seeks Delay on Draft Benefits",
+      "file": "07-story-06.mp3",
+      "duration": 38.0,
+      "text": "The government is seeking a forty-five day extension from the High Court to examine canceling benefits for ha-ray-dee draft evaders, i24NEWS reported Tuesday. Prime Minister Gadi Ayzenkot, with the finance and transportation ministers, wants more time on benefits including property-tax discounts and public-transportation benefits, as required under a High Court ruling. Attorney General Gali Bahhahrov Meeahrah supports filing the request, a reversal after she previously opposed government extension requests on this issue. Before the government was formed, Ayzenkot's bloc had declared it would cancel the benefits. Opposition members Simcha Rothman and Yitzhak Kroizer mocked the delay."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "R' Kalman Ber Plans Reconciliation Forum",
+      "file": "08-story-07.mp3",
+      "duration": 32.62,
+      "text": "Rabbi Kalman Ber said Sunday night in Tbilisi, Georgia, that he intends to set up an intersectoral reconciliation forum, citing the deep rift in Israeli society, Maariv reported Monday. The Ashkenazi chief rabbi spoke at a Conference of European Rabbis event. He said the forum would bring together rabbis and thinkers with public figures and leaders, with the goal not to agree on everything, but to learn to manage disagreement out of respect and love. He linked the division to October seventh and drew on Yosef and his brothers in this week's parsha. No first-meeting date was reported."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "New York DMV Changes Head-Covering Photo Rules",
+      "file": "09-story-08.mp3",
+      "duration": 40.87,
+      "text": "New York's DMV agreed Monday to overhaul its procedures for photographing motorists who wear religious head coverings, in a ninety thousand dollars settlement reached Monday, Matzahv reported. The case was brought by Sara Fellig, a Crown Heights Chabad resident who was told to remove her hat over her sheitel at a Brooklyn DMV office on November thirteenth, twenty twenty-five, despite state rules permitting religious coverings if the face remains visible. Under the settlement, automated software will assess whether a covering interferes with facial identification. If a photo is rejected, the applicant may adjust the covering in private or reschedule at no charge. The DMV will also issue revised statewide instructions and add the procedures to new-employee training."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Grok Image Lawsuits Consolidated in Arkansas",
+      "file": "10-story-09.mp3",
+      "duration": 38.74,
+      "text": "A federal panel said Monday it will consolidate in Arkansas twenty lawsuits alleging Elon Musk's SpaceX Super Intelligence produced child sexual abuse images through its Grok chatbot, Reuters reported. The cases will be centralized before U S District Judge Timothy Brooks. Plaintiffs say nonconsensual sexual images of them as minors or adults were generated by Grok, with the majority of cases brought in Arkansas. SpaceX supported the consolidation bid, disputes the allegations, condemns creation of the images as a prohibited use, and says the images' creators, not SpaceX, are liable. State suits by Virginia and Oregon over Grok safety are not part of the consolidation."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Cloudflare Signs $8.6 Billion AI Deal",
+      "file": "11-story-10.mp3",
+      "duration": 38.46,
+      "text": "Cloudflare said Monday it signed a seven-year agreement worth more than eight point six billion dollars with an unnamed United States artificial-intelligence company to meet surging demand for computing power to run A I agents at scale, Reuters reported. The deal includes a seven point nine billion dollars computing-infrastructure contract and an expanded commitment of more than seven hundred fifty million dollars for cloud services. Cloudflare plans to deliver about forty-five percent of the capacity by the end of the second quarter next year and to be fully deployed by the end of twenty twenty-seven, spending about two point three billion dollars on new equipment. It raised its fourth-quarter and full-year revenue forecasts."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "General Atomics to Reopen Reaper Production",
+      "file": "12-story-11.mp3",
+      "duration": 35.83,
+      "text": "Elsewhere, General Atomics has taken steps to reopen MQ-nine Reaper production, as the company bets on new military orders to replace dozens of the drones lost in the Iran war. The San Diego line would cost about six hundred million dollars to rezoom, Reuters reported overnight. Up to two hundred fifty million dollars would re-establish MQ-9A manufacturing and three hundred fifty million dollars would go to the supply chain and production line, according to a company document Reuters saw. The Air Force has lost as many as forty MQ-9s since the end of February, about a quarter of its airworthy fleet. The line closed in twenty twenty-five for lack of orders."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "Snow Showers and Advisory for South Bend Tuesday",
+      "file": "13-story-12.mp3",
+      "duration": 33.23,
+      "text": "Snow showers fall Tuesday across South Bend under a winter weather advisory until ten o'clock in the morning, with a high near thirty-four degrees and a low near nineteen, weather.com reported Tuesday morning. It was cloudy and twenty-six degrees early Tuesday, with snow chances peaking late in the morning and easing to cloudy by early afternoon. About a tenth of an inch of snow was expected Tuesday, with partly cloudy skies Tuesday night. Wednesday turns mostly sunny with a high near thirty-one, Thursday brings afternoon snow showers and a high near thirty-six, and Sunday warms to near forty-six."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 53.23,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Snow showers likely before four o'clock in the afternoon. Mostly cloudy, with a high near thirty-five. Southwest wind around five miles per hour. Chance of precipitation is seventy percent. New snow accumulation of around one inch possible. Tonight: Partly cloudy, with a low around seventeen. West wind around five miles per hour. On Wednesday, sunny, high near thirty. Wednesday Night, mostly cloudy, low around twenty. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, rain and snow likely, low around twenty-six. On Friday, a slight chance of light snow then mostly cloudy, high near thirty-five. Friday Night, mostly cloudy then a slight chance of light snow, low around twenty. On Saturday, a slight chance of light snow, high near thirty-four. Saturday Night, a chance of light snow, low around twenty-six. On Sunday, a slight chance of light snow, high near forty.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "35F",
+          "short": "Snow Showers Likely"
+        },
+        {
+          "name": "Tonight",
+          "temp": "17F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "30F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Rain And Snow Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Saturday",
+          "temp": "34F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "26F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Sunday",
+          "temp": "40F",
+          "short": "Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
