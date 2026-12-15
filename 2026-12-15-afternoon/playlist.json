@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-15",
+  "date_display": "Tuesday, December 15, 2026",
+  "slot": "afternoon",
+  "label": "Afternoon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 511.16,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Afternoon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.27,
+      "text": "This ... is SBR News. Your Afternoon Brief for 2026-12-15.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump to Talk AI Guardrails With Xi",
+      "file": "02-story-01.mp3",
+      "duration": 35.84,
+      "text": "President Trump said Tuesday the United States would discuss potential artificial-intelligence safeguards with China's Xi Jinping and other world leaders, while rejecting international efforts to impose sweeping regulations on the technology, Reuters reported from the Group of twenty summit in Florida. \"I'll be talking to President Xi about that because we're both the leaders by a lot, and we want to see if guardrails will be necessary,\" Trump said. \"The United States totally rejects any attempt to construct a globalist regime to restrict or overregulate super intelligence.\" The two leaders have met three times in twenty twenty-six with little agreement on governing A I."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Mexico Leaves G20 Without a U.S. Trade Deal",
+      "file": "03-story-02.mp3",
+      "duration": 37.88,
+      "text": "Mexico was set to leave the G20 summit in Miami on Tuesday without a trade deal with the United States, dashing hopes of tariff relief for key industries as Washington threatened fresh penalties and pressed President Claudia Sheinbaum for concessions, Reuters reported. Sheinbaum confirmed Monday that the countries had agreed not to sign an interim deal at the summit, despite weeks of talks on reducing United States tariffs on Mexican automobiles, steel and aluminum. She said negotiations would rezoom next week. Economy Minister Marcelo Ebrard has said Mexico wants automotive tariffs lowered to fifteen percent, matching rates offered to Japan, South Korea and the European Union."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "AI Models Used to Lure Men to Fight for Russia",
+      "file": "04-story-03.mp3",
+      "duration": 37.79,
+      "text": "A Russian software firm misused artificial-intelligence models and other products from Anthropic, OpenAI and Meta in a scheme to lure men from Africa, Asia and South America into fighting for Russia in Ukraine, the companies said Tuesday, Reuters reported. The campaign targeted economically vulnerable people in as many as twenty countries with promises of signing bonuses and salaries for noncombat roles, while recruiters meant to enlist them as frontline soldiers, the companies said. Anthropic and OpenAI attributed it to Moscow's Skala Technologies, which denied engaging in recruitment or deceptive campaigns. Anthropic said at least fifteen people were recorded arriving in Russia."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Central Bank Chief Warns Defense Budget Needs 25% VAT",
+      "file": "05-story-04.mp3",
+      "duration": 38.41,
+      "text": "Bank of Israel Governor Amir Yaron warned Tuesday that a political deal to sharply boost defense spending in twenty twenty-seven would require steep tax increases to prevent a spike in the deficit and public debt, Reuters reported. The coalition agreed to a base defense budget of at least one hundred eighty-five billion shekels, about fifty-five billion dollars, next year. Yaron said such a budget implied debt rising above ninety percent of gross domestic product from around seventy percent now. \"If we want to maintain a debt-to-GDP ratio of around seventy percent — just to give you a sense of the scale — we would need to raise the VAT by seven percent,\" he said, taking the rate from eighteen percent to twenty-five percent."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Liberman Replaces His Military Secretary",
+      "file": "06-story-05.mp3",
+      "duration": 36.82,
+      "text": "Defense Minister Avigdor Liberman is replacing Brig. General Hisham Ibrahim as the defense minister's military secretary, only months after Ibrahim took up the post in June under former defense minister Israel Katz, JFeed reported Tuesday. Liberman presented the move as an agreed transition, calling Ibrahim \"a brave and highly decorated commander\" and saying the two had agreed on his taking office that Ibrahim would soon conclude his role ahead of competing for other significant positions in the I D F. No successor had been announced. The step followed Prime Minister Gadi Ayzenkot's replacement of his own military secretary on Sunday, December thirteenth."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Shas Sages to Weigh Joining the Government",
+      "file": "07-story-06.mp3",
+      "duration": 39.93,
+      "text": "Shahs's Council of Toerah Sages was expected to convene Wednesday, December sixteenth, on whether Shahs should join Prime Minister Gadi Ayzenkot's government, sworn in December tenth, JFeed reported Tuesday. United Toerah Judaism joined the coalition after Rabbi Duv Lando approved the move; Shahs's council had instructed its lawmakers to vote against the government's formation. The session followed Monday-night meetings in which council member Rabbi Avraham Salim met separately with Rabbi Duv Lando and Rabbi Moshe Hillel Hirsch. Rabbi Duv Lando reportedly said Shahs should join to exert influence from within, while Rabbi Avraham Salim said the council majority held it would not be right to join at this stage."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Rothman Calls for Bribery Probe of Attorney General",
+      "file": "08-story-07.mp3",
+      "duration": 36.08,
+      "text": "M K Simcha Rothman of Religious Zionism called Tuesday for an investigation of Attorney General Gali Bahhahrov Meeahrah and ha-ray-dee lawmakers for bribery, fraud and breach of trust, JFeed reported from his Galei Israel radio interview. Rothman said the Kuh-nesset's fifty-nine to forty vote early Tuesday repealing the law limiting the attorney general's powers, followed by her agreement to a forty-five day delay in examining cancellation of benefits for ha-ray-dee draft evaders, raised suspicion of a quid pro quo. Four United Toerah Judaism lawmakers voted for the repeal. \"We will return to power, we will investigate,\" Rothman said."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "Hochul Pledges $350 Million for More Subway Gates",
+      "file": "09-story-08.mp3",
+      "duration": 40.77,
+      "text": "New York Governor Kathy Hochul pledged Tuesday another three hundred fifty million dollars for modern fare gates at fifty more New York City subway stations, expanding the overhaul to two hundred stations by the end of twenty twenty-nine, after the fatal beating of Brooklyn chef Liang Jie Cai, known as Jacky, the Wall Street Journal and CNN reported. Liang, forty-two, was attacked on a subway platform on November twenty-fifth and died of his injuries on December fourth; the teenagers charged had entered without paying, authorities said. The new gates, with sensors and long double doors, cut fare evasion by an average of thirty-five percent at twenty pilot stations, the governor's office said. Permanent installation begins this month at the 72nd Street station."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Grok Bot Now Builds and Publishes Web Apps",
+      "file": "10-story-09.mp3",
+      "duration": 32.98,
+      "text": "Grok Bot can now build and publish web apps from a chat, with hosting, a database and user sign-in built in, the Grok Bot account announced Monday, December fourteenth, and Elon Musk promoted early Tuesday with the words \"Make and manage apps with Grok @Bot.\" The feature arrived in Grok Bot one.eleven.three, whose changelog says bots can build and publish web apps from chat, with a Publish card, an App secrets card and an Apps section in the Library. A Grok Build cloud agent writes the code, starting a fresh repository or deploying an existing GitHub repository, and security checks run before anything goes live."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "UK Orders Meta to Let Rival AI Agents Stay on WhatsApp",
+      "file": "11-story-10.mp3",
+      "duration": 34.91,
+      "text": "Britain's competition regulator told Meta to allow third-party artificial-intelligence agents on WhatsApp while it continues an anti-competition probe, after personal assistant Instinct said it had to stop serving users on the messaging app after December fourteenth, TechCrunch reported Tuesday. Meta's policy bans companies from using WhatsApp's Business API to serve general-purpose chatbots. Instinct's founder Noah Shinn said users could move to Signal, Telegram, iMessage or its new Android app, and that it would remain on WhatsApp in Europe, Brazil and Turkey. Meta said there was no reason for the regulator to intervene."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "New York Measles Cases Rise to 449",
+      "file": "12-story-11.mp3",
+      "duration": 40.48,
+      "text": "Elsewhere, New York state reported four hundred forty-nine measles cases on Tuesday, up eighty-four from its previous update, as a nationwide outbreak of the highly contagious disease continued to accelerate, Reuters reported. Hospitalizations linked to measles in the state rose to fifty-eight from fifty-three reported on December eighth. Six states have reported at least eighteen measles-related deaths, including two in New York and one in Indiana. The Centers for Disease Control and Prevention has recorded seven thousand eight hundred twenty-eight confirmed cases nationwide. The United States lost its measles elimination status in November after cases climbed to a thirty-five year high, fueled by declining vaccination coverage."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "Brunson Named AP Male Athlete of the Year",
+      "file": "13-story-12.mp3",
+      "duration": 36.94,
+      "text": "Jalen Brunson was named Tuesday the twenty twenty-six Associated Press Male Athlete of the Year after leading the New York Knicks to their first championship in fifty-three years, Reuters and the Associated Press reported. He received eighteen votes from a panel of fifty-eight sports journalists. Brunson, a three-time All-Star point guard, averaged twenty-eight.four points in nineteen postseason starts and was named Finals MVP after a five-game series win against the San Antonio Spurs. He became the sixth NBA player to win the award, given annually since nineteen thirty-one. Olympic figure skating champion Alysa Liu won the women's award Monday."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 54.43,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: A chance of snow. Partly sunny, with a high near thirty-five. Southwest wind around five miles per hour. Chance of precipitation is thirty percent. Tonight: A slight chance of snow between nine o'clock at night and ten o'clock at night. Partly cloudy, with a low around eighteen. Southwest wind around five miles per hour. Chance of precipitation is twenty percent. On Wednesday, sunny, high near thirty. Wednesday Night, mostly cloudy, low around twenty. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-seven. On Friday, a slight chance of light snow then mostly cloudy, high near thirty-six. Friday Night, mostly cloudy, low around twenty-four. On Saturday, partly sunny, high near thirty-four. Saturday Night, mostly cloudy then a slight chance of light snow, low around twenty-six. On Sunday, a slight chance of light snow, high near forty-one.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "35F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tonight",
+          "temp": "18F",
+          "short": "Slight Chance Light Snow then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "30F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "27F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "36F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "24F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "34F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "26F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
