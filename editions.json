@@ -1,7 +1,32 @@
 {
-  "editions": [
-    {"slug": "2026-12-14-night", "date": "2026-12-14", "mode": "night", "label": "Night", "front": "2026-12-14-night/front.html"},
-    {"slug": "2026-12-15-late", "date": "2026-12-15", "mode": "late", "label": "Late", "front": "2026-12-15-late/front.html"},
-    {"slug": "2026-12-15-morning", "date": "2026-12-15", "mode": "morning", "label": "Morning", "front": "2026-12-15-morning/front.html"}
-  ]
+ "editions": [
+  {
+   "slug": "2026-12-14-night",
+   "date": "2026-12-14",
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-12-14-night/front.html"
+  },
+  {
+   "slug": "2026-12-15-late",
+   "date": "2026-12-15",
+   "mode": "late",
+   "label": "Late",
+   "front": "2026-12-15-late/front.html"
+  },
+  {
+   "slug": "2026-12-15-morning",
+   "date": "2026-12-15",
+   "mode": "morning",
+   "label": "Morning",
+   "front": "2026-12-15-morning/front.html"
+  },
+  {
+   "slug": "2026-12-15-noon",
+   "date": "2026-12-15",
+   "mode": "noon",
+   "label": "Noon",
+   "front": "2026-12-15-noon/front.html"
+  }
+ ]
 }

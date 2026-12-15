@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-15",
+  "date_display": "Tuesday, December 15, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 528.34,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.02,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-15.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump and Xi Meet as Trade Truce Nears Expiry",
+      "file": "02-story-01.mp3",
+      "duration": 36.1,
+      "text": "President Trump was to host China's Xi Jinping for trade talks and a private dinner on Tuesday as the G20 summit in Florida drew to a close, their fourth meeting this year, Reuters reported. White House aides played down the prospect of major breakthroughs at what they predicted would be a largely unscripted encounter. The meeting came as the trade-war truce agreed late last year, pausing escalating tariffs and critical-mineral export curbs, nears its January tenth deadline. Trump has predicted the leaders will extend it. Xi was the only guest Trump personally greeted on the red carpet at Mar-a-Lago on Monday, and he sat beside Trump at Monday's plenary session."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "India Details U.S. Trade Deal Signed Monday",
+      "file": "03-story-02.mp3",
+      "duration": 39.3,
+      "text": "India said Tuesday that eligible goods would face a seventeen percent U S tariff under the interim trade deal President Trump and Prime Minister Narendra Modi signed off on Monday at the G20 summit in Florida, Reuters reported. About half of India's shipments would remain duty-free, and more than one thousand eight hundred fifty product categories covering about sixteen billion dollars of exports would be exempt from additional tariffs. New Delhi expects lower tariffs in exchange for buying American goods worth five hundred billion dollars, as the two countries seek to double trade by twenty thirty. Smartphones and generic drugs would keep duty-free access, India said. The agreement still requires final signatures and domestic legal approvals."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "LNG Tanker Hit in Strait of Hormuz",
+      "file": "04-story-03.mp3",
+      "duration": 37.06,
+      "text": "A liquefied natural gas tanker was struck by an unidentified projectile in the Strait of Hormuz on Monday, December fourteenth, sparking a fire in its engine room, the United Kingdom Maritime Trade Operations said Tuesday, Reuters reported. The incident occurred eleven nautical miles west of Oman's Khasab, and all crew members were safe. Qatar Gas Transport Company said Tuesday that its vessel Al Kharsaah was hit by an unidentified object while transiting the strait on Monday and sustained damage, with no crew injured. Iran's Revolutionary Guards navy said two tankers caught fire overnight after striking naval mines, Iranian state media reported Tuesday."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Liberman's First IDF Visit Goes to Chareidi Brigade",
+      "file": "05-story-04.mp3",
+      "duration": 38.19,
+      "text": "Defense Minister Avigdor Liberman made his first official visit to an I D F unit since taking office on Tuesday, choosing the Hasmonean Brigade, the army's first ha-ray-dee infantry brigade, accompanied by I D F Chief of Staff Lieutenant General Eyal Zamir, JFeed reported. The talks covered integrating ha-ray-dee combat soldiers and expanding service frameworks suited to the ha-ray-dee way of life. Zamir said the I D F aims to field three infantry battalions and a brigade reconnaissance unit, and that in twenty twenty-seven the army will begin establishing a regular tank battalion within the brigade. The brigade now has a regular Yonatan Battalion and a reserve Shimon Battalion."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Amit Consults Herzog on Oct. 7 Probe Panel",
+      "file": "06-story-05.mp3",
+      "duration": 38.14,
+      "text": "Supreme Court President Isaac Amit met President Isaac Herzog on Tuesday morning to discuss who would sit on the state commission of inquiry into the October seventh, twenty twenty-three, massacre, a day after the cabinet unanimously approved establishing it on Monday. Amit was also due to meet Kuh-nesset Speaker Matan Kahana and State Comptroller Yosef Elron. Amit and Herzog discussed choosing members reflecting a wide range of views, expertise and professional experience, and securing as broad a measure of public trust as possible, the President's Office said. Under the Commissions of Inquiry Law, Amit chooses all five members, including the chair. The cabinet asked for an interim report within a year."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "R' Moshe Sternbuch Burns a Draft Order",
+      "file": "07-story-06.mp3",
+      "duration": 35.27,
+      "text": "Rabbi Moshe Sternbuch, head of the rabbinical court of the Edah HaChareidis, broke into tears this week and threw a yesheeva student's military draft order into the fire at a ceremony outside his home in Jerusalem's Har Nof neighborhood, JFeed reported Tuesday, citing Keekar Hashabbat. He told hundreds of students that the army did not succeed and will not succeed against them. For years Rabbi Sternbuch has burned the wicks and oil left over from Hah-noo-kah inside his home; this time he held the burning in his courtyard. Dozens of young men who previously served time in military prison attended, along with hundreds more who face the threat of arrest."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Prayer Rally Tonight for Baba Baruch",
+      "file": "08-story-07.mp3",
+      "duration": 35.2,
+      "text": "A second mass prayer rally for the recovery of Baba Baruch Abuhatzeira was set for Tuesday evening, December fifteenth, at the tomb of his father, Baba Sali, in Netivot, where a first rally was held on December third, JFeed reported. His condition was still defined as serious and he had not woken up. The rally was to open at seven o'clock in the evening with words of Toerah, followed at seven thirty by chapters of Tehillim. Rabbi David Yosef, Rishon LeZion and Chief Rabbi of Israel, was expected to attend, along with Rabbi Yitzkhak David Grossman and Rabbi Benayahu Shmueli; Rabbi Yahahkov Ades was to lead the prayers."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "El Al and Delta Jets Collide at JFK",
+      "file": "09-story-08.mp3",
+      "duration": 37.68,
+      "text": "The tails of two aircraft collided on the tarmac at New York's John F. Kennedy International Airport at about twelve eleven in the morning Tuesday, leaving three people with minor injuries, authorities said, CNN reported. El Al flight eight to Tel Aviv was being pushed back from its gate when it struck Delta flight 5264, operated by Endeavor Air and heading to Buffalo. About three hundred ten passengers were on the two planes and were taken off and bused back to the terminal; both flights were canceled and the airport operated normally, the Port Authority said. The three injured people refused medical attention. The Federal Aviation Administration is investigating."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Nvidia Halts Some China Chip Shipments",
+      "file": "10-story-09.mp3",
+      "duration": 44.79,
+      "text": "Nvidia has told Chinese customers it is suspending shipments of several A I chips that comply with U S export controls, two people familiar with the matter said, Reuters reported Tuesday. The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, and Nvidia also canceled planned December small-scale shipments of its new RTX Pro 5500. The move is a major reversal of Nvidia's long-held strategy of maximizing sales to China, as the company and chief executive Jensen Huang face bipartisan U S scrutiny over alleged diversion of powerful chips to China. Revenue from China- and Hong Kong-headquartered customers rose to eleven point zero five billion dollars in the quarter ended October twenty-fifth."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Oracle Shares Jump on Surging Cloud Growth",
+      "file": "11-story-10.mp3",
+      "duration": 41.39,
+      "text": "Oracle reported surging growth in its cloud division in its most recent quarter as the company looks to reverse a slump in its stock price and boost investor confidence in its build-out of artificial-intelligence data centers. Shares jumped about nine percent on Tuesday after the report, which came after Monday's close. Cloud revenue rose eighty percent to fourteen point three three billion dollars in the fiscal second quarter, helping overall revenue grow thirty-eight percent to twenty-two point zero nine billion dollars, above the twenty-one point three two billion dollars analysts expected. Oracle said it had completed a data center in Abilene, Texas, and that its investment plans through fiscal twenty thirty were fully funded with no need to raise additional capital."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "Producer Prices Fell in November as Energy Dropped",
+      "file": "12-story-11.mp3",
+      "duration": 40.04,
+      "text": "Elsewhere, U S producer prices fell zero point one percent in November as energy prices dropped, but an increase in services costs suggested inflation could remain elevated, Reuters reported Tuesday from Bureau of Labor Statistics data. In the twelve months through November, the Producer Price Index advanced five point seven percent, after rising six point three percent in October. Economists polled by Reuters had forecast a zero point two percent decline. Excluding food and energy, producer prices rose zero point four percent in November, twice the expected increase. The Federal Reserve raised its benchmark rate last week to a range of four point zero zero percent to four point two five percent."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "Rescuers Advance Toward Trapped Indian Miners",
+      "file": "13-story-12.mp3",
+      "duration": 36.96,
+      "text": "At least fifty miners remained trapped in an underground coal mine in eastern India on Tuesday, thirty-six hours after an explosion late Sunday, December thirteenth, that killed one person, with rescue teams struggling to reach them, Reuters reported. Teams had advanced one thousand one hundred ninety meters from the entrance, with ventilation established to the twenty-seventh of thirty-two levels. Despite dense smoke, hazardous gases and damaged ventilation, rescue operations were continuing around the clock, Coal Minister G. Kishan Reddy said. Five members of the rescue team were injured during the operation. The Chinakuri number three mine is in the Raniganj coalfield in West Bengal."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 60.57,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: A chance of snow before four o'clock in the afternoon. Mostly cloudy, with a high near thirty-five. Southwest wind around five miles per hour. Chance of precipitation is thirty percent. New snow accumulation of less than one inch possible. Tonight: A slight chance of snow between nine o'clock at night and ten o'clock at night. Partly cloudy, with a low around eighteen. Southwest wind around five miles per hour. Chance of precipitation is twenty percent. New snow accumulation of less than half an inch possible. On Wednesday, sunny, high near twenty-nine. Wednesday Night, mostly cloudy, low around twenty. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, rain and snow likely, low around twenty-six. On Friday, a slight chance of light snow then mostly cloudy, high near thirty-five. Friday Night, mostly cloudy then a slight chance of light snow, low around twenty. On Saturday, a slight chance of light snow, high near thirty-four. Saturday Night, a chance of light snow, low around twenty-six. On Sunday, a slight chance of light snow, high near forty.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "35F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tonight",
+          "temp": "18F",
+          "short": "Slight Chance Light Snow then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "29F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "26F",
+          "short": "Rain And Snow Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Saturday",
+          "temp": "34F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "26F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Sunday",
+          "temp": "40F",
+          "short": "Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
