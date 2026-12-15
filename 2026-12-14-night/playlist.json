@@ -1,0 +1,142 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-14",
+  "date_display": "Monday, December 14, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 310.73,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.94,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-14.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "G20 Day One Ends With Dinner at Mar-a-Lago as Western Leaders Press Putin and Xi Arrives Late",
+      "file": "02-story-01.mp3",
+      "duration": 47.62,
+      "text": "Western leaders used the first day of the G20 summit at Trump National Doral to press Vladimir Putin, who joined by video, to end his nearly five-year war in Ukraine, Reuters reported. Britain's Prime Minister Andy Burnham said one person could end the killing now and bring a permanent ceasefire, \"and that is President Putin,\" and German Chancellor Friedrich Merz said Putin \"keeps finding new reasons to continue this war.\" Trump, by CNN's account, broke with some allies, saying \"It takes two to tango\" in reference to Ukrainian President Volodymyr Zelensky, who was not invited. Trump then hosted the leaders at a dinner at Mar-a-Lago. The AP reported that Chinese President Xi Jinping arrived shortly before nine o'clock at night, about ninety minutes after the scheduled start, and was greeted by the Trumps. The two leaders' separate bilateral dinner is set for Tuesday."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Trump Tells G20 Iran 'Cannot Have a Nuclear Weapon'; Says U.S. Succeeded in Its Aims but Announces No New Step",
+      "file": "03-story-02.mp3",
+      "duration": 41.14,
+      "text": "Trump told world leaders at the opening of the G20 in Doral on Monday that the United States would not allow Iran to obtain a nuclear weapon, suggesting some leaders in the room might disagree: \"Maybe somebody thinks it's fine, but it's not,\" the Jerusalem Post reported. He said the United States had succeeded in its objectives against Iran but did not announce whether Washington would take new measures against Tehran. The AP reported that Iran and the Gaza war received rare or no mention in the first G20 session. Earlier Monday, a U S official said American forces intercepted every Iranian drone aimed at troops in Kuwait, and Stars and Stripes reported Trump also threatened to veto defense legislation that would restrict U S operations."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Oracle Beats Estimates as Cloud Revenue Jumps 80%; Shares Rise After Hours, Free Cash Flow Deeply Negative",
+      "file": "04-story-03.mp3",
+      "duration": 61.15,
+      "text": "Oracle reported fiscal second-quarter revenue of twenty-two point one billion dollars, up thirty-eight percent and above the twenty-one point three two billion dollars analysts expected, with adjusted earnings of two point zero four dollars a share against one point eight nine dollars expected, CNBC reported. Cloud revenue rose eighty percent to fourteen point three billion dollars, led by a one hundred forty-six percent jump in cloud infrastructure to ten point zero billion dollars, and the company said it signed forty-two billion dollars in new cloud-infrastructure contracts with Google, Meta and others. Free cash flow was negative twenty-four point four billion dollars as capital spending was pulled forward, and remaining performance obligations of six hundred thirty-eight billion dollars were below the six hundred ninety-one point eight billion dollars analysts expected, down about four percent from the prior quarter. Oracle guided to third-quarter revenue growth of thirty-six percent to forty percent, and shares rose about three percent in after-hours trading, Yahoo Finance reported."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Ra'am's Abbas Says Support for Eisenkot Is 'Not Open-Ended,' Demands Seat in Coalition",
+      "file": "05-story-04.mp3",
+      "duration": 42.36,
+      "text": "Ra'am is demanding to join Prime Minister Gadi Ayzenkot's coalition and warns its current support is conditional, Channel twelve reported, as relayed by The Times of Israel. \"At the moment, we are not part of the coalition, but we are voting with it. That is not an open-ended commitment to support the government,\" party chairman Mansour Abbas told the network, adding that he wants Arab-society issues advanced through a formal coalition agreement. According to the report, Abbas was deeply disappointed that Ayzenkot left Ra'am out of the government and rejected proposals from the Democrats and Yesh Atid to address its demands without bringing it in, but agreed to wait until the government was established before opening direct talks. Ra'am reportedly worries the government could become unstable if it does not join soon."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Chareidi World",
+      "title": "Rav Dov Lando Explains Why UTJ Joined Eisenkot's Government; Smotrich Warns UTJ Over Judicial Moves",
+      "file": "06-story-05.mp3",
+      "duration": 51.96,
+      "text": "Rahv Duv Lando, Rosh yesheevas Slabodka in B'nay Brak and leader of Degel Ha Toerah, explained publicly for the first time why U T J joined the government, the Lakewood Journal reported. Speaking on video with M K Moshe Rosenthal, who came for a bracha before becoming deputy education minister, he said the step followed long deliberation from a Toerah view and a practical one and is good for the wider public as well as for bnei Toerah, and warned that if a draft law is not passed in the form U T J agreed to, both groups would suffer greatly. Also Monday, Religious Zionism leader Bezalel Smotrich warned U T J lawmakers that backing the coalition's judicial moves would empower judges who will \"hound\" the ha-ray-dee public, Arutz Sheva reported. Earlier Monday it was reported that Prime Minister Ayzenkot agreed to a de facto freeze on arrests of yesheeva students, with cabinet approval expected Sunday. Nothing has yet been approved."
+    },
+    {
+      "num": 7,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "07-weather.mp3",
+      "duration": 58.87,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Snow. Cloudy, with a low around twenty-five. Northwest wind zero to ten miles per hour. Chance of precipitation is ninety percent. New snow accumulation of one to two inches possible. Tuesday: A chance of snow before five o'clock in the afternoon. Mostly cloudy, with a high near thirty-six. West wind zero to five miles per hour. Chance of precipitation is thirty percent. New snow accumulation of less than one inch possible. Tuesday Night, mostly cloudy, low around sixteen. On Wednesday, sunny, high near thirty-one. Wednesday Night, mostly cloudy then a slight chance of light snow, low around twenty. On Thursday, rain and snow likely, high near thirty-six. Thursday Night, rain and snow likely, low around twenty-four. On Friday, a slight chance of light snow then mostly cloudy, high near thirty-four. Friday Night, mostly cloudy, low around nineteen. On Saturday, partly sunny then a slight chance of light snow, high near thirty-four. Saturday Night, a slight chance of light snow, low around twenty-seven.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "25F",
+          "short": "Light Snow"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "16F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "31F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Rain And Snow Likely"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "24F",
+          "short": "Rain And Snow Likely"
+        },
+        {
+          "name": "Friday",
+          "temp": "34F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "19F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "34F",
+          "short": "Partly Sunny then Slight Chance Light Snow"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "27F",
+          "short": "Slight Chance Light Snow"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "08-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
