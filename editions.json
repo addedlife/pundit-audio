@@ -48,6 +48,13 @@
    "mode": "evening",
    "label": "Evening",
    "front": "2026-12-14-evening/front.html"
+  },
+  {
+   "slug": "2026-12-14-night",
+   "date": "2026-12-14",
+   "mode": "night",
+   "label": "Night",
+   "front": "2026-12-14-night/front.html"
   }
  ]
 }
