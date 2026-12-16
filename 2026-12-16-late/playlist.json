@@ -1,0 +1,214 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-16",
+  "date_display": "Wednesday, December 16, 2026",
+  "slot": "late",
+  "label": "Late Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 515.79,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Late Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.95,
+      "text": "This ... is SBR News. Your Late Brief for 2026-12-16.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Zelenskyy Says He Will Step Aside if Russia Ends the War",
+      "file": "02-story-01.mp3",
+      "duration": 38.72,
+      "text": "Ukrainian President Volodymyr Zelenskyy said Tuesday he would be willing to step down and not seek re-election if it would help end the war with Russia, telling Reuters, \"If the price is me, I'm ready yesterday.\" He said any election would require a ceasefire of at least sixty to ninety days, and that Ukraine would need security guarantees so the fighting could not simply rezoom. President Trump, closing the G20 summit in Florida, urged Zelenskyy to hold an election despite the war and martial law. Zelenskyy also said he had refused Trump's suggestion, in a call last Friday, that he travel to Moscow to meet Vladimir Putin, offering a neutral country or a video link instead, and said Ukraine would not surrender the rest of the Donbas."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Lavrov Says Moscow and Washington Found Common Ground",
+      "file": "03-story-02.mp3",
+      "duration": 37.94,
+      "text": "Russian Foreign Minister Sergei Lavrov said Tuesday that Moscow and Washington had found a measure of common ground in discussions of the Ukraine conflict, addressing a news conference at the end of the G20 summit in Florida. He said American officials told him they were pressing on with peace efforts led by envoys Steve Witkoff and Jared Kushner. Lavrov praised the American approach and said his talks with the envoys, Secretary of State Marco Rubio and Vice President JD Vance also covered the foundations of bilateral relations. He warned that if European leaders' public stance is their official one, their participation would only torpedo the negotiations, Reuters reported."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Asian Stocks Slide as AI and Rate Worries Mount",
+      "file": "04-story-03.mp3",
+      "duration": 39.72,
+      "text": "Asian stocks slid sharply Wednesday while the dollar marched higher, as worries about the durability of the artificial-intelligence trade mounted and American data suggested interest rates are likely to stay higher for longer, Reuters reported. A broad Asia-Pacific index fell one.nine percent to its lowest since April, Japan's Nikkei and South Korea's KOSPI fell over two percent, and Taiwan's benchmark slumped three percent. Nvidia remained at the center of the worries, its shares down three.five percent in American trading and another one percent after hours. New York Fed President John Williams said Tuesday that higher borrowing costs will likely be needed next year, and traders priced an eighty-one percent chance of a rate hike in January."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "South Korea's Lee to Meet Trump Friday at Mar-a-Lago",
+      "file": "05-story-04.mp3",
+      "duration": 28.16,
+      "text": "South Korean President Lee Jae Myung will hold a summit with President Trump on Friday at his Mar-a-Lago estate, Seoul's national security adviser Wi Sung-lac told a media briefing Wednesday, Reuters reported. The two leaders are expected to discuss ways to develop the South Korea-United States alliance into a stronger and more mutually beneficial one, and to expand tangible results that people in both countries can feel in all areas, including the economy and security, Wi said."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Right-Wing Protesters Block Jerusalem Entrance; Three Arrested",
+      "file": "06-story-05.mp3",
+      "duration": 35.35,
+      "text": "About three hundred right-wing protesters gathered near the Chords Bridge at the entrance to Jerusalem on Tuesday evening to protest Prime Minister Gadi Ayzenkot's newly formed government and its reliance on Arab-led parties, the Jerusalem Post reported. About twenty protesters blocked Begin Road in both directions and set objects on fire. Police said officers ordered the protesters to clear the roads and used force and a water cannon after they did not comply. Three protesters were arrested, two on suspicion of assaulting police officers and one on suspicion of throwing a stone at a truck, and three Arab citizens were targeted during the riots."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Board of Peace: Israel Agreed to Gaza Plan Under Netanyahu",
+      "file": "07-story-06.mp3",
+      "duration": 34.99,
+      "text": "The Board of Peace said Tuesday that Israel agreed to President Trump's Gaza plan and the framework for implementing it under former Prime Minister Benjamin Netanyahu, the Jerusalem Post reported. The board said the work now underway was consistent with the commitments already made and the agreed sequence for carrying them out. The statement came after Leekood accused Prime Minister Gadi Ayzenkot's government of making concessions over Gaza, including a Palestinian police force to be trained in Egypt. The board repeated that the full disarmament of Hamas is a fundamental requirement of the plan, and said it would keep working with Ayzenkot's government."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Likud Sets Its Sights on United Torah Judaism",
+      "file": "08-story-07.mp3",
+      "duration": 43.62,
+      "text": "Opposition leader Benjamin Netanyahu has reportedly identified United Toerah Judaism as the most vulnerable component of Prime Minister Gadi Ayzenkot's coalition and is formulating a strategy to persuade the ha-ray-dee faction to abandon the government, Matzahv reported Tuesday, citing political correspondent Matti Tuchfeld. Leekood intends to introduce legislation on sensitive religion-and-state matters to confront ha-ray-dee representatives with difficult votes. Leekood believes a United Toerah Judaism withdrawal could prompt members of Ayzenkot's own party to reconsider serving in a government dependent on Arab parliamentary support. The faction's coalition agreement gives it extensive veto powers on religion and state, ha-ray-dee education and military service."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Chareidi World",
+      "title": "No Water, Failed Radios in Jerusalem Tower Rescue",
+      "file": "09-story-08.mp3",
+      "duration": 40.57,
+      "text": "A series of operational failures hampered Monday night's rescue at the Migdal Ha'ir tower in Jerusalem, where firefighters rescued eighty-two trapped people, Matzahv reported Tuesday, citing an i24NEWS report by Lee Ayash. Light-rail construction complicated access and delayed a specialized rescue crane, and firefighters found the building's fire hydrants had no water. Commanders were wrongly told about an hour in that there were no casualties, contact was lost for about two hours with a person suffering smoke inhalation on the nineteenth floor, and the specialized Lehava unit arrived about ninety minutes after the emergency began. Two equipment failures also compromised the supply of breathable air inside the smoke-filled building."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Region",
+      "title": "City Hall: Jewish-Owned Businesses Eligible for Legal Aid",
+      "file": "10-story-09.mp3",
+      "duration": 39.8,
+      "text": "Jewish-owned businesses in New York City are eligible to apply to a new municipal legal aid program, City Hall confirmed to JNS on Tuesday, after questions were raised about whether the Jewish community would have access to the initiative. The program, announced Monday, is a two point one five million dollars pilot paying attorneys for small business owners fighting evictions or other landlord litigation, the New York Post reported. Businesses already served by the city's Commercial Lease Assistance program will get first access, with wider public access planned in twenty twenty-seven. Mayor Zohran Mamdani also created an Office to Protect Small Businesses to pursue landlord harassment, excessive credit card fees and predatory lending."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Small Fire at SpaceX Starbase Test Site, None Injured",
+      "file": "11-story-10.mp3",
+      "duration": 16.68,
+      "text": "SpaceX said there was a small fire at the Massey's test site at Starbase in Texas on Tuesday evening that was unrelated to the Starship vehicle or the test being conducted, Reuters reported. There were no injuries and no danger to the public, the company said, adding that the fire had been extinguished."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Tech",
+      "title": "Musk: SpaceX Shares for Kids Could Start This Week",
+      "file": "12-story-11.mp3",
+      "duration": 38.02,
+      "text": "Elon Musk said Tuesday he is hoping to start distributing SpaceX shares to kids in America this week through Trump Accounts, urging parents to sign up their children as soon as possible, the New York Post reported. Trump Accounts are Treasury-run, tax-advantaged investment accounts for American citizens under eighteen, and parents must claim and activate them. SpaceX pledged in November one newly issued share for every currently active Trump Account, with Musk to match it from his own holdings after his lockup expires next June. About two million children aged eleven to seventeen in lower-income areas already received SpaceX shares on Monday from a separate gift by SpaceX president Gwynne Shotwell and her husband."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "Cotton Blocks Permanent Daylight Saving Time Bill",
+      "file": "13-story-12.mp3",
+      "duration": 38.55,
+      "text": "Elsewhere, Senator Tom Cotton of Arkansas on Tuesday blocked Senator Rick Scott's attempt to pass the Sunshine Protection Act by unanimous consent, tanking an eleventh-hour push to end twice-yearly clock changes before Congress adjourns, USA Today reported. Cotton warned that permanent daylight saving time would bring absurdly late and dangerous winter sunrises, saying the sun would not rise until nine fifteen in Indiana. The House passed the bill in July, and President Trump supports it, but Senate Majority Leader John Thune noted Tuesday that passing anything now is hard without unanimous consent. If the Senate does not act this week, the bill dies with this Congress and clocks will still change in March."
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Other Notable",
+      "title": "India Mine Blast Toll Rises to Eight; Army Joins Rescue",
+      "file": "14-story-13.mp3",
+      "duration": 35.48,
+      "text": "The death toll from an explosion at a coal mine in eastern India that trapped at least fifty miners underground rose to eight on Wednesday, as army personnel and Australian experts were set to join rescue efforts, Reuters reported. Seven bodies were recovered on Tuesday; the explosion took place on Sunday, December thirteenth, when one person was killed. Rescuers are battling toxic gases, poor ventilation and debris blocking the tunnels of the Chinakuri number three thermal coal mine in West Bengal's Raniganj coalfield. The incident has renewed scrutiny of mine safety, with mine deaths in India having almost doubled since twenty twenty-two."
+    },
+    {
+      "num": 15,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "15-weather.mp3",
+      "duration": 40.61,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Overnight: Mostly clear, with a low around eighteen. Southwest wind around five miles per hour. Wednesday: Sunny, with a high near twenty-nine. Southwest wind around five miles per hour. Wednesday Night, partly cloudy, low around nineteen. On Thursday, light snow likely, high near thirty-eight. Thursday Night, a chance of rain and snow, low around twenty-seven. On Friday, mostly cloudy, high near thirty-six. Friday Night, mostly cloudy, low around twenty. On Saturday, partly sunny, high near thirty-six. Saturday Night, a slight chance of light snow, low around twenty-eight. On Sunday, mostly sunny, high near forty-one. Sunday Night, partly cloudy, low around twenty-seven.",
+      "periods": [
+        {
+          "name": "Overnight",
+          "temp": "18F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "29F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "19F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "38F",
+          "short": "Light Snow Likely"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "27F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "36F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "36F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "28F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "16-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
