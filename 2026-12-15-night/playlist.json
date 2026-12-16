@@ -1,0 +1,214 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-15",
+  "date_display": "Tuesday, December 15, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 485.47,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.0,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-15.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump and Xi Dine on AI Guardrails, With No Deal Announced",
+      "file": "02-story-01.mp3",
+      "duration": 34.07,
+      "text": "President Trump met China's Xi Jinping Tuesday night for a private dinner closing the G20 summit in Florida, saying the two leaders would discuss artificial intelligence and whether mutual guardrails are necessary, USA Today and Reuters reported. Trump ended an hourlong news conference by saying he did not want to keep Xi waiting. No new United States-China agreement was announced Tuesday night. The fragile tariff truce is still set to expire January tenth, and trade chief Jamieson Greer said a short extension remained possible while Washington presses Beijing on rare-earth and critical-mineral flows."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Russia and Ukraine Swap 500 Prisoners Each, Largest Exchange Begins",
+      "file": "03-story-02.mp3",
+      "duration": 31.04,
+      "text": "Russia and Ukraine exchanged five hundred prisoners each Tuesday at the Belarus border, the first stage of the largest prisoner swap of the nearly five-year war, CNN and the Associated Press reported. Some Ukrainians released had been held since twenty twenty-two, President Volodymyr Zelensky said. Another five hundred one from each side are expected Wednesday, with seven hundred more from each side before the holidays, for three thousand four hundred four in all. United States envoys Steve Witkoff and Jared Kushner are to attend Wednesday's stage in Belarus."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "House Tanks Defense Bill, Putting 65-Year Streak in Doubt",
+      "file": "04-story-03.mp3",
+      "duration": 31.56,
+      "text": "House Republicans failed Tuesday night to advance the annual defense policy bill, after four Republicans joined Democrats against the procedural step, CNN reported. Speaker Mike Johnson said it is now very possible the National Defense Authorization Act will not pass for the first time in sixty-five years. Hours earlier Johnson pulled a bill authorizing United States surveillance powers after another conservative revolt. The Senate could still pass a defense bill and force a House return, but most Republicans told CNN they do not expect that."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Health Enrollment Deadline for January Coverage Pushed to Dec. 22",
+      "file": "05-story-04.mp3",
+      "duration": 31.44,
+      "text": "The Trump administration will extend the Affordable Care Act enrollment period after agents and insurers complained about technology problems in the sign-up process, the Wall Street Journal reported Tuesday via Reuters. The deadline for coverage taking effect January first moves to December twenty-second from December fifteenth. The extension gives people who hit sign-up problems another week to enroll for January coverage. Reuters said the report cited people familiar with the matter; no new deadline for later-starting coverage was given in the report."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Eisenkot's Security Cabinet Meets First Time, Focuses on Iran's Nuclear Threat",
+      "file": "06-story-05.mp3",
+      "duration": 34.5,
+      "text": "Prime Minister Gadi Ayzenkot convened his security cabinet Tuesday for its first meeting, with ministers signing confidentiality documents and receiving briefings on Iran, Gaza, Lebanon and Syria, Israeli reports said. The eight-member forum includes Defense Minister Avigdor Lieberman and Foreign Minister Yair Lapid. The new government is focusing its Iran policy on thwarting the nuclear threat rather than making toppling the Tehran regime its stated strategic goal, N67 reported. The briefing also prepared for Ayzenkot's expected meeting with President Trump in Florida next week."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Trump Signals Iran Decision at Next Week's Eisenkot Meeting",
+      "file": "07-story-06.mp3",
+      "duration": 31.8,
+      "text": "President Trump said Tuesday he expects to decide the path forward on Iran during talks with Prime Minister Gadi Ayzenkot next week, answering 'I would say yes' when asked at the G20 summit in Florida, Breitbart reported, citing the Times of Israel and Jerusalem Post. Trump praised Ayzenkot's military background and said the new Israeli leader's Iran policy is not much different from Benjamin Netanyahu's. No date for the Mar-a-Lago meeting was announced Tuesday, and high-level United States-Israeli consultations on Iran are already under way."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Deri Confirms Shas Stays Out, Will Work From Opposition",
+      "file": "08-story-07.mp3",
+      "duration": 33.12,
+      "text": "Shahs chairman Aryeh Deri confirmed Tuesday in Ashdod that the party will not join Prime Minister Gadi Ayzenkot's government, saying the Council of Toerah Sages decided unanimously to stay out, the Jerusalem Post reported. Shahs will bolster social initiatives and fight the cost of living from the opposition, Deri said. Rabbi Avraham Salim of the council explained the decision in a letter earlier Tuesday, calling the government left-wing and at war with the Toerah world. United Toerah Judaism has joined the government, leaving Shahs the only ha-ray-dee party outside it."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Chareidi World",
+      "title": "Lieberman Pushes Cabinet Freeze on Yeshiva Arrests Over IDF Legal Objection",
+      "file": "09-story-08.mp3",
+      "duration": 33.82,
+      "text": "Defense Minister Avigdor Lieberman is seeking cabinet approval Sunday to freeze arrests of ha-ray-dee yesheeva bakhureem who have not resolved their military status, i24NEWS reported Tuesday via Matzahv. Military Advocate General Major General Itai Ofir objected that no law permits separate enforcement for Toerah students. Lieberman asked the defense legal adviser and Ofir to reconsider, Matzahv reported. The I D F called the description distorted and said the matter will be examined professionally. The freeze was a principal United Toerah Judaism coalition commitment."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Region",
+      "title": "NYPD Chief Tells Northeast Leaders Jews Must Not Retreat From Public Life",
+      "file": "10-story-09.mp3",
+      "duration": 35.28,
+      "text": "NYPD Commissioner Jessica Tisch told about one hundred Northeast leaders Tuesday that the answer to antisemitism cannot be a Jewish community that retreats from public life, speaking at the Museum of Jewish Heritage in Lower Manhattan, the Combat Antisemitism Movement reported. Tisch keynoted its two-day municipal convening. Tisch warned that online radicalization is producing lone actors who move toward violence with alarming speed, and urged officials to build ongoing ties with synagogues and Jewish institutions so security planning is proactive, the Times of Israel reported via JBizNews."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "OpenAI Privately Urged Congress to Review Data Sales to Chinese AI Firms",
+      "file": "11-story-10.mp3",
+      "duration": 33.17,
+      "text": "OpenAI privately urged Congress in early December to review United States training-data sales to Chinese artificial-intelligence companies on national-security and safety grounds, Business Insider reported Tuesday evening. A spokesman for Representative Gregory Meeks confirmed Meeks received a letter from OpenAI on the issue. Data vendors Mercor and Surge A I told Business Insider they are winding down China sales. On Sunday, Reps. Josh Gottheimer of New Jersey and Vince Fong of California demanded answers from four data companies within two weeks."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Tech",
+      "title": "Anthropic Says 43,000 Agents Run at Once, Eight for Every Employee",
+      "file": "12-story-11.mp3",
+      "duration": 32.28,
+      "text": "Anthropic said Tuesday about forty-three thousand Claude agents ran at any one time on its most-used internal platform in October, against about five thousand three hundred employees, TechCrunch reported. By October, over ninety-nine percent of public-channel messages were sent to or from an agent, up from a mostly human March. The report also found busywork: one agent team required scripts, memos and reports for simple commands, asked another agent for permission sixty-one thousand four hundred thirty-five times in a day, and added eleven agents to process the paperwork."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "House Passes Revised College Sports Bill, 218 to 205",
+      "file": "13-story-12.mp3",
+      "duration": 31.24,
+      "text": "Elsewhere, the House passed a revised college sports bill late Tuesday, two hundred eighteen to two hundred five, setting national rules for athlete compensation and transfers, the Associated Press reported. The Protect College Sports Act would cap international athletes at twenty percent of most rosters beginning in twenty twenty-nine. The bill also limits coaches' contract buyouts to less than average annual base salary and raises a student-athlete health fund cap to two hundred million dollars. It passed less than a week after the chamber failed to advance a Senate version."
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Other Notable",
+      "title": "Australia Probes Criminal Links to Cyberattacks on Major Companies",
+      "file": "14-story-13.mp3",
+      "duration": 31.67,
+      "text": "Australia is investigating whether criminal groups were behind a series of cyberattacks on major companies, Prime Minister Anthony Albanese said Tuesday on the G20 sidelines in Florida, Reuters reported. He stressed the need for strong artificial-intelligence safeguards as attacks disrupted pre-Christmas shopping. Woolworths, Australia's biggest grocer, suspended online shopping for more than a week, and breaches were reported at Bunnings, National Australia Bank, David Jones, health firms and the postal service. State and federal leaders meet online next week."
+    },
+    {
+      "num": 15,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "15-weather.mp3",
+      "duration": 52.85,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: A slight chance of snow before ten o'clock at night. Partly cloudy, with a low around eighteen. West wind around five miles per hour. Chance of precipitation is twenty percent. New snow accumulation of less than half an inch possible. Wednesday: Sunny, with a high near twenty-nine. Southwest wind around five miles per hour. Wednesday Night, mostly cloudy, low around nineteen. On Thursday, a chance of light snow, high near thirty-seven. Thursday Night, a chance of light snow, low around twenty-seven. On Friday, a slight chance of light snow then mostly cloudy, high near thirty-six. Friday Night, mostly cloudy, low around twenty-four. On Saturday, partly sunny, high near thirty-four. Saturday Night, mostly cloudy then a slight chance of light snow, low around twenty-six. On Sunday, a slight chance of light snow, high near forty-one. Sunday Night, partly cloudy, low around twenty-eight.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "18F",
+          "short": "Slight Chance Light Snow then Partly Cloudy"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "29F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Wednesday Night",
+          "temp": "19F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Thursday",
+          "temp": "37F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "27F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "36F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "24F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "34F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "26F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "16-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
