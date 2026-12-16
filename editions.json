@@ -1,20 +1,6 @@
 {
  "editions": [
   {
-   "slug": "2026-12-14-night",
-   "date": "2026-12-14",
-   "mode": "night",
-   "label": "Night",
-   "front": "2026-12-14-night/front.html"
-  },
-  {
-   "slug": "2026-12-15-late",
-   "date": "2026-12-15",
-   "mode": "late",
-   "label": "Late",
-   "front": "2026-12-15-late/front.html"
-  },
-  {
    "slug": "2026-12-15-morning",
    "date": "2026-12-15",
    "mode": "morning",
@@ -55,6 +41,13 @@
    "mode": "late",
    "label": "Late",
    "front": "2026-12-16-late/front.html"
+  },
+  {
+   "slug": "2026-12-16-morning",
+   "date": "2026-12-16",
+   "mode": "morning",
+   "label": "Morning",
+   "front": "2026-12-16-morning/front.html"
   }
  ]
 }
