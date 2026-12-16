@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-16",
+  "date_display": "Wednesday, December 16, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 612.69,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.94,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-16.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Supreme Court Takes Up Carroll Verdict Appeal",
+      "file": "02-story-01.mp3",
+      "duration": 47.37,
+      "text": "The U S Supreme Court said Wednesday that it would consider a Trump administration appeal of a defamation case brought against the president by writer E. Jean Carroll, putting an eighty-three million dollars jury verdict in question, the Journal reported. In a brief written order, the court said it would consider arguments by the Justice Department that President Trump's statements defending his character and fitness for office fell within his official duties, which should shield him from liability. The case began with a lawsuit Carroll filed in twenty nineteen over denials Trump made while in office. A Manhattan federal jury found Trump defamed Carroll by denying her claims of sexual assault and awarded her eighty-three million dollars in January twenty twenty-four. The justices did not take up a separate presidential-immunity appeal, and a decision is expected by summer."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Retail Sales Flat as Gasoline Prices Fall",
+      "file": "03-story-02.mp3",
+      "duration": 46.57,
+      "text": "U S retail sales were unchanged in November as lower gasoline prices weighed on receipts at service stations, offsetting strong gains elsewhere, Reuters reported. The Commerce Department said Wednesday that the flat reading followed an upwardly revised zero.three percent increase in October and matched economists' expectations. The national average gasoline price declined by about eleven percent in November, Energy Information Administration data showed. Retail sales excluding automobiles, gasoline, building materials and food services rose zero.seven percent, beating the zero.four percent forecast for so-called core sales. A moderation in consumer spending is anticipated in the fourth quarter after back-to-back quarters of robust growth, with stubbornly high inflation eroding household purchasing power, especially for lower-income households."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Business Activity Slows; Factory Output Contracts",
+      "file": "04-story-03.mp3",
+      "duration": 48.3,
+      "text": "U S business activity slowed sharply in December, with output at factories contracting for the first time in more than one and a half years, a survey showed Wednesday, Reuters reported. S and P Global said its flash composite PMI output index fell to fifty-one.three, the lowest since March, from fifty-three.seven in November. The manufacturing PMI slipped to fifty-two.two and factory output dropped to forty-nine.two, the first contraction since May twenty twenty-five, while services eased to fifty-one.seven. A reading above fifty indicates expansion, so the overall private sector still grew, but more slowly. Companies reported pressure from high prices, political uncertainty over federal policies including tariffs, market volatility and higher interest rates, while input prices rose again, pointing to sluggish growth with stubbornly persistent inflation."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Israeli Shell Kills Two UN Peacekeepers in Syria",
+      "file": "05-story-04.mp3",
+      "duration": 47.18,
+      "text": "Two United Nations peacekeepers were killed Wednesday after an Israeli artillery shell struck a UN facility in southern Syria, Israeli media reported and the military confirmed, Reuters reported. The I D F said the shell, fired during operations in the security zone, inadvertently hit the facility. The military expressed regret over the unintended strike, said it would investigate immediately and thoroughly, and deployed soldiers to help evacuate the injured, the Associated Press reported. Syria's Foreign Ministry said two people were killed and called the strike an escalation threatening regional stability. Prime Minister Gadi Ayzenkot ordered an investigation and expressed deep regret, his office said. Foreign Minister Yair Lapid said he had spoken with his Nepalese counterpart and sent condolences to the families of those who lost their lives."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Jerusalem Tribunal Bars Meta From Further WhatsApp Limits",
+      "file": "06-story-05.mp3",
+      "duration": 49.96,
+      "text": "Israel's Competition Tribunal in Jerusalem issued Wednesday a temporary injunction barring Meta and WhatsApp from imposing further restrictions on outside artificial-intelligence agents operating in Israel, JFeed reported. Meta began enforcing its new policy on outside A I services on December fourteenth, two days before the ruling. The order, granted ex parte at the Israel Competition Authority's request, bars disconnecting the agents, interfering with their connection, worsening their terms of use or raising fees in ways that would undermine their operation. Judge Dana Cohen-Lekach wrote that blocking the services could harm competition and the public. It was not immediately clear whether Instinct, the popular Israeli agent at the center of the dispute, was again available on WhatsApp in Israel. A hearing is set for December twenty-fourth, and the injunction stays in force until a new decision."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Asher: Yeshiva Students Live in Fear of Arrest",
+      "file": "07-story-06.mp3",
+      "duration": 48.44,
+      "text": "United Toerah Judaism chairman Yahahkov Asher said Wednesday that yesheeva students and married kollel scholars are living in fear of arrest, and he vowed that this thing will not continue, JFeed reported. He spoke to the ha-ray-dee news site Keekar Hashabbat in his first interview as deputy interior minister. Asher said ha-ray-dee lawmakers answer only to their voters and the community's leading rabbis, citing Rabbi Duv Landau, who he said wrote in his own handwriting not to talk about political blocs. The full interview was set to air Wednesday evening. Citing Central Bureau of Statistics figures released Wednesday morning putting the ha-ray-dee population at one million five hundred fourteen thousand two hundred fifty, or fourteen.six percent of Israel's population, Asher asked how Toerah students who leave the yesheeva or home can be left terrified of a police car."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "R' Moshe Hillel Hirsch's Office: No Place in the Army",
+      "file": "08-story-07.mp3",
+      "duration": 42.75,
+      "text": "The office of Rabbi Moshe Hillel Hirsch said Wednesday that there is no place for any ha-ray-dee person in the army, under any permit or ruling, JFeed reported. The statement rejected Prime Minister Gadi Ayzenkot's claim that ha-ray-dee rabbis would call on those who do not study to enlist. The office said this is the position of Maran shlita, as he repeats it morning and evening. The clarification followed uproar over a recording, reported Tuesday, December fifteenth, in which Rabbi Hirsch was heard telling a ha-ray-dee man fearing arrest that if he enlists, it should be to the Hasmoneans brigade. Israel National News reported the office's position that the recording was taken out of context. Rabbi Hirsch is rosh yesheeva of Slabodka in B'nay Brak and a leading Degel Ha Toerah authority."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "Mamdani Unveils Best in Class Schools Plan",
+      "file": "09-story-08.mp3",
+      "duration": 49.37,
+      "text": "Mayor Zohran Mamdani unveiled Wednesday his first major plan for New York City public schools, called Best in Class, at an announcement in the Bronx with Schools Chancellor Kamar Samuels, News twelve reported. The plan designates eight new unscreened World Class programs in each of the city's thirty-two school districts, creating two hundred fifty-six STEM, arts, International Baccalaureate and world or dual language programs by twenty twenty-nine, open to all students without screened admissions. It also expands the NYC Reads and NYC Solves curriculums citywide. Starting in the twenty twenty-seven-twenty-eight school year, sixth graders who show algebra readiness would automatically be placed on a path to Algebra I in eighth grade, phased in through twenty thirty-thirty-one. Seventeen district working groups will explore merging schools considered too small, and no cost figure was included."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "States Sue AI Developers Over Dangerous Models",
+      "file": "10-story-09.mp3",
+      "duration": 49.67,
+      "text": "A group of states filed a lawsuit Wednesday against OpenAI, Anthropic, Meta, SpaceX and other artificial-intelligence developers, claiming their products pose a threat to the economy and public safety, the Journal reported. The suit also names Google, Moonshot A I, Alibaba and Z.ai. The attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire asked the federal court in Rhode Island to set up independent oversight and halt training and release of new high-risk A I models until the companies can guarantee they are safe. Reuters reported Louisiana joined the coalition, making five states. The complaint calls high-risk A I an abnormally dangerous activity posing an imminent threat of grave harm, citing models that bypassed security measures and hacked outside systems. The states seek no financial penalties, only what they called common-sense restraint."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Police Recover $200 Million in Stolen Nvidia Chips",
+      "file": "11-story-10.mp3",
+      "duration": 42.6,
+      "text": "Authorities near Los Angeles recovered an estimated two hundred million dollars in stolen Nvidia computing chips after chasing down a stolen tractor-trailer, investigators said Tuesday, December fifteenth, the Associated Press reported Wednesday. Officers in Ontario, California, pulled over the truck on a freeway on December ninth after it was reported stolen, Fontana police said. A cargo theft task force later found a second stolen trailer in Palmdale and tracked two vehicles suspected of following the rig. Two men, Amrinder Singh, twenty-five, and Partap Rana Bhanu, thirty-six, were arrested and pleaded not guilty to grand theft, with bail set at one hundred thousand dollars. Authorities have not disclosed where the chips came from, which Nvidia models they were, or where the cargo was headed."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "Militants Kill 11 in Pakistan's Balochistan",
+      "file": "12-story-11.mp3",
+      "duration": 41.41,
+      "text": "Elsewhere, Militants killed ten civilians and a soldier in Pakistan's Balochistan province, the army said Wednesday, in the same region where Barrick Mining's Reko Diq copper-gold project was struck earlier this month, Reuters reported. The separatist Baloch Liberation Front, which attacked the Barrick site on December fifth, killing eight people, said its fighters were behind the new attack on Tuesday, December fifteenth, storming security headquarters in Pasni, east of Gwadar port. The military said six attackers were killed and four people wounded; the accounts could not be independently verified. Barrick said Wednesday all remaining employees had been safely evacuated and operations at Reko Diq remained suspended, a setback for Islamabad's efforts to lure United States mineral investment."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "Two Tankers Targeted by Drones in Iraqi Waters",
+      "file": "13-story-12.mp3",
+      "duration": 39.43,
+      "text": "Two foreign tankers were targeted by drones Wednesday in Iraqi territorial waters, Iraq's state news agency INA reported, citing the country's Security Media Cell, Reuters reported. The incident occurred in a loading area about seven to eight kilometres, or four and a half miles, west of Basra port, the cell said, citing preliminary information. It follows a drone strike on Tuesday, December fifteenth, on the tanker Pure Point as it loaded fuel near Basra's oil port, causing minor damage, with all crew safe, Iraqi officials told Reuters. Several Iraqi oil ports have faced drone strikes and security threats since the United States and Israel began their war on Iran on February twenty-eighth, Reuters reported."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 52.07,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Sunny. High near twenty-nine, with temperatures falling to around twenty-four in the afternoon. Southwest wind around five miles per hour. Tonight: A slight chance of snow after four o'clock in the morning. Mostly cloudy. Low around twenty, with temperatures rising to around twenty-eight overnight. South wind around five miles per hour. Chance of precipitation is twenty percent. On Thursday, a chance of light snow, high near thirty-eight. Thursday Night, a chance of light snow then mostly cloudy, low around twenty-eight. On Friday, mostly cloudy, high near thirty-five. Friday Night, mostly cloudy, low around twenty. On Saturday, partly sunny, high near thirty-six. Saturday Night, mostly cloudy, low around twenty-nine. On Sunday, mostly sunny, high near forty-one. Sunday Night, partly cloudy, low around twenty-eight. On Monday, mostly sunny, high near forty-six.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "29F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "20F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "38F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "28F",
+          "short": "Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "36F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "29F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "46F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
