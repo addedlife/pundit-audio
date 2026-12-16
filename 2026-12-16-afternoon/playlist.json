@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-16",
+  "date_display": "Wednesday, December 16, 2026",
+  "slot": "afternoon",
+  "label": "Afternoon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 564.35,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Afternoon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.29,
+      "text": "This ... is SBR News. Your Afternoon Brief for 2026-12-16.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Thune Sees No Path on Iran War Limits",
+      "file": "02-story-01.mp3",
+      "duration": 43.44,
+      "text": "Senate Majority Leader John Thune said Wednesday that there did not appear to be a path toward bipartisan agreement on language limiting President Trump's Iran war in talks over the annual defense policy bill, Reuters reported. \"We didn't find a good landing spot,\" Thune told reporters. \"At least at the moment, we don't have a path forward.\" Democrats have said they would oppose any version of the National Defense Authorization Act without restrictions on offensive operations against Iran. The deadlock, a day after the House failed Tuesday to advance the legislation for a second time in less than a week, raised the possibility that Congress might not pass the defense bill for the first time in sixty-five years. This year's bill authorizes one point one five trillion dollars in military spending."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Stocks Rise as Tech Bounces Back",
+      "file": "03-story-02.mp3",
+      "duration": 43.63,
+      "text": "Tech stocks bounced back Wednesday, sending the Nasdaq composite higher, with Nvidia and Anthropic rising in midday trading after briefly paring initial gains in the morning, the Journal reported. An eight point five billion dollars deal between Apple and Micron Technology to manufacture memory chips sent Micron's stock up more than six percent and aided A I-related shares from Intel to Sandisk. All three U S stock indexes were higher, a day after the Dow industrials slid into negative territory for twenty twenty-six for the first time since April. Stocks earlier were buoyed by reports that President Trump told China's Xi Jinping during a dinner late Tuesday in Florida that the U S would export more chips to China, according to a readout from China's foreign ministry. Bitcoin tumbled again, falling to about forty-three thousand dollars."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Justice Department Targeted in AI Cyberattacks, Report Says",
+      "file": "04-story-03.mp3",
+      "duration": 45.06,
+      "text": "Hackers targeted the U S Justice Department as part of a wave of A I-powered cyberattacks exploiting vulnerable Microsoft systems at several government agencies, Forbes reported Wednesday, according to Reuters, which said it could not independently verify the report. One attack targeted a federal crisis communications system designed to send emergency alerts to personnel, the report said, adding that the attacks occurred over the last week. Neither the FBI nor the Justice Department responded to requests for comment. According to Forbes, the hackers stole data on federal law enforcement personnel and possibly accessed databases containing government employee phone numbers and text communications. Around eighty government agencies were compromised through a Microsoft software weakness disclosed December ninth, Reuters reported Monday."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Budget Deadline: May 9 or the Knesset Dissolves",
+      "file": "05-story-04.mp3",
+      "duration": 43.53,
+      "text": "Israel's new government has until May ninth, twenty twenty-seven, to pass a state budget or the Kuh-nesset will dissolve automatically and the country will head to another election, Kuh-nesset Legal Adviser Sagit Afik told lawmakers in a letter Wednesday, JFeed reported. Afik wrote that under Basic Law: The Kuh-nesset, the deadline is determined by the date the government was formed, December tenth, twenty twenty-six. If the twenty twenty-seven budget is not approved by May ninth, the Kuh-nesset will dissolve on May tenth. The budget bill must first be tabled by March sixth. The letter also states that the government may submit the twenty twenty-eight budget bill at the same time, which could give the Ayzenkot government political stability. Until a new budget is approved, the state will operate on a continuing budget based on the previous year's budget."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Report: Eisenkot Bluffed Herzog on December 6",
+      "file": "06-story-05.mp3",
+      "duration": 43.71,
+      "text": "Prime Minister Gadi Ayzenkot was bluffing when he told President Isaac Herzog on December sixth that he had formed a government, with his coalition deal with United Toerah Judaism still days from being signed, The New York Times reported Tuesday. The report, based on interviews with more than two dozen people involved in the coalition talks, compared the six weeks between the October twenty-seventh election and the Kuh-nesset vote confirming Ayzenkot to a Hebrew-language House of Cards. Nearly all sources spoke on condition of anonymity. The U T J deal was finally signed after an all-night session that ended on the morning of December ninth, and the Kuh-nesset confirmed Ayzenkot as prime minister the following day by fifty-eight votes to fifty, with twelve lawmakers abstaining."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Mandelblit Secretly Advised Chareidim on Draft Law",
+      "file": "07-story-06.mp3",
+      "duration": 39.77,
+      "text": "Former Attorney General Avichai Mandelblit secretly advised the ha-ray-deem on the military draft law before United Toerah Judaism joined Gadi Ayzenkot's government, journalist Michael Shemesh reported Wednesday, according to JFeed. Mandelblit believes a new draft law can pass legal muster, the report said. Such a law would enshrine the value of Toerah study and an exemption in a Basic Law, alongside rabbis calling on those not studying Toerah to enlist in the I D F. \"There is no such thing as the attorney general stopping the arrests of yesheeva students before a draft law passes in three readings,\" Mandelblit said. He also cautioned that a change of government does not guarantee a change in the attorney general's position."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Shas Moetzet Convenes in Yerushalayim",
+      "file": "08-story-07.mp3",
+      "duration": 43.7,
+      "text": "The Moetzet Chachmei HaTorah of Shahs was scheduled to convene Wednesday afternoon at the party's headquarters in Yehrooshalayim to present a united front among its rabbinic leadership after the party remained outside the Ayzenkot government, Matzahv reported. The gathering marks the first formal meeting of the Moetzet since the elections, in which Shahs retained just six Kuh-nesset seats. It followed a joint conversation between Rahv Moshe Maya, Rahv Reuven Elbaz and Rahv Shmuel Betzalel, rosh yesheeva of yesheevas Porat Yosef. Last week the Moetzet instructed Shahs lawmakers to oppose the government's formation, saying it had weighed all the facts and considerations. Wednesday's gathering came amid continued discussion of Shahs's direction and its relationship with Degel Ha Toerah, which joined the coalition."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "NYC Delivery Bill Could Upend Amazon's Model",
+      "file": "09-story-08.mp3",
+      "duration": 45.88,
+      "text": "New York City legislators are on the verge of passing a bill aimed at improving delivery driver safety that could upend Amazon's subcontractor system, even as the company warns it could pass higher costs on to shoppers, Reuters reported Wednesday. The first-of-its-kind Delivery Protection Act, which council members will likely approve Thursday, would require delivery operators to be licensed and follow safety and transparency standards. Amazon and other operators would have to hire drivers directly, use established providers, use independent contractors, or grant autonomy to subcontracted companies. Amazon said the bill would put more than forty delivery businesses and five thousand local jobs at risk and could force it to move delivery operations outside the city. Mayor Zohran Mamdani endorsed the proposal as part of his agenda to regulate large corporations."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Anthropic in Talks on $17 Billion Chip Financing",
+      "file": "10-story-09.mp3",
+      "duration": 36.76,
+      "text": "Anthropic is in talks with lenders to raise about seventeen billion dollars to buy chips from Nvidia, Bloomberg News reported Wednesday, with Goldman Sachs, Apollo Global Management and Blackstone in talks to arrange the deal, according to Reuters. It would be the first such deal out of a five hundred billion dollars partnership that Nvidia announced earlier this year, according to the report, which cited people familiar with the matter. The financing is at an early stage and details including its size and structure may change, Bloomberg reported. Anthropic declined to comment, while Nvidia, Goldman Sachs, Apollo and Blackstone did not immediately respond to Reuters' requests for comment."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Tesla Seeks Driverless Testing Permit in California",
+      "file": "11-story-10.mp3",
+      "duration": 40.28,
+      "text": "Tesla has applied for a permit to test driverless vehicles in California, Bloomberg News reported Wednesday, a key step in Elon Musk's push to build a nationwide robotaxi business, according to Reuters. California's Department of Motor Vehicles, cited by Bloomberg, and Tesla did not immediately respond to Reuters requests for comment. Tesla holds only a permit to test with a safety driver in California, the largest U S auto market. Tesla's California bid comes as it expands driverless service elsewhere, including in Texas and Florida. Running a driverless ride-hailing service in California would also need approval from the state's Public Utilities Commission. Last week, it opened service in Miami with its Cybercab."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "Venezuela Frees at Least 225 Prisoners",
+      "file": "12-story-11.mp3",
+      "duration": 41.88,
+      "text": "Elsewhere, Venezuela has freed at least two hundred twenty-five prisoners, a local rights group said Wednesday, but some of those released said their legal status remained uncertain because the government had not published a pardon announced by interim President Delcy Rodriguez, Reuters reported. On Monday, Rodriguez said she had signed a pardon for more than one thousand people prosecuted for or convicted of acts of political violence and destabilization. Gonzalo Himiob of Foro Penal posted a list of the two hundred twenty-five people freed from Monday through Wednesday morning. The government has not published its own list of those released, and several of those freed said they received no document confirming they were included in the pardon. The clemency comes amid talks to reform Venezuela's political system."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "Guterres Blames Big Powers for War-Ridden World",
+      "file": "13-story-12.mp3",
+      "duration": 37.15,
+      "text": "Outgoing United Nations chief Antonio Guterres pushed back against criticism of his leadership record Wednesday, blaming major powers for starting conflicts and refusing true mediation based on principles, Reuters reported. \"We are not going to participate in a mediation aiming at the sacrifice of the Charter or of international law or the territorial integrity of a state,\" he said in his final scheduled press conference as secretary general. Guterres will step down on December thirty-first after ten years in the role. The Security Council has not yet chosen a successor and was seeking to break the deadlock in an eleventh informal poll on Wednesday. \"War is being normalised,\" he said."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 51.64,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: Sunny. High near twenty-nine, with temperatures falling to around twenty-four in the afternoon. Southwest wind around five miles per hour. Tonight: A slight chance of snow after four o'clock in the morning. Mostly cloudy. Low around twenty, with temperatures rising to around twenty-six overnight. South wind around five miles per hour. Chance of precipitation is twenty percent. On Thursday, a chance of light snow, high near thirty-six. Thursday Night, a chance of light snow, low around twenty-eight. On Friday, mostly cloudy, high near thirty-five. Friday Night, mostly cloudy, low around twenty. On Saturday, partly sunny, high near thirty-six. Saturday Night, mostly cloudy, low around twenty-nine. On Sunday, partly sunny, high near forty-one. Sunday Night, partly cloudy, low around twenty-eight. On Monday, mostly sunny, high near forty-six.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "29F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "20F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "28F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "36F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "29F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "46F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
