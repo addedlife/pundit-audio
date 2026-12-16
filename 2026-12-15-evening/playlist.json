@@ -1,0 +1,158 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-15",
+  "date_display": "Tuesday, December 15, 2026",
+  "slot": "evening",
+  "label": "Evening Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 510.21,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Evening Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.12,
+      "text": "This ... is SBR News. Your Evening Brief for 2026-12-15.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Border Patrol Agent Charged With Murder in Pretti Killing",
+      "file": "02-story-01.mp3",
+      "duration": 41.51,
+      "text": "Minnesota prosecutors charged Tuesday Border Patrol agent Jesus Ochoa, forty-four, with two counts of second-degree murder in the January twenty-fourth killing of Alex Pretti, a thirty-seven year-old intensive-care nurse shot during protests against the federal immigration crackdown in Minneapolis, the Wall Street Journal and Reuters reported. A nationwide arrest warrant was issued; prosecutors said Ochoa is believed to be in Texas. Prosecutors allege Ochoa fired eight of the ten shots that struck Pretti after agents wrestled him to the ground and another agent pulled Pretti's holstered legal firearm away. It is the first murder charge against an immigration officer over an on-duty shooting during Operation Metro Surge. The second agent who fired has not been charged."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "G20 Ends With Rifts Exposed and Trade Truce Unsettled",
+      "file": "03-story-02.mp3",
+      "duration": 39.74,
+      "text": "The G20 summit closed Tuesday at President Trump's Florida golf resort with rifts exposed over Russia and artificial intelligence and little progress toward common rules, Reuters reported. Russia's foreign minister was personally welcomed at Mar-a-Lago on Monday night, and President Vladimir Putin addressed the summit by video, defending his Ukraine campaign while European leaders challenged his account. Trump made China's Xi Jinping his guest of honor ahead of their planned dinner Tuesday night, their fourth meeting this year, but the two sides remain far apart on trade, technology and security. Trade chief Jamieson Greer said an extension of the tariff truce might not be announced after dinner, though time remains before it expires January tenth."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Trump Tells Erdogan F-35s Are 'Set to Go' to Turkey",
+      "file": "04-story-03.mp3",
+      "duration": 37.65,
+      "text": "President Trump told Turkey's president, Tayyip Erdogan, on Tuesday that the F-thirty-five and F-sixteen fighter jets Ankara wants to buy were 'all set to go,' Reuters reported from a signing ceremony on the sidelines of the G20 meeting. 'You fully qualify,' Trump said, adding the jets would be delivered quickly. A day earlier Trump said Turkey had made a deal to get rid of its Russian S-four hundred missile defenses, whose purchase triggered United States sanctions and Turkey's removal from the F-thirty-five program. A twenty nineteen law bars F-thirty-five sales while Turkey retains the S-400s; Bloomberg reported Monday the system is being transferred to Indonesia."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Stocks Post Lowest Close Since April as Oil Slides",
+      "file": "05-story-04.mp3",
+      "duration": 36.04,
+      "text": "The S and P five hundred and Dow closed Tuesday at their lowest daily levels since April, Reuters reported, as weakness in energy stocks and jitters over artificial intelligence weighed on the market. The S and P five hundred fell one.three percent, the Dow one.six percent and the Nasdaq zero.nine percent, with all eleven S and P five hundred sectors lower. Energy was the weakest sector, down two.four percent, as global oil prices posted their lowest daily close in more than four months. Industrials fell one.eight percent. The G20 summit in Florida ended without substantive agreement on artificial intelligence or trade, adding to the unease."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Syria Demands Israeli Pullback Before Talks Resume",
+      "file": "06-story-05.mp3",
+      "duration": 40.29,
+      "text": "Syria demanded Tuesday that Israel curtail military operations in southern Syria and withdraw troops from positions near Syrian population centers before diplomatic negotiations can rezoom, Kan News reported via Matzahv. A source tied to the Syrian leadership said Damascus wants tangible changes in Israeli policy, not declarations of goodwill from the new Ayzenkot government. President Donald Trump's Syria envoy, Tom Barrack, said Monday Washington sees room for renewed dialogue. The central obstacle remains Israel's deployment in territory seized after Bashar al-Assad's fall in December twenty twenty-four, including the Syrian side of Mount Hermon; Damascus wants the pre-Assad territorial arrangements restored."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "EU Moves to Shelve Horizon Restrictions on Israel",
+      "file": "07-story-06.mp3",
+      "duration": 39.08,
+      "text": "The European Union moved Tuesday toward shelving proposed restrictions on Israeli participation in its Horizon research program and the European Innovation Council Accelerator, Matzahv reported, citing the Jerusalem Post. The proposal had threatened a significant blow to Israeli technology companies in artificial intelligence, cybersecurity and drones. The shift followed Foreign Minister Yair Lapid's meeting in Jerusalem with the E U's foreign policy chief, the first senior foreign diplomatic visit since Prime Minister Gadi Ayzenkot's government was sworn in last Thursday. The E U has not announced a blanket cancellation of other proposed measures; the immediate step concerns research funding."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "R' Yitzchok Yosef: Shas Must Not Join the Government",
+      "file": "08-story-07.mp3",
+      "duration": 39.18,
+      "text": "Rabbi Yitzchok Yosef, former Sephardic chief rabbi and a member of Shahs's Moetzet Chachmei HaTorah, said Tuesday in a rare audio message that Shahs must not join Prime Minister Gadi Ayzenkot's government under any circumstances, Matzahv reported. 'Under no circumstances should we join a government that relies on Reform Jews and supporters of terrorism, haters of Israel,' he said. Rabbi Yosef said remarks of his circulated from about two years ago, when passing the draft bill for bnei hayeshivos seemed especially difficult, were being presented without context. Shahs's Moetzet is expected to convene as early as Wednesday; the afternoon brief reported Rabbi Duv Landau urging Shahs to join."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Chareidi World",
+      "title": "Hidden Camera: Investigator Posed as Yungerman to R' Hirsch",
+      "file": "09-story-08.mp3",
+      "duration": 37.92,
+      "text": "A television investigator secretly filmed Rabbi Moshe Hillel Hirsch, rosh yesheevas Slabodka, after posing as a working ha-ray-dee yungerman who had received a draft order and feared arrest, Matzahv reported Tuesday. The footage is part of a Kan eleven Zman Emes report scheduled to air Wednesday evening. During the conversation Rabbi Hirsch raised joining the Chashmonaim Brigade, the framework for ha-ray-dee soldiers. A later account said the investigator presented himself as having already left yesheeva and decided to enlist, so the guidance addressed those circumstances and was not a general endorsement. No official response from Rabbi Hirsch's household had been issued by Tuesday evening."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Region",
+      "title": "Comptroller Presses Mamdani to Reveal Spending Cuts",
+      "file": "10-story-09.mp3",
+      "duration": 41.31,
+      "text": "New York City Comptroller Mark Levine pressed Mayor Zohran Mamdani's administration to disclose its plans to cut spending in the city's one hundred thirty billion dollars budget, Matzahv and the New York Post reported. Levine told reporters Monday that City Hall officials had not attended quarterly briefings with his office and that the claimed two.five percent savings remain unspecified nearly halfway through the fiscal year. His office expects Wall Street profits to fall from over seventy-four billion dollars in twenty twenty-six to sixty-two point six billion dollars next year, and warned a prolonged recession could cost the city one hundred ninety thousand jobs by twenty twenty-eight. Mamdani must present his preliminary fiscal twenty twenty-eight budget by January sixteenth."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Syria Grants SpaceX a Starlink Licence",
+      "file": "11-story-10.mp3",
+      "duration": 32.01,
+      "text": "Syria's telecommunications regulator granted SpaceX a licence Tuesday to provide Starlink satellite internet service in the country, Syrian state media reported via Reuters. Starlink, operated by Elon Musk's SpaceX, uses thousands of satellites in low Earth orbit to provide broadband, including in remote areas. The licence comes as Washington pushes to revive Israel-Syria security talks under the new Ayzenkot government, and a day after Musk was seen chatting with Russia's foreign minister at the G20 reception in Florida."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Tech",
+      "title": "New York Times Signs Expanded AI Deal With Google",
+      "file": "12-story-11.mp3",
+      "duration": 33.88,
+      "text": "The New York Times signed Tuesday an expanded licensing agreement allowing Google to use its content in the tech company's artificial-intelligence products and services, Reuters reported. The Times said the deal recognizes the value of its journalism; Google said in October it had partnered with more than four hundred publishers in its News A I pilot. The announcement comes as publishers step up legal efforts against unauthorized use of their content to train models. Earlier this month the Times sued SpaceXSI, a SpaceX subsidiary, alleging it misused millions of Times articles to train Grok."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "FDA Approves Galleri Multi-Cancer Blood Test",
+      "file": "13-story-12.mp3",
+      "duration": 41.63,
+      "text": "Elsewhere, the Food and Drug Administration approved Tuesday Galleri, Grail's blood test designed to detect molecular signals of about fifty types of cancer from a single sample, Matzahv reported. It is the first multi-cancer detection test to receive federal approval and is intended for adults fifty and older not already being evaluated for suspected cancer. In trials of about one hundred seventy-five thousand participants, the test detected roughly a third of cancers diagnosed over twelve months, with false-positive rates under zero.three percent. Experts caution a positive result is not a diagnosis and standard screenings should continue. The test has cost about nine hundred forty-nine dollars out of pocket; approval does not guarantee insurance coverage."
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Other Notable",
+      "title": "Bloomington Victim Named; Suspect Still Sought",
+      "file": "14-story-13.mp3",
+      "duration": 35.8,
+      "text": "The Monroe County coroner identified Tuesday Gregory Baker Jr., nineteen, of Bloomington, as the man killed Sunday, December thirteenth, in the Foot Locker store at College Mall, the Indianapolis Star reported. An autopsy is scheduled for Wednesday afternoon. Baker was the only person shot. Police are still searching for Nikolas Ray Bridgewater, nineteen, who fled before officers arrived Sunday. A warrant charges him with murder and criminal recklessness, and police consider him armed and dangerous; anyone with information should call nine hundred eleven or eight hundred twelve to three hundred thirty-nine-4477."
+    },
+    {
+      "num": 15,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "15-weather.mp3",
+      "duration": 6.42,
+      "text": "South Bend weather forecast is temporarily unavailable from the National Weather Service.",
+      "periods": []
+    },
+    {
+      "num": 16,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "16-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
