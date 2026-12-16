@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-16",
+  "date_display": "Wednesday, December 16, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 579.68,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.09,
+      "text": "This ... is SBR News. Your Morning Brief for 2026-12-16.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Envoys Arrive for Swap's Second Day",
+      "file": "02-story-01.mp3",
+      "duration": 57.54,
+      "text": "U S envoys Jared Kushner and Steve Witkoff arrived in Belarus on Wednesday for the second day of a large-scale prisoner exchange between Ukraine and Russia that they helped broker, Reuters reported. A plane carrying the pair touched down at Gomel airport just before midday local time. Touted as the largest swap since Russia invaded Ukraine in February twenty twenty-two, the operation will see around three thousand four hundred prisoners of war exchanged in total, President Trump said last week. One thousand captives were swapped on Tuesday. Ukrainian negotiators were also traveling to the Belarusian border in the hope of meeting Kushner and Witkoff, President Volodymyr Zelenskyy told Reuters on Tuesday. The swap, one of the few concrete results of United States-led peace efforts, comes at an otherwise tense moment. The two sides, which have also agreed to an upcoming Christmas truce, remain far apart on key issues, including territory. More than eighteen thousand Russians and Ukrainians have been returned from captivity since February twenty twenty-two, according to both sides."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Futures Rise as AI Trade Recovers",
+      "file": "03-story-02.mp3",
+      "duration": 55.54,
+      "text": "U S stock index futures rose Wednesday as artificial-intelligence stocks drew investors after a pullback in the previous session, while markets awaited economic data for clues on the Federal Reserve's policy path, Reuters reported. At five twenty in the morning Eastern, Dow futures rose zero.fifteen percent, S and P five hundred futures gained zero.fifty-five percent and Nasdaq one hundred futures added zero.ninety-six percent. The chip sector bounced back, with Nvidia up one.six percent, Intel two.five percent and Micron Technology three.one percent in premarket trading. On Tuesday Nvidia had lost half the gains it logged since its record high close in October, and the Dow recorded its fifth consecutive decline. A November reading of retail sales was due at eight thirty in the morning Eastern, and comments from Federal Reserve Vice Chair for Supervision Michelle Bowman were awaited later in the day. Producer inflation fell in November but remained elevated, keeping bets on further rate hikes alive."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Volkswagen Clears Audi's First U.S. Plant",
+      "file": "04-story-03.mp3",
+      "duration": 37.35,
+      "text": "Volkswagen's supervisory board approved Wednesday plans by Audi to build the premium subsidiary's first production facility in the United States, the automaker said, Reuters reported. Audi had last month put forward plans to invest four billion dollars in a new plant in Georgia, with annual production capacity of around two hundred thousand vehicles for the North American market. The proposal, designed to lower the burden of tariffs on Audi, received approval from Audi's supervisory board on December seventh but still required the green light from parent Volkswagen. Volkswagen's supervisory board convened an extraordinary meeting on Wednesday, after a meeting last week did not result in a decision."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Vows Crackdown After Jerusalem Riot",
+      "file": "05-story-04.mp3",
+      "duration": 57.86,
+      "text": "Prime Minister Gadi Ayzenkot vowed Wednesday to crack down on anti-government protests that have become violent, after demonstrators in Jerusalem blocked roads and attacked motorists overnight, Reuters reported. Police said four protesters had been arrested, three on suspicion of attacking officers and one on suspicion of attacking a civilian motorist. Israel's public broadcaster Kan said demonstrators targeted drivers they identified as Arab. Last night's severe and racist incidents in Jerusalem cross a red line and have no place in Israeli society, Ayzenkot said, adding that the government would protect Jewish and Arab citizens alike. Police established a special task force to identify more suspects who assaulted motorists along the roads blocked at the entrance to Jerusalem. Public Security Minister Yair Golan said police would employ all the means at their disposal to stop violence and bring perpetrators to justice. The Leekood party said Golan was trying to silence government critics and called on protesters to rally again in Tel Aviv on Saturday."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "IDF Creates Profile 70 to Widen Combat Roles",
+      "file": "06-story-05.mp3",
+      "duration": 54.55,
+      "text": "The I D F created Wednesday a new medical profile, Profile seventy, for draft candidates, the military's spokesperson announced, JFeed reported. The new rating is an intermediate level between Profile sixty-four and Profile seventy-two, and is the first major opening of the profile system in decades, The Jerusalem Post reported. Profile seventy will open a range of combat support roles and combat roles not attached to the ground maneuver forces, subject to each candidate's individual medical conditions. These include air defense and naval combat roles, positions in the Artillery Corps, Border Police patrol officer, aircrew support, parachute maintenance, firefighter and forward communications roles. About eight hundred recruits a year would be affected, and the I D F expects about five hundred a year to serve in combat roles starting with the twenty twenty-eight cohort, Israel Hayom reported via JFeed. The change comes amid a shortfall of as many as twelve thousand soldiers."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Report: Eisenkot to Give Shas an Ultimatum",
+      "file": "07-story-06.mp3",
+      "duration": 34.67,
+      "text": "Prime Minister Gadi Ayzenkot is expected to give Shahs an ultimatum: if the party does not join the coalition by the time the state budget is approved, he will appoint a Religious Services Minister of his own choosing, i24NEWS reported Wednesday via Israel National News. Former Shahs lawmaker Yigal Guetta, a close associate of Ayzenkot, has been mentioned as a possible candidate for the position, according to the report. Shahs chairman Aryeh Deri confirmed on Tuesday that the party's Council of Toerah Sages decided Shahs will not join the government and will fight living costs from the opposition."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "More Enlistment, Higher Employment in Chareidi Society",
+      "file": "08-story-07.mp3",
+      "duration": 35.04,
+      "text": "More than four thousand two hundred graduates of the ha-ray-dee education system enlisted in the I D F, employment among ha-ray-dee men has increased, and fertility rates are declining, Israel National News reported Wednesday in a summary of new data on changes in ha-ray-dee society. The figures were reported as the draft status of yesheeva students remains at the center of coalition politics, with the government seeking a forty-five day High Court extension on canceling benefits for ha-ray-dee draft evaders and Defense Minister Avigdor Liberman seeking cabinet approval to freeze arrests of yesheeva bakhureem."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "New York Law Protects Mezuzahs on Doors",
+      "file": "09-story-08.mp3",
+      "duration": 40.32,
+      "text": "New York has enacted a law protecting residents' right to display religious symbols on their home entrances, including a mezuzah on a doorframe, after Governor Kathy Hochul signed the legislation on Monday, December fourteenth, the Hindu American Foundation said Wednesday. The law bars property owners, homeowners' associations and co-op and condominium boards from prohibiting religious displays on entry doors or doorframes. The bill, sponsored by Assemblymember Simcha Eichenstein and Senator Shelley Mayer, adds a new section to the state Civil Rights Law and takes effect thirty days after enactment, on January thirteenth, twenty twenty-seven. It passed the Senate sixty to one and the Assembly one hundred forty-one to zero, according to the state Assembly record."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Tesla's Self-Driving Software Wins EU Approval",
+      "file": "10-story-09.mp3",
+      "duration": 46.03,
+      "text": "Tesla's Full Self-Driving (Supervised) software was approved for use in the European Union, an endorsement that could lift sales in the bloc and pad the company's profits. Final adoption of the approval is expected in January, The Wall Street Journal reported Wednesday. Chief Executive Elon Musk called the decision a great milestone for the company. The system, which costs ninety-nine dollars a month in the United States and will cost ninety-nine euros a month in Europe, allows drivers to take their hands off the steering wheel while keeping their eyes on the road. In Europe it will be called Tesla Assisted Driving. Tesla shares rose as much as four percent in early trading Tuesday, the Journal reported. The European vote came days after Tesla won what it called partial approval for its driving software in China, its biggest sales market."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "New York Probes Nvidia Over Huang and Megaspeed",
+      "file": "11-story-10.mp3",
+      "duration": 44.92,
+      "text": "New York's attorney general is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs and the chief executive's dealings with a customer suspected of smuggling artificial-intelligence chips to China, The Wall Street Journal reported Wednesday, citing people familiar with the matter. Investigators from Attorney General Letitia James's office subpoenaed Nvidia last month, the people said. The New York probe is the second known major state-led investigation into the company since the scandal broke. Nvidia disclosed last week that multiple state authorities are investigating matters related to Megaspeed, export-control compliance and Huang's relationships and decisions. The Securities and Exchange Commission and the Departments of Justice and Commerce are also investigating Nvidia, the Journal reported."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "Taiwan Signs Economic Framework With Japan",
+      "file": "12-story-11.mp3",
+      "duration": 33.45,
+      "text": "Elsewhere, Taiwan's government said Wednesday it had signed an economic framework agreement with Japan, aiming to deepen the partnership between Taipei and Tokyo, Reuters reported. Taiwan's Office of Trade Negotiations said the deal covers five areas, including economic resilience, trade facilitation and disaster risk management. Through this cooperation, Taiwan and Japan will strengthen secure and resilient supply chains, the office said. The agreement was signed by the two quasi-government bodies that handle relations between Taiwan and Japan in the absence of formal diplomatic relations."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "South Bend: Mostly Sunny, High Near 30",
+      "file": "13-story-12.mp3",
+      "duration": 28.68,
+      "text": "Mostly sunny skies are forecast Wednesday in South Bend, with a high near thirty degrees and a low near twenty-one, weather.com reported. It was clear and seventeen degrees early Wednesday, feeling like ten, with southwest winds around nine miles per hour. Snow showers are expected late Wednesday night into Thursday, when the high is forecast near thirty-seven degrees with a sixty percent chance of snow. Sunrise Wednesday was at eight oh five in the morning and sunset is at five fifteen in the afternoon Eastern."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 46.01,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Today: Sunny, with a high near twenty-nine. Southwest wind five to ten miles per hour. Tonight: A slight chance of snow after five o'clock in the morning. Mostly cloudy. Low around nineteen, with temperatures rising to around twenty-six overnight. South wind around five miles per hour. Chance of precipitation is twenty percent. On Thursday, a chance of light snow, high near thirty-eight. Thursday Night, a chance of rain and snow, low around twenty-seven. On Friday, mostly cloudy, high near thirty-six. Friday Night, mostly cloudy, low around twenty. On Saturday, partly sunny, high near thirty-six. Saturday Night, a slight chance of light snow, low around twenty-eight. On Sunday, partly sunny, high near forty-one. Sunday Night, partly cloudy, low around twenty-seven. On Monday, mostly sunny, high near forty-five.",
+      "periods": [
+        {
+          "name": "Today",
+          "temp": "29F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "19F",
+          "short": "Mostly Cloudy then Slight Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "38F",
+          "short": "Chance Light Snow"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "27F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "36F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "36F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "28F",
+          "short": "Slight Chance Light Snow"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
