@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-16",
+  "date_display": "Wednesday, December 16, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 535.97,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.97,
+      "text": "This ... is SBR News. Your Night Brief for 2026-12-16.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Senate Passes Chinese Car Ban to 2042",
+      "file": "02-story-01.mp3",
+      "duration": 44.48,
+      "text": "The U S Senate unanimously passed Wednesday legislation that would ban Chinese cars in the United States until at least twenty forty-two, the most significant auto legislation in decades, Reuters reported. The House could vote as soon as later Wednesday and send the bill to President Trump. The legislation would allow the Commerce Department to extend the ban indefinitely on national-security grounds, effectively keeping Chinese vehicles out of the world's most profitable car market for at least a generation. The revised version would apply until twenty twenty-nine to automakers with twenty-five percent or more Chinese ownership, then drop the threshold to twenty percent, two sources told Reuters. Trump said in September he would not oppose Chinese automakers building cars in the United States."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Senate Confirms Two More Trump Judges",
+      "file": "03-story-02.mp3",
+      "duration": 45.13,
+      "text": "The Senate confirmed two more of President Trump's conservative judicial nominees Wednesday as Republicans raced to approve his picks before Democrats take control of the chamber next month, Reuters reported. The Republican-led Senate voted fifty-one to forty-seven for Samuel Adkisson, a White House Counsel's Office lawyer, to join the U S District Court for the Eastern District of Tennessee, and forty-nine to forty-seven for North Dakota Solicitor General Philip Axt to become a federal judge in his state. Four more nominees were teed up before the week ends. Republicans are racing to fill vacancies before January third, when Democrats take the Senate with the fifty-six seat majority they won in November. Senator Dick Durbin complained Adkisson and Axt were among nine nominees with seven or fewer years of legal experience."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Lawmakers Scramble to Save Defense Bill",
+      "file": "04-story-03.mp3",
+      "duration": 48.73,
+      "text": "Lawmakers scrambled Wednesday to find a way to pass a one point one five trillion dollars defense policy bill after opposition from Democrats and conservative Republicans stalled it in the House, Reuters reported, a new turn after Majority Leader John Thune saw no path on Iran-war limits earlier Wednesday. The House failed Tuesday to advance the National Defense Authorization Act for a second time in less than a week, raising the possibility Congress might not pass it for the first time since nineteen sixty-one. House leaders scheduled another vote for late Wednesday, but a two-thirds majority looked unlikely. Senate leaders said they might vote on their chamber's largely similar version, and Speaker Mike Johnson told House members to be ready to return if the Senate passes its bill. Congress could also pass a fiscal twenty twenty-seven bill in January under Democratic majorities."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Board of Peace: Hamas Disarmament Non-Negotiable",
+      "file": "05-story-04.mp3",
+      "duration": 38.94,
+      "text": "The Board of Peace said Wednesday that Hamas's full disarmament and removal from Gaza governance remain fundamental and non-negotiable requirements of President Trump's plan, and that Israeli representatives will attend Board of Peace meetings in Abu Dhabi this week. Hamas separately called on the Board of Peace on Tuesday to act to halt Israeli attacks in Gaza, lift the blockade, and allow aid and reconstruction to proceed. The statement came amid a political rift in Jerusalem, after Leekood accused Prime Minister Gadi Ayzenkot's government of capitulating on Gaza reconstruction steps, and the Board answered that Israel had committed to the twenty point plan under former Prime Minister Benjamin Netanyahu himself."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Saudi Arabia Intercepts Houthi Missile at Riyadh",
+      "file": "06-story-05.mp3",
+      "duration": 38.16,
+      "text": "Saudi air defenses intercepted Wednesday a cruise missile launched by the Iran-aligned Houthis toward the capital, Riyadh, the Saudi-led coalition said, in the latest strike in the regional escalation. Major General Turki al-Maliki, a coalition spokesman, said in a post on X that a missile fired toward Riyadh had been destroyed, the Associated Press reported. Drones were also reported aimed at the capital. The Houthis reported a series of airstrikes overnight into Wednesday across territory they control, including one in which they said fifteen people were killed. An Iranian military official meanwhile threatened preemptive operations against U S vessels in the Strait of Hormuz."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Sohlberg Gives Government 30 Days, No More",
+      "file": "07-story-06.mp3",
+      "duration": 45.65,
+      "text": "Deputy Supreme Court President Noam Sohlberg rejected Wednesday evening the government's request for a forty-five day extension to update the High Court on stripping benefits from those who evade military service, granting only thirty days, until January sixteenth, twenty twenty-seven, JFeed reported. An extension of thirty days is hereby granted, and no more, Sohlberg wrote, noting the main ruling was handed down November nineteenth, twenty twenty-five, and the decision on the specific benefits in April twenty twenty-six. In practice the request would have frozen review of revoking arnona and public-transportation discounts for those who do not regularize their status with the I D F. The attorney general had backed the new ministers' request after United Toerah Judaism entered the coalition."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Asher: Draft Law Final Vote After Budget",
+      "file": "08-story-07.mp3",
+      "duration": 36.66,
+      "text": "United Toerah Judaism chairman Yahahkov Asher said Wednesday the draft law is meant to pass a first reading before the state budget is approved, but its final readings will come only after the budget passes, JFeed reported. That means United Toerah Judaism could vote for the budget before the draft law clears its second and third readings, leaving the ha-ray-dee parties without leverage to force the exemption through. Asher stressed even this timeline is not guaranteed. He said he hoped the new government would serve a full four-year term, which he said would give the ha-ray-dee public a respite. The framework would anchor deferral in a Basic Law, with those not studying Toerah required to enlist."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "Council Hears Mamdani Rikers Closure Plan",
+      "file": "09-story-08.mp3",
+      "duration": 38.86,
+      "text": "The City Council held a hearing Wednesday on Mayor Zohran Mamdani's plan to close Rikers Island by the end of twenty thirty-two, later than the city's current legal deadline of August thirty-first, twenty twenty-seven. The plan would replace the jail with four new facilities in the Bronx, Brooklyn, Manhattan and Queens, opening from twenty twenty-nine to twenty thirty-two, and cut the jail population from about six thousand six hundred to no more than four thousand one hundred, with four thousand five hundred beds including therapeutic housing. The Board of Correction said three people died in custody since the start of December, with causes not yet revealed. Mamdani released the closure plan in November."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "Amazon, Microsoft to Sign White House AI Accord",
+      "file": "10-story-09.mp3",
+      "duration": 30.31,
+      "text": "President Trump said Wednesday Amazon and Microsoft will be allowed to sign the White House Accord on Super Intelligence, Reuters reported. The agreement, already signed by technology companies including Nvidia and OpenAI, is not legally binding, but Trump has described it as morally binding. It urges four layers of controls in companies, including a partnership with an external auditor or evaluator to carry out independent assessments of whether a company's A I control and monitoring systems were operating as intended."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Jeffries Backs Mandatory AI Safety Tests",
+      "file": "11-story-10.mp3",
+      "duration": 31.94,
+      "text": "Incoming House Speaker Hakeem Jeffries backed Wednesday mandatory independent safety testing for advanced A I models and a ban on A I-powered surveillance pricing, Reuters reported. Jeffries endorsed ten principles developed by Democratic Representatives Ted Lieu, Josh Gottheimer and Valerie Foushee, laying out priorities for regulating the rapidly evolving technology. The principles will guide Democrats as they draft legislation next year, when they will control large majorities in both the House and Senate. The House was expected to vote on whether to endorse them."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "Brazil Senate Expands Big Tech Watchdog",
+      "file": "12-story-11.mp3",
+      "duration": 31.54,
+      "text": "Elsewhere, Brazil's Senate approved Wednesday a government-backed bill creating a new division within the Cade competition watchdog focused on curbing abusive practices by large technology companies, Reuters reported. The bill, sent to President Luiz Inacio Lula da Silva's desk, would give the division powers to fine or impose changes on large digital platforms whose practices stifle competition. Firms with gross revenue above five billion reais in Brazil, or more than fifty billion reais globally, could fall under the new division's oversight."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "House Set to Vote on Aviation Safety Bill",
+      "file": "13-story-12.mp3",
+      "duration": 39.41,
+      "text": "The House was set to vote Wednesday on landmark aviation-safety legislation prompted by the deadliest U S air crash in more than two decades, Reuters reported. The legislation, approved last week by the Senate after months of negotiations, would address dozens of National Transportation Safety Board recommendations after the January twenty twenty-five collision between an American Airlines regional jet and a U S Army Black Hawk helicopter near Reagan Washington National Airport, which killed sixty-seven people. The bill would require operators of larger aircraft to equip their fleets with ADS-B In, technology showing nearby aircraft, by the end of twenty thirty-one."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 58.56,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: A chance of snow after four o'clock in the morning. Mostly cloudy. Low around twenty, with temperatures rising to around twenty-six overnight. South wind around five miles per hour. Chance of precipitation is forty percent. New snow accumulation of less than half an inch possible. Thursday: Snow likely before two o'clock in the afternoon, then rain and snow likely. Mostly cloudy, with a high near thirty-six. South wind around five miles per hour. Chance of precipitation is seventy percent. New snow accumulation of less than half an inch possible. Thursday Night, a chance of rain and snow, low around twenty-eight. On Friday, mostly cloudy, high near thirty-five. Friday Night, mostly cloudy, low around twenty. On Saturday, partly sunny, high near thirty-six. Saturday Night, mostly cloudy, low around twenty-nine. On Sunday, partly sunny, high near forty-one. Sunday Night, partly cloudy, low around twenty-eight. On Monday, mostly sunny, high near forty-six. Monday Night, partly cloudy, low around forty.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "20F",
+          "short": "Mostly Cloudy then Chance Light Snow"
+        },
+        {
+          "name": "Thursday",
+          "temp": "36F",
+          "short": "Light Snow Likely"
+        },
+        {
+          "name": "Thursday Night",
+          "temp": "28F",
+          "short": "Chance Rain And Snow"
+        },
+        {
+          "name": "Friday",
+          "temp": "35F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "20F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "36F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "29F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "46F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "40F",
+          "short": "Partly Cloudy"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
