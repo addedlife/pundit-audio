@@ -1,20 +1,6 @@
 {
  "editions": [
   {
-   "slug": "2026-12-15-afternoon",
-   "date": "2026-12-15",
-   "mode": "afternoon",
-   "label": "Afternoon",
-   "front": "2026-12-15-afternoon/front.html"
-  },
-  {
-   "slug": "2026-12-15-evening",
-   "date": "2026-12-15",
-   "mode": "evening",
-   "label": "Evening",
-   "front": "2026-12-15-evening/front.html"
-  },
-  {
    "slug": "2026-12-15-night",
    "date": "2026-12-15",
    "mode": "night",
@@ -48,6 +34,13 @@
    "mode": "afternoon",
    "label": "Afternoon",
    "front": "2026-12-16-afternoon/front.html"
+  },
+  {
+   "slug": "2026-12-16-night",
+   "date": "2026-12-16",
+   "mode": "night",
+   "label": "Night",
+   "player": "2026-12-16-night/player.html"
   }
  ]
 }
