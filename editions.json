@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "slug": "2026-12-18-afternoon",
+   "date": "2026-12-18",
+   "mode": "afternoon",
+   "label": "Afternoon",
+   "player": "2026-12-18-afternoon/player.html"
+  },
+  {
    "slug": "2026-12-18-noon",
    "date": "2026-12-18",
    "mode": "noon",
