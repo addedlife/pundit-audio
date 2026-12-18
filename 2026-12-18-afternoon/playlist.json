@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-18",
+  "date_display": "Friday, December 18, 2026",
+  "slot": "afternoon",
+  "label": "Afternoon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 476.77,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Afternoon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.21,
+      "text": "This ... is SBR News. Your Afternoon Brief for 2026-12-18.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Senate Passes Five-Year Farm Bill, 88-9",
+      "file": "02-story-01.mp3",
+      "duration": 44.11,
+      "text": "The Senate voted eighty-eight to nine Friday to pass a five-year farm bill that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation's nutrition assistance program that were part of last year's Republican tax bill, AP reported. The bill drew strong bipartisan support in both chambers, though some Republicans opposed delaying the requirement that states start paying some of the costs of Supplemental Nutrition Assistance Program benefits unless they keep error rates down. That delay was critical to bringing Democrats on board. The measure, the first comprehensive farm bill since twenty eighteen, also permits year-round sales of E15, a gasoline-ethanol mix, a boost for corn growers. It now goes to President Trump, who said he will sign it."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Delphi Murder Convictions Overturned",
+      "file": "03-story-02.mp3",
+      "duration": 42.86,
+      "text": "An appeals court has overturned the murder convictions and ordered a new trial for Richard Allen, who was sentenced to one hundred thirty years in prison for killing two teenage girls in the small Indiana community of Delphi, AP reported. The Indiana Court of Appeals ruled two to one Friday that the trial judge should not have allowed Allen's confessions into the trial because he was experiencing psychosis after being left in isolation in prison for months. The opinion said admitting statements Allen made while suffering from extreme mental problems tainted the trial. The court also found the trial court wrongly excluded defense evidence, including testimony from a forensic metallurgist who would have criticized the state's firearm examiner. \"We express no opinion as to Allen's guilt or innocence,\" the opinion said."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Mangione Sentencing Hearing Underway",
+      "file": "04-story-03.mp3",
+      "duration": 27.53,
+      "text": "Luigi Mangione was due to be sentenced Friday in federal court in Manhattan in the killing of UnitedHealthcare CEO Brian Thompson, AP reported. Mangione, twenty-eight, pleaded guilty in August to federal stalking charges. On Friday the judge heard from Thompson's family and colleagues, and prosecutors formally asked for a life sentence. The defense asked for leniency, citing his chronic back pain and mental state. As of early afternoon, no sentence had been imposed."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot Condemns 'Witch Hunt' Against Arabs",
+      "file": "05-story-04.mp3",
+      "duration": 38.28,
+      "text": "Prime Minister Gadi Ayzenkot said Friday that Israel's far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens, including a bus driver and municipal gardeners, The Guardian and The Times of Israel reported. \"The government of Israel will not stand idly by in the face of a violent campaign targeting Israel's Arab citizens,\" Ayzenkot said. \"The right to protest does not confer the right to attack or terrorise citizens.\" \"Attempts to set Israel's streets ablaze are dangerous and could cost lives,\" he added, promising a crackdown. In the week since Ayzenkot took power, anti-government protests have repeatedly escalated into mob assaults."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Security Council Sets Terms for UNIFIL Drawdown",
+      "file": "06-story-05.mp3",
+      "duration": 31.08,
+      "text": "The United Nations Security Council on Friday approved a resolution that would allow the U N peacekeeping force in Lebanon to continue some of its work along the Lebanese-Israeli border while it wraps up a nearly fifty year mission, AP reported. The resolution enables the U N Interim Force in Lebanon, known as UNIFIL, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the yearlong drawdown that is set to begin December thirty-first. The vote was thirteen to zero, with China and Russia abstaining."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Cabinet to Weigh 21-Day Yeshiva Enforcement Plan",
+      "file": "07-story-06.mp3",
+      "duration": 39.6,
+      "text": "The Israeli cabinet is expected to consider a proposed resolution on Sunday that would require authorities to formulate revised enforcement guidelines within twenty-one days regarding individuals who have failed to report for military service, while launching the process of drafting legislation regulating the status of bnei hayeshivos, Matzahv reported. The proposal is a step toward implementing commitments made to Yahadus HaTorah in its coalition agreement with Prime Minister Gadi Ayzenkot, but it does not provide for an immediate or automatic suspension of arrests of yesheeva bakhureem. The attorney general, police commissioner and military advocate general would have three weeks to set revised enforcement priorities."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "El Al Cancellations Strand Hundreds for Shabbos",
+      "file": "08-story-07.mp3",
+      "duration": 37.8,
+      "text": "Hundreds of passengers who were looking forward to spending Shah-biss in Eretz Yissroel were left stranded in the United States after El Al canceled two flights early Friday morning because of technical malfunctions and the unavailability of replacement aircraft, Matzahv reported. The cancellations affected El Al Flight LY16 from Boston and Flight LY26 from Newark, both slated to reach Ben Gurion Airport on Friday before Shah-biss. According to reports in Israel, more than five hundred passengers were affected, many of them shomrei Toerah umitzvos. With El Al not operating flights on Shah-biss, the earliest possible departure for the stranded travelers would be Motzoei Shah-biss."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Region",
+      "title": "Hundreds Mourn Liang at Brooklyn Funeral",
+      "file": "09-story-08.mp3",
+      "duration": 34.61,
+      "text": "Hundreds of mourners, including New York City Mayor Zohran Mamdani and New York Governor Kathy Hochul, gathered on Friday for the funeral of Jie Cai \"Jacky\" Liang, a Chinese immigrant who was fatally beaten by teenagers on a subway platform in an attack that has prompted protests across the city, Reuters reported. Liang was beaten unconscious at a Brooklyn subway station on November twenty-fifth, the night before Thanksgiving. His killing has prompted calls for greater protection against discrimination, improved public safety and tougher juvenile justice laws. Hochul said she was committed to making the subways safer."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "AI-Linked Attacks Hit State Unemployment Systems",
+      "file": "10-story-09.mp3",
+      "duration": 41.14,
+      "text": "A wave of cyberattacks has affected close to forty state unemployment-insurance systems, a federal official with knowledge of the matter said, The Wall Street Journal reported, disrupting benefit payments for thousands of unemployed Americans. Not all attacks were successful, but several states confirmed security breaches, while others blocked the attempts. As of Thursday, unemployment websites in Connecticut, Kansas, Maryland, Maine and Mississippi remained offline, and about twenty-two thousand people in Connecticut who had filed for benefits before the shutdown were awaiting payments. Officials in Connecticut, Maryland and other states believe artificial intelligence played a role in enabling the attacks. The attackers' identities and locations are not yet known."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Tech",
+      "title": "Commerce Blacklists 47 Firms, Including Megaspeed Unit",
+      "file": "11-story-10.mp3",
+      "duration": 31.51,
+      "text": "The Commerce Department is adding forty-seven companies, including Megaspeed's Indonesia operation, to a trade blacklist on national security grounds, the department said Friday, CNBC reported. The move comes a day after Commerce Secretary Howard Lutnick testified before the Senate Banking Committee over concerns about advanced Nvidia chips being diverted to China. Some of the companies added to the Entity List are located in China. Megaspeed International, a Singapore-based cloud computing company, was placed on the Entity List in late November."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "House Ethics Refers Rep. Cory Mills to Justice Dept.",
+      "file": "12-story-11.mp3",
+      "duration": 29.5,
+      "text": "Elsewhere, the House Ethics Committee on Friday referred Republican Representative Cory Mills of Florida to the Justice Department over what it says were potential crimes related to more than four hundred fifty thousand dollars in cash he has received from an unknown source during his time in Congress, AP reported. An unidentified woman quoted in the committee's report said Mills kept \"money bags\" from various banks in his closet with tens of thousands of dollars. \"Every time he was coming home, he had cash,\" she said."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "Stocks Rally for a Third Straight Day",
+      "file": "13-story-12.mp3",
+      "duration": 27.36,
+      "text": "U S stocks were rallying again Friday, adding to their leap from the day before as companies continued to deliver fatter profits than analysts expected, AP reported. The S and P five hundred jumped one.four percent and was potentially heading for its best three-day stretch since April twenty twenty-five, when markets soared after President Trump appeared to soften his approach on tariffs and his criticism of the Federal Reserve. The index was back within seven percent of its all-time high."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 43.49,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: A chance of snow showers before four o'clock in the afternoon. Partly sunny, with a high near thirty-six. West wind around five miles per hour. Tonight: Mostly cloudy, with a low around sixteen. West wind zero to five miles per hour. On Saturday, partly sunny, high near thirty-seven. Saturday Night, a slight chance of light snow then mostly cloudy, low around twenty-nine. On Sunday, mostly sunny, high near forty-one. Sunday Night, mostly clear, low around twenty-seven. On Monday, mostly sunny, high near forty-five. Monday Night, mostly cloudy, low around thirty-nine. On Tuesday, mostly cloudy then a chance of light rain, high near fifty-six. Tuesday Night, light rain, low around forty-six. On Wednesday, light rain, high near fifty-nine.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "36F",
+          "short": "Chance Snow Showers"
+        },
+        {
+          "name": "Tonight",
+          "temp": "16F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "37F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "29F",
+          "short": "Slight Chance Light Snow then Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "27F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Monday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "39F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "56F",
+          "short": "Mostly Cloudy then Chance Light Rain"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "46F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "59F",
+          "short": "Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.69,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
