@@ -1,0 +1,205 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-18",
+  "date_display": "Friday, December 18, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable (fallback: en-GB-RyanNeural)",
+  "arad_delivery": "off",
+  "total_duration": 663.7,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 4.84,
+      "text": "This ... is SBR News. Your Noon Brief for 2026-12-18.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Iraqi Forces Move on Iran-Backed Militia Bastion",
+      "file": "02-story-01.mp3",
+      "duration": 60.15,
+      "text": "Iraqi security forces headed Friday toward Jurf al-Sakhar, a stronghold of Kataib Hezbollah, Iran's most powerful Shi'ite militia ally in Iraq, ahead of a deadline for its fighters to withdraw, disband their units and hand over weapons to the state, Reuters reported. Prime Minister Ali al-Zaidi, the United States-backed leader, has been cracking down on the heavily armed group after an oil-smuggling case raised questions over his government's authority. Reuters journalists saw armoured vehicles heading toward the Euphrates River valley town and security forces manning checkpoints; Zaidi was expected to visit in person later Friday. Senior security officials had said Kataib kept about two thousand fighters in the town in violation of a compromise deal reached last month. Three brigades were ordered to move to designated camps and report to the Popular Mobilisation Forces, and fighters who do not report face legal action. Iraq's counter-terrorism service also said Friday that one hundred eighty-one drones, including several Iranian models, were seized Thursday in a warehouse outside Baghdad."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Ukraine Attacks Russia's Bridge to Crimea Again",
+      "file": "03-story-02.mp3",
+      "duration": 55.91,
+      "text": "Ukraine attacked Russia's bridge to Crimea on Friday, the Moscow-installed governor said, and traffic over the bridge was suspended, Reuters reported. The extent of the damage was not immediately clear, and Crimea's Russia-installed head, Sergei Aksyonov, offered no details beyond saying emergency services were working at the scene. Ukraine last month destroyed part of the central road span of the nineteen kilometre bridge, which links Crimea, annexed by Russia from Ukraine in twenty fourteen, to the southern Russian region of Krasnodar. The bridge, inaugurated by President Vladimir Putin in twenty eighteen, is a flagship project and a symbol of Russia's attachment to the peninsula. At President Donald Trump's urging, Russia and Ukraine are due to observe three separate forty-eight hour ceasefires between December twenty-fourth and January eighth, for Western Christmas, the New Year and Orthodox Christmas. Russia said Thursday it would extend the ceasefires to the Black Sea, where both sides have stepped up attacks on commercial vessels in recent months."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "CDC Raises 2026 Measles Deaths to 22",
+      "file": "04-story-03.mp3",
+      "duration": 47.44,
+      "text": "The Centers for Disease Control and Prevention raised the number of United States measles-related deaths in twenty twenty-six to twenty-two on Friday, from seventeen reported a week earlier, as the country battles its worst outbreak of the disease in three and a half decades, Reuters reported. The United States recorded nine thousand two hundred ten confirmed measles cases across forty-seven jurisdictions as of December seventeenth. The Department of Health and Human Services, which oversees the CDC, did not provide additional details when contacted by Reuters. CDC data showed that ninety-seven percent of cases occurred in people who were either unvaccinated or whose vaccination status was unknown. The rise in fatalities follows a decline in immunization rates and growing vaccine hesitancy, amplified during Health Secretary Robert F. Kennedy Jr.'s tenure, Reuters reported."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Israel",
+      "title": "Eisenkot: No Withdrawal From Gaza Yellow Line",
+      "file": "05-story-04.mp3",
+      "duration": 51.11,
+      "text": "Prime Minister Gadi Ayzenkot told Gaza border leaders Friday that Israel will not withdraw from the Yellow Line in Gaza and that he is committed to demilitarizing the Strip, on his first field visit as prime minister and days before his first meeting with President Donald Trump. \"We will not withdraw from the Yellow Line,\" Ayzenkot told the council heads, adding that he is bound by the previous government's commitment and had made the same pledge to Trump. He also assured them that the Tkuma budget for rebuilding the border communities would not be cut. At the Gaza Division, Southern Command chief Major General Yaniv Asor briefed him in the presence of Deputy Prime Minister Yoram Cohen and Chief of Staff Lieutenant General Eyal Zamir. Ayzenkot told the commanders he had committed to destroying or dismantling Hamas's military and governing arm within eighteen months, \"and that is what we will do.\" He is scheduled to meet Trump at Mar-a-Lago on Tuesday, December twenty-second."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Zamir Halts Artillery Fire Not Aimed at Confirmed Enemy",
+      "file": "06-story-05.mp3",
+      "duration": 52.24,
+      "text": "I D F Chief of Staff Eyal Zamir ordered Friday a halt to artillery and mortar fire on every front until further notice, except fire \"for operational purposes against a confirmed enemy,\" after Wednesday's inadvertent strike on a United Nations site in southern Syria killed four Nepali peacekeepers. The order widens to the whole army a halt that the head of Northern Command ordered in his sector a day earlier. According to the army's account, a reserve artillery battery operating under the 810th Brigade fired a shell that strayed from its target during operations in the security zone in southern Syria on December sixteenth. Zamir held an initial inquiry Wednesday evening with the heads of Northern Command and the Ground Forces and ordered an investigative committee. Israel has expressed regret over the strike, which it said was unintended, and Nepal's foreign minister is to visit Israel and Syria through December twenty-third."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Zamir: No Mass Exemption for Any Population",
+      "file": "07-story-06.mp3",
+      "duration": 51.45,
+      "text": "I D F Chief of Staff Eyal Zamir came out firmly against any arrangement granting a mass exemption from military service to the ha-ray-dee community, putting him at odds with Prime Minister Gadi Ayzenkot's government just over a week after it was sworn in, JFeed reported Friday. \"I will not be a chief of staff who grants a mass exemption to any population. As far as I'm concerned, every citizen should enlist,\" Zamir said in an interview with Makor Rishon. \"I have said in the past that we are short twelve thousand soldiers, and I say it today as well. I do not intend to compromise on this.\" Exempting the ha-ray-dee community is the core demand on which the coalition rests: the government was built on a promise to United Toerah Judaism to regulate the exemption for Toerah scholars, and without it the party's Kuh-nesset members are expected to walk away, which could bring the government down. Zamir said the details of the political proposals have not yet been presented to him."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Goldknopf and Tessler Accuse Netanyahu of Lying",
+      "file": "08-story-07.mp3",
+      "duration": 58.67,
+      "text": "Housing Minister Yitzchok Goldknopf and M K Yahahkov Tessler launched a scathing attack Thursday on opposition leader Binyomin Netanyahu, accusing him of repeatedly violating his commitments to the ha-ray-dee public and holding him personally responsible for the arrests of bnei hayeshivos, Matzahv reported. The exchange followed an interview with Netanyahu in mishpakha magazine, in which the Leekood chairman blamed the two Agoo-das Yissroel representatives for his government's failure to enact legislation regulating the status of lomdei Toerah. \"Had we had the votes of Goldknopf and Tessler, we would have passed the draft law,\" Netanyahu said. \"Netanyahu, who lied to the leading Toerah sages, is now lying to the public and creating an alternative reality,\" Goldknopf and Tessler charged in a joint statement. \"The arrests of yesheeva students and the criminalization of yesheeva students will forever be on the head of Netanyahu.\" Commentator Yahahkov Rivlin disputed their account, calculating that Netanyahu's coalition had sixty-one potential votes before their opposition reduced it to fifty-nine."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Musk: 3.6-Trillion-Parameter Grok Starts Training December 24",
+      "file": "09-story-08.mp3",
+      "duration": 51.04,
+      "text": "Elon Musk said a three.six trillion-parameter looped Grok model will begin training on December twenty-fourth, and that he would be surprised if it is not frontier-competitive, laying out xAI's near-term roadmap in posts on X reported Friday. The largest model doubles the parameter count of the one.eight trillion-parameter looped Grok four.nine, which is finishing its initial training before reinforcement learning and is due for release in three to four weeks. Musk said the three.six trillion model would train from the outset with twice the context length of the one.eight trillion model. Ahead of both, the one.seven trillion-parameter Grok four.eight is in reinforcement learning and due for release next week; Musk called it a major improvement over Grok four.seven but not yet a leading model. xAI has published no benchmarks, model cards or API pricing for any of the three, so the timelines and performance claims remain Musk's own."
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Tech",
+      "title": "AT&T to Pay $59 Million Over Data Breaches",
+      "file": "10-story-09.mp3",
+      "duration": 56.62,
+      "text": "AT&T agreed to pay fifty-nine million dollars to settle allegations from a group of state attorneys general that it failed to protect personal customer information from two data breaches, The Wall Street Journal reported. The company also agreed to strengthen its data-security practices, including incident-response and data-loss-prevention practices. New York Attorney General Letitia James led a coalition with forty-two other attorneys general investigating the company's handling of the breaches. The investigation centered on one breach between June twenty nineteen and May twenty twenty and a second in April twenty twenty-four. More than seventy million records of largely former customers, including around thirty-nine million Social Security numbers, were hacked in the first breach. The second exposed call and text logs of about one hundred ten million customers after hackers used stolen credentials to reach an AT&T workspace on a third-party cloud platform. The fifty-nine million dollars goes to the states, not to individual customers."
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Other Notable",
+      "title": "Schumer Warns StubHub Over Arbitration Policies",
+      "file": "11-story-10.mp3",
+      "duration": 41.42,
+      "text": "Elsewhere, Senate Democratic Leader Chuck Schumer warned StubHub on Friday to reverse course over consumer policies that he said make it harder for ticket buyers to seek relief, Reuters reported. In a letter, Schumer said he would call on the Federal Trade Commission to investigate if StubHub does not reverse course on its arbitration policies. Schumer said the ticketing platform's policies expand the waiting period and shift costs to consumers. StubHub has until December thirty-first to respond. Schumer will be Senate majority leader next month, when Democrats take control of the chamber. The letter comes after StubHub separately agreed in April to pay ten million dollars to settle FTC charges that it failed to disclose total ticket prices to live events to consumers."
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Other Notable",
+      "title": "Canada to Invest $250 Billion in India, India Says",
+      "file": "12-story-11.mp3",
+      "duration": 36.67,
+      "text": "Canada has agreed to commit two hundred fifty billion dollars in foreign direct investments in India over fifteen years, as part of the trade deal between the two countries, India's trade minister Piyush Goyal said on Friday, Reuters reported. The commitment was announced as part of the two countries' trade deal. Goyal gave the figure Friday; the report did not include a Canadian confirmation or a breakdown of the investment by sector or year. Spread evenly, two hundred fifty billion dollars over fifteen years would average about sixteen point seven billion dollars a year. The announcement is the latest sign of warming economic ties between Ottawa and New Delhi under their trade agreement."
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Other Notable",
+      "title": "North Korea Calls Japan a 'War State' Over New Security Plan",
+      "file": "13-story-12.mp3",
+      "duration": 50.03,
+      "text": "Japan is beefing up its military posture to acquire preemptive attack capabilities in its move to a new \"war state,\" North Korea's state media said on Friday, after Tokyo released a new security plan with a focus on its ability to fight, Reuters reported. Japan released a new national security plan on Friday that envisions its military and society gearing for prolonged conflict, in a further retreat from postwar pacifism. Japan is preparing to build submarines that can launch long-range missiles and possibly power them with nuclear reactors, the North's state news agency KCNA said. \"Today it has emerged as a war state and aggressor state in name and reality, steadily bolstering up the capability for launching preemptive attack on neighboring countries,\" KCNA said in a commentary, warning that the more preemptive means Japan deploys, the more areas of Japan will be put on a target list."
+    },
+    {
+      "num": 14,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "file": "14-weather.mp3",
+      "duration": 43.48,
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. This afternoon: A chance of snow showers before four o'clock in the afternoon. Mostly cloudy, with a high near thirty-six. West wind around five miles per hour. Tonight: Mostly cloudy. Low around sixteen, with temperatures rising to around twenty-one overnight. West wind zero to five miles per hour. On Saturday, partly sunny, high near thirty-six. Saturday Night, mostly cloudy, low around thirty-one. On Sunday, mostly sunny, high near forty-one. Sunday Night, mostly clear, low around twenty-nine. On Monday, mostly sunny, high near forty-five. Monday Night, mostly cloudy, low around thirty-eight. On Tuesday, a chance of light rain, high near fifty-six. Tuesday Night, light rain, low around forty-five. On Wednesday, light rain, high near fifty-eight.",
+      "periods": [
+        {
+          "name": "This Afternoon",
+          "temp": "36F",
+          "short": "Chance Snow Showers"
+        },
+        {
+          "name": "Tonight",
+          "temp": "16F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "36F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "31F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "41F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "29F",
+          "short": "Mostly Clear"
+        },
+        {
+          "name": "Monday",
+          "temp": "45F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "38F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "56F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "45F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "58F",
+          "short": "Light Rain"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "15-signoff.mp3",
+      "duration": 2.63,
+      "text": "That's the latest from S B R News."
+    }
+  ]
+}
