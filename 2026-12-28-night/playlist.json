@@ -1,0 +1,103 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-28",
+  "date_display": "Monday, December 28, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Kokoro bm_fable",
+  "arad_delivery": "off",
+  "total_duration": 201.73,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "file": "01-intro.mp3",
+      "duration": 5.42,
+      "text": "This... is S B R News. Here's your evening brief for Monday, December twenty-eighth.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "US Strikes Cuba, Prompting Diplomatic Break",
+      "file": "02-story-01.mp3",
+      "duration": 31.92,
+      "text": "The United States launched predawn airstrikes on Havana today, targeting what President Donald Trump called a missile and drone program that posed a direct threat to the American homeland. Cuba denied those allegations, severed its remaining diplomatic ties with the United States and ordered American diplomats out of the capital. The Associated Press reports that the attack is the most significant known military action against Cuba since the Bay of Pigs invasion in nineteen sixty-one. Trump said he was willing to talk, but he also left open the possibility of further attacks."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Taiwan Rejects Trump's Claim That Island Is Part of China",
+      "file": "03-story-02.mp3",
+      "duration": 21.34,
+      "text": "Taiwan has rejected President Trump's claim that the island is part of China, a claim The New York Times says he has now made twice. He made the remark while warning about a new bill that tightens controls on sales of advanced artificial intelligence chips to China. The Times reports that his position goes against half a century of American policy and reinforces Beijing's claims to the democratic island."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Winter Storm Batters East Coast",
+      "file": "04-story-03.mp3",
+      "duration": 23.4,
+      "text": "A powerful winter storm brought heavy snow, drenching rain and strong winds to the East Coast today, leaving more than six hundred thousand homes and businesses without power, according to the Associated Press. More than a thousand flights had been canceled by this afternoon, and heavy snow stranded drivers for hours in western Virginia. New Jersey's governor declared a state of emergency in every county, while California faced renewed flooding and mountain snow."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Wall Street Closes Lower",
+      "file": "05-story-04.mp3",
+      "duration": 20.64,
+      "text": "On Wall Street, stocks closed lower as technology shares slipped and travel companies fell after the strikes on Cuba. The Standard and Poor's five hundred index lost two tenths of one percent, and the Nasdaq dropped four tenths of one percent. Oil prices also eased. Investors will hear more from the Federal Reserve on Wednesday, when it releases the minutes of this month's meeting, at which it raised interest rates."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "US Seeks January Meeting Between Israel and Syria",
+      "file": "06-story-05.mp3",
+      "duration": 27.48,
+      "text": "In Israel tonight, the Trump administration is trying to arrange a meeting between senior Israeli and Syrian officials as early as January, The Jerusalem Post reports. The talks would focus on a security agreement, with Israel's military presence in the border buffer zone and on the Syrian side of Mount Hermon expected to be the main point of disagreement. Syrian Foreign Minister Asaad Hassan al-Shaibani said today that Syria remains a long way from joining the Abraham Accords."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Eisenkot's Deal With Yahadut HaTorah Remains Unsigned",
+      "file": "07-story-06.mp3",
+      "duration": 31.1,
+      "text": "In the chareidi world, Matzav reports that the supplementary agreement between Yahadut HaTorah and Prime Minister Gadi Eisenkot's party remains unsigned, less than three weeks after his government took office. The main disputes concern the military draft and continued arrests of yeshiva students, which the government has been unable to halt because of legal objections. The standoff also threatens the state budget, because under the coalition agreement, passing a budget depends on progress toward legislation defining the status of yeshiva students."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Tech",
+      "title": "Ericsson Sees Threat From Musk's Starlink",
+      "file": "08-story-07.mp3",
+      "duration": 15.62,
+      "text": "Turning to tech, Ericsson chief executive Per Narvinger is urging European telecommunications companies to merge in order to compete with larger rivals. As the Financial Times reports, he sees Elon Musk's satellite business, Starlink, as a threat to those companies."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Singapore Charges Megaspeed Over Nvidia Chip Transfers",
+      "file": "09-story-08.mp3",
+      "duration": 20.78,
+      "text": "And in Singapore, prosecutors charged the cloud computing company Megaspeed today in a case linked to alleged smuggling of Nvidia artificial intelligence chips to China. Singapore is the first country to charge the company, and police say the case involves the illegal transfer of five hundred seventy-six servers containing Nvidia chips. A lawyer for Megaspeed declined to comment."
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 4.03,
+      "text": "That's the latest from S B R News, and thank you for listening."
+    }
+  ]
+}
