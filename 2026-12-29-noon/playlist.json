@@ -1,0 +1,103 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-29",
+  "date_display": "Tuesday, December 29, 2026",
+  "slot": "noon",
+  "label": "Noon Brief",
+  "voice": "Kokoro bm_fable",
+  "arad_delivery": "off",
+  "total_duration": 246.66,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Noon Brief)",
+      "file": "01-intro.mp3",
+      "duration": 6.34,
+      "text": "This... is S B R News. Good morning. Here's your midday brief for Tuesday, December twenty-ninth.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Security Council Meets as World Leaders Question Cuba Strikes",
+      "file": "02-story-01.mp3",
+      "duration": 37.63,
+      "text": "The United Nations Security Council held an emergency session on Tuesday on the American airstrikes on Cuba, as criticism from around the world grew. The New York Times reports that Britain's prime minister, Andy Burnham, said his nation can't support the strikes, though he did not directly criticize the United States. The Times also reports that some nations, including allies such as Britain, France and Australia, took pains to soften their criticism. At home, Senator Chris Coons of Delaware, the incoming chairman of the Senate Foreign Relations Committee, is demanding that Secretary of State Marco Rubio testify publicly about the strikes at a hearing on January twenty-seventh."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Iran's Shipping Attacks Make December Deadliest Month Since March",
+      "file": "03-story-02.mp3",
+      "duration": 29.26,
+      "text": "December has become the deadliest month for seafarers in the Persian Gulf and surrounding waters since March, the first full month of the war with Iran, the Wall Street Journal reports. At least seven sailors have been killed this month, according to data from the United Nations International Maritime Organization, and more ships came under fire in December than in any previous month. The Journal says Iran is widening its assault on shipping to try to derail the American-backed recovery in regional oil exports through the Strait of Hormuz."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Dow Opens Flat as Treasury Yields Rise",
+      "file": "04-story-03.mp3",
+      "duration": 20.88,
+      "text": "On Wall Street, the Dow opened flat on Tuesday, and American stocks were broadly steady, as investors weighed higher borrowing costs. The Wall Street Journal reports that Treasury yields rose along with European bond yields, after fresh Middle East attacks and the American strikes on Cuba revived concerns about geopolitical risk. Oil futures were steady in light trading at the end of the year."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Wyoming Declares Emergency Over Cyberattacks as Google Reports Breach",
+      "file": "05-story-04.mp3",
+      "duration": 28.66,
+      "text": "Wyoming has declared a state of emergency and deployed the National Guard over a series of cyberattacks. The Washington Post reports that Governor Mark Gordon said some personal information was taken in the breaches, which officials described as sophisticated and probably assisted by artificial intelligence. Separately, the Post reports that Google has disclosed that it, too, is the latest victim of a cyberattack, as security experts warn about digital attacks powered by artificial intelligence."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Gaza Death Toll Passes Seventy-Five Thousand, Health Ministry Says",
+      "file": "06-story-05.mp3",
+      "duration": 32.74,
+      "text": "In Israel news, the Palestinian death toll from the war between Israel and Hamas in Gaza has passed seventy-five thousand, according to the territory's Health Ministry, the Washington Post and the Associated Press report. The ministry, which is run by Hamas, does not distinguish between civilians and combatants. Gaza health authorities say more than one thousand eight hundred and fifty Palestinians have been killed since Israel and Hamas agreed to a ceasefire in October of twenty twenty-five. Israel says it is targeting militants who pose a threat and responding to ceasefire violations."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Roshei Yeshiva Warn Bochurim to Stay Away From Street Protests",
+      "file": "07-story-06.mp3",
+      "duration": 33.91,
+      "text": "In the chareidi world, dozens of prominent roshei yeshiva from yeshivos gedolos and yeshivos ketanos across Yerushalayim have signed a strongly worded letter calling on bnei Torah to stay away from the right-wing demonstrations that have intensified since Prime Minister Gadi Eisenkot's government took office. Matzav reports that the letter says there is absolutely no place for a ben Torah at these demonstrations, and that one who safeguards his soul should distance himself from them. The signatories include Rav Moshe Yehuda Schlesinger of Kol Torah, Rav Yehuda Ades of Kol Yaakov, and Rav Dovid Cohen of Chevron."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Court Orders Eviction of Thirteen Rooms Above the Kever in Meron",
+      "file": "08-story-07.mp3",
+      "duration": 31.46,
+      "text": "Also in the chareidi world, a controversy has erupted in Meron over thirteen rooms above the kever of Rabbi Shimon bar Yochai, after a court ordered their occupants to leave within forty-five days. Yeshiva World News reports that the Badatz of the Eidah Hachareidis issued a letter of protest, demanding that disputes over the rooms be settled only through a din Torah. The Vaadas Hachamisha, the committee that administers the site, said on Tuesday that the rooms are not being taken from the public, but will be turned into batei medrash and areas for tefillah open to everyone."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Musk, Altman and Zuckerberg to Testify on A.I. Safety",
+      "file": "09-story-08.mp3",
+      "duration": 20.86,
+      "text": "Turning to tech, the New York Times reports that Elon Musk, Sam Altman, Mark Zuckerberg and other technology leaders are set to testify before Congress on artificial intelligence safety. The hearing, planned for February, will be the first major hearing before the new House led by Democrats, and lawmakers are expected to press the executives as concern grows over their technology."
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 4.92,
+      "text": "That's the latest from S B R News. Have a good day, and thank you for listening."
+    }
+  ]
+}
