@@ -1,0 +1,103 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-29",
+  "date_display": "Tuesday, December 29, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable",
+  "arad_delivery": "off",
+  "total_duration": 193.28,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 6.31,
+      "text": "This... is S B R News. Good morning. Here's your morning brief for Tuesday, December twenty-ninth.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Security Council to Hold Emergency Session on Cuba Strikes",
+      "file": "02-story-01.mp3",
+      "duration": 27.65,
+      "text": "The United Nations Security Council will hold an emergency session today on the American airstrikes on Cuba, at the request of Russia and China. The meeting is set for ten in the morning, New York time. It comes a day after the United States struck a naval shipyard in Havana, and after Cuba cut its remaining diplomatic ties with Washington. Democrats, who take control of Congress in less than a week, say they will push war powers resolutions and try to limit funding for further military action."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Taiwan Calls Trump's Remarks on China 'Wrongful'",
+      "file": "03-story-02.mp3",
+      "duration": 22.92,
+      "text": "Taiwan pushed back again on Tuesday against President Trump's repeated suggestions that the island is part of China. A Foreign Ministry spokeswoman called his comments wrongful remarks that do not help Taiwan and the United States keep their leading position in the semiconductor supply chain. President Lai Ching-te told Representative Young Kim that Taiwan is Taiwan, and that its democracy is essential to the world's technology industries."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Russia and Ukraine Plan Swap of Seven Hundred Prisoners",
+      "file": "04-story-03.mp3",
+      "duration": 19.58,
+      "text": "Russia and Ukraine are set to exchange seven hundred prisoners of war on Wednesday, a Ukrainian official said Tuesday. The swap comes even as the fighting continues, and as Kyiv warns that Moscow is preparing a major missile attack before the next holiday ceasefire. President Volodymyr Zelenskyy said deliveries of missiles for one of Ukraine's air defense systems have stalled."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Asian Shares Rise as Markets Look Past Cuba Strikes",
+      "file": "05-story-04.mp3",
+      "duration": 22.27,
+      "text": "In the markets, Asian shares were mostly higher on Tuesday. Japan's Nikkei rose one and four tenths of a percent, and Taiwan's main index jumped two and four tenths of a percent. American stock futures were little changed, while oil prices advanced. Shares of the Chinese memory chipmaker CXMT edged up after the Pentagon removed the company from its list of Chinese military companies operating in the United States."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Report: Hezbollah Rebuilt Arsenal With Assad-Era Weapons",
+      "file": "06-story-05.mp3",
+      "duration": 22.39,
+      "text": "In Israel, a New York Times investigation published Tuesday found that Hezbollah used the collapse of Bashar al-Assad's regime in Syria to rebuild its weapons arsenal. The Jerusalem Post reports that the group also recruited former Syrian soldiers and set up a network of armed Assad loyalists, despite sustained Israeli strikes. Hezbollah's media office denied the findings, calling them baseless allegations."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Two Yeshiva Bochurim Still Held Despite Release Order",
+      "file": "07-story-06.mp3",
+      "duration": 26.54,
+      "text": "In the chareidi world, Matzav reports that two yeshiva bochurim arrested during disturbances in Modiin Illit on Sunday night remain behind bars, even though a judge ordered their release. The two, students of Yeshivas Toras Moshe in Yerushalayim, were arrested on suspicion of assaulting an Arab bus driver, though they say the driver had tried to run them over. The court ordered them released to three days of house arrest, but police were granted a twenty-four hour stay to appeal."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Deri Says Shas Will Back Draft Law From the Opposition",
+      "file": "08-story-07.mp3",
+      "duration": 20.47,
+      "text": "Also in the chareidi world, Shas chairman Aryeh Deri said his party will support the Eisenkot government's planned law regulating the draft status of yeshiva students, even though Shas remains in the opposition. Deri also pressed opposition leader Binyomin Netanyahu to have Likud vote for the bill, saying that when it comes to those who learn Torah, there is no coalition and no opposition."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "Musk Says Grok Four Point Eight Beta Stays Limited",
+      "file": "09-story-08.mp3",
+      "duration": 20.11,
+      "text": "Turning to tech, Elon Musk said on Monday that the first beta of Grok four point eight is limited to testing inside SpaceX, Tesla and trusted partners. He did not say when the wider public will get access, after promising last week at least a beta version shortly after Christmas. For now, Grok four point seven, released in September, remains the version most users have."
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 5.04,
+      "text": "That's the latest from S B R News. Have a good morning, and thank you for listening."
+    }
+  ]
+}
