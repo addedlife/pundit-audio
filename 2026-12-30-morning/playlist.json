@@ -1,0 +1,103 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-30",
+  "date_display": "Wednesday, December 30, 2026",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Kokoro bm_fable",
+  "arad_delivery": "off",
+  "total_duration": 255.77,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "file": "01-intro.mp3",
+      "duration": 6.19,
+      "text": "This... is S B R News. Good morning. Here's your morning brief for Wednesday, December thirtieth.",
+      "clock_intro": "after"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Russia and Ukraine Begin Final Stage of Prisoner Swap as Kyiv Is Hit",
+      "file": "02-story-01.mp3",
+      "duration": 34.03,
+      "text": "Russia and Ukraine began the final stage of their largest prisoner of war swap on Wednesday, Russian state news agencies said. The Associated Press reports that the two sides are due to exchange seven hundred prisoners each in Belarus through Thursday, completing just over three thousand four hundred returns this month. Despite the exchange, Russian missile and drone barrages overnight knocked out water and power in parts of Kyiv and areas of four other regions, President Volodymyr Zelenskyy said. A Ukrainian air attack killed ten people in the Russian border city of Lgov, in the Kursk region, the regional governor said."
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Trump Says Rubio Is Holding Extremely Good Talks With Cuban Officials",
+      "file": "03-story-02.mp3",
+      "duration": 33.86,
+      "text": "President Trump said on Tuesday that Secretary of State Marco Rubio is holding extremely good talks with Cuban officials, two days after the American strikes on Cuba. Matzav reports that Trump said, quote, we want to see a free Cuba, and I think it's going to happen, and that Rubio has been speaking with Cuban officials on a daily, even hourly, basis. The New York Times reported that Rubio spoke by phone on Monday with Raul Guillermo Rodriguez Castro, a grandson of Raul Castro. Trump warned that America's patience with the Cuban government is not unlimited, and that further military action remains possible."
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Massive Winter Storm Hits California With Flooding and Heavy Snow",
+      "file": "04-story-03.mp3",
+      "duration": 31.34,
+      "text": "A massive winter storm began moving through California late Tuesday, threatening New Year's plans with several days of soaking rain, powerful winds and high surf, the Associated Press reports. Mountain areas are expecting whiteout conditions, and six to twelve feet of snow could fall in the Sierra Nevada by the end of the week. Marin County, north of San Francisco, temporarily ordered evacuations near San Anselmo Creek as it flooded Tuesday night, and several people were rescued from floodwaters in the Bay Area, with no major injuries reported."
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "Top Stories",
+      "title": "Hospitals Brace for New Medicaid Work Requirements",
+      "file": "05-story-04.mp3",
+      "duration": 14.83,
+      "text": "Hospitals and nonprofit groups are scrambling to help Medicaid recipients stay covered, as a wave of states begins enforcing new work requirements on Friday, the New York Times reports. Hospital leaders say they expect chaos and confusion as the rules take effect."
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "Israel",
+      "title": "Lapid Recalls Israel's Ambassador to the UAE Over Trust Issue",
+      "file": "06-story-05.mp3",
+      "duration": 32.69,
+      "text": "In Israel news, Foreign Minister Yair Lapid has ordered Israel's ambassador to the United Arab Emirates, Yossi Shelley, to return to Israel for consultations. The Jerusalem Post reports that the recall comes amid a breakdown in trust, described as a serious trust issue, and that Shelley was told his future as ambassador is also under review. Sources did not say whether the return would be temporary or permanent. Shelley, a close associate of former Prime Minister Benjamin Netanyahu, was reportedly not involved in preparing Lapid's visit to Abu Dhabi on December seventeenth."
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Chareidi World",
+      "title": "Suspect Arrested in Bnei Brak Stabbing; Police Rule Out Terror",
+      "file": "07-story-06.mp3",
+      "duration": 31.34,
+      "text": "In the chareidi world, Israeli security forces arrested a Bnei Brak resident in his thirties overnight, following the stabbing of a forty-five-year-old avreich on Rechov Chida on Tuesday evening. Yeshiva World News reports that police determined the stabbing was criminal in nature, rather than a terrorist attack, and that the suspect is believed to be suffering from mental health issues. The avreich, a Sanzer kollel yungerman, underwent emergency surgery, and his condition has improved. The tzibbur is asked to daven for Menachem Mendel ben Chaya Perel."
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Chareidi World",
+      "title": "Netanyahu Offers Two UTJ Lawmakers a Committee Chair",
+      "file": "08-story-07.mp3",
+      "duration": 34.39,
+      "text": "Also in the chareidi world, opposition leader Binyamin Netanyahu is trying to keep two United Torah Judaism lawmakers, Elyakim Stark and Meir Porush, from moving closer to Prime Minister Gadi Eisenkot's coalition. Yeshiva World News reports that Netanyahu has offered them the chairmanship of a Knesset committee allotted to the opposition. The two voted against the government even though United Torah Judaism signed a coalition agreement, and they have not clearly joined either bloc. Eisenkot had earlier offered Stark a ministerial post responsible for chareidi public transportation, which Stark turned down."
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Tech",
+      "title": "New York Times Investigation: How Megaspeed Funneled Nvidia Chips to China",
+      "file": "09-story-08.mp3",
+      "duration": 32.18,
+      "text": "Turning to tech, the New York Times published an investigation on Wednesday into how the Singapore company Megaspeed became a conduit for American artificial intelligence chips to China. The Times says internal documents show how a Megaspeed executive, with help from others, turned the obscure company into a channel for Nvidia chips. A companion article examines a spy warning, President Trump's silence, and the fallout for Nvidia's chief executive, Jensen Huang. Singapore charged Megaspeed earlier this week in a case involving servers containing Nvidia chips."
+    },
+    {
+      "num": 10,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "file": "10-signoff.mp3",
+      "duration": 4.92,
+      "text": "That's the latest from S B R News. Have a good day, and thank you for listening."
+    }
+  ]
+}
