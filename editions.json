@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "slug": "2026-12-31-night",
+   "date": "2026-12-31",
+   "mode": "night",
+   "label": "Night",
+   "player": "2026-12-31-night/player.html"
+  },
+  {
    "slug": "2026-12-30-morning",
    "date": "2026-12-30",
    "mode": "morning",

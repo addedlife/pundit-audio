@@ -1,0 +1,169 @@
+{
+  "brand": "SBR News",
+  "date": "2026-12-31",
+  "date_display": "Thursday, December 31, 2026",
+  "slot": "night",
+  "label": "Night Brief",
+  "voice": "Gemini gemini-2.5-flash-preview-tts/Charon",
+  "arad_delivery": "off",
+  "total_duration": 233.51,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Night Brief)",
+      "text": "This... is S B R News. Good evening. Here's your night brief for Thursday, December thirty-first, New Year's Eve.",
+      "clock_intro": "after",
+      "file": "01-intro.mp3",
+      "duration": 6.14
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Trump Weighs Renewed Strikes on Iran as Allies and Republicans Urge Caution",
+      "text": "President Trump said Thursday that he has not yet decided whether to order another major military operation against Iran, as Tehran threatens fierce retaliation. The New York Times reports that some Republicans are warning him against escalating a war that has divided the party and was seen as a liability in the midterm elections. Saudi Arabia is reportedly pressing the White House to hold off, fearing that new fighting would leave Gulf nations exposed. In Jerusalem, Prime Minister Gadi Eisenkot convened his security cabinet Thursday evening.",
+      "file": "02-story-01.mp3",
+      "duration": 31.51
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Cuba's Leaders Defiant After U.S. Strikes as Revolution Turns Sixty-Eight",
+      "text": "Cuba's leaders struck a defiant tone in their New Year's Eve messages, days after American strikes on the island, The Washington Post reports. As the Cuban revolution marks its sixty-eighth anniversary, Fidel Castro's heirs say they will not betray his legacy, even under heavy pressure from Washington.",
+      "file": "03-story-02.mp3",
+      "duration": 16.97
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "United States",
+      "title": "Trump Names Lee Zeldin Acting Ambassador to the United Nations",
+      "text": "President Trump has chosen Lee Zeldin, the head of the Environmental Protection Agency, to serve as acting ambassador to the United Nations, starting immediately. Mister Zeldin, a Jewish former congressman from Long Island, succeeds Mike Waltz, who is moving to the White House. The New York Times reports that Mister Zeldin will keep running the E P A at the same time.",
+      "file": "04-story-03.mp3",
+      "duration": 20.09
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "United States",
+      "title": "Chief Justice Warns Against Political Pressure on the Courts",
+      "text": "In his annual year-end report, Chief Justice John Roberts warned of what he called inappropriate political influence over the Supreme Court. Drawing on history, he insisted that the judiciary deserves respect from the other branches of government, according to The New York Times.",
+      "file": "05-story-04.mp3",
+      "duration": 16.49
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "United States",
+      "title": "Trump Signs Ban on Chinese Cars Until at Least Twenty Forty-Two",
+      "text": "President Trump has signed a bill that bars Chinese cars from the American market for the next fifteen years. The measure locks out China, the world's largest auto exporter, until at least twenty forty-two, The New York Times and The Washington Post report.",
+      "file": "06-story-05.mp3",
+      "duration": 14.88
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "Israel",
+      "title": "Lieberman Says Five Hundred Forty-Eight Khareidi Men Enlisted in Two Days",
+      "text": "Israeli Defense Minister Avigdor Lieberman said Thursday that five hundred and forty-eight khareidi men enlisted in the I D F during the army's latest two-day recruitment drive, as the fight over the draft continues. Separately, opposition leader Binyamin Netanyahu said Israel drew up plans during his time in office for an independent strike on Iran, and predicted that Israel would join any renewed American offensive.",
+      "file": "07-story-06.mp3",
+      "duration": 26.16
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "Khareidi World",
+      "title": "Tragedy in Williamsburg; Tefillos Requested for Rav Reuven Feinstein",
+      "text": "The Williamsburg community is mourning Reb Yehoshua Pinkhos Buchinger, a Satmar khossid who was struck and killed by a vehicle early Thursday morning while walking to Shakharis. And the tsibbur is asked to daven for Rav Reuven Feinstein, rosh yeshiva of Yeshiva of Staten Island and one of the senior roshei yeshiva in America, who has been experiencing considerable weakness in recent days.",
+      "file": "08-story-07.mp3",
+      "duration": 27.02
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "Technology",
+      "title": "Meta's A.I. Chief Apologizes for Remarks About Replacing Workers",
+      "text": "Alexandr Wang, who leads artificial intelligence at Meta, has apologized to colleagues for remarks he made at a private retreat this summer, The New York Times reports. He had used harsh language, including a slur, in predicting that A I would replace human workers.",
+      "file": "09-story-08.mp3",
+      "duration": 15.55
+    },
+    {
+      "num": 10,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. Tonight: Mostly cloudy, with a low around thirty. South wind five to ten miles per hour. New Year's Day: Mostly sunny, with a high near forty-six. Southwest wind zero to five miles per hour. Friday Night, partly cloudy, low around twenty-nine. On Saturday, sunny, high near forty-three. Saturday Night, partly cloudy, low around twenty-eight. On Sunday, partly sunny, high near forty-four. Sunday Night, mostly cloudy, low around thirty-five. On Monday, light rain likely, high near fifty-one. Monday Night, a chance of light rain, low around forty-three. On Tuesday, a slight chance of light rain, high near fifty-two. Tuesday Night, a chance of light rain, low around forty.",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": "30F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "New Year's Day",
+          "temp": "46F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Friday Night",
+          "temp": "29F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "43F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "28F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "44F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "35F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "51F",
+          "short": "Light Rain Likely"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "43F",
+          "short": "Chance Light Rain"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "52F",
+          "short": "Slight Chance Light Rain"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "40F",
+          "short": "Chance Light Rain"
+        }
+      ],
+      "file": "10-weather.mp3",
+      "duration": 53.83
+    },
+    {
+      "num": 11,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "text": "That's the latest from S B R News. Have a good night, and thank you for listening.",
+      "file": "11-signoff.mp3",
+      "duration": 4.87
+    }
+  ]
+}
