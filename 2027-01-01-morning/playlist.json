@@ -1,0 +1,230 @@
+{
+  "brand": "SBR News",
+  "date": "2027-01-01",
+  "date_display": "Friday, January 1, 2027",
+  "slot": "morning",
+  "label": "Morning Brief",
+  "voice": "Gemini gemini-3.8-flash-tts Iapetus, en-gb-tutor-4",
+  "arad_delivery": "off",
+  "total_duration": 431.66,
+  "tracks": [
+    {
+      "num": 1,
+      "id": "intro",
+      "section": "SBR News",
+      "title": "This ... is SBR News (Morning Brief)",
+      "text": "This... is S B R News. Good morning, and a happy secular New Year. Here's your morning brief for Friday, January first, twenty twenty-seven.",
+      "clock_intro": "after",
+      "file": "01-intro.mp3",
+      "duration": 10.8,
+      "voice": "Iapetus"
+    },
+    {
+      "num": 2,
+      "id": "story-01",
+      "section": "Top Stories",
+      "title": "Iran to Host Regional Talks as Trump Weighs New Strikes",
+      "text": "Iran says it will host officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate, The New York Times reports. Speaking Thursday night, Mister Trump said an American strike was not imminent, but warned that Iran was, in his words, really misbehaving, and said no decision had been made. His administration is still weighing both military and diplomatic options, while Gulf allies press him to hold off.",
+      "file": "02-story-01.mp3",
+      "duration": 34.54,
+      "voice": "en-gb-tutor-4"
+    },
+    {
+      "num": 3,
+      "id": "story-02",
+      "section": "Top Stories",
+      "title": "Houthi Attacks Bring the War Home to Riyadh",
+      "text": "Missile and drone attacks by Yemen's Houthi militia have killed and wounded dozens of people in the Saudi capital, Riyadh, and left visible scars on its towers, according to The New York Times. The attacks have stirred both fear and resolve among residents, and help explain why Saudi Arabia is urging Washington not to restart the war with Iran. For now, the paper reports, life in the city goes on, by necessity.",
+      "file": "03-story-02.mp3",
+      "duration": 29.52,
+      "voice": "Iapetus"
+    },
+    {
+      "num": 4,
+      "id": "story-03",
+      "section": "Top Stories",
+      "title": "Trump Confirms Israel Warned of Cuban Drone Threat to Mar-a-Lago",
+      "text": "President Trump confirmed Thursday that Israeli intelligence had alerted his administration to a potential threat against his Mar-a-Lago estate in Florida involving Cuban drones. The disclosure comes days after American strikes on Cuba. In Havana, Cuba's leaders struck a defiant tone in their New Year's messages as the revolution turned sixty-eight, The Washington Post reports, while The Wall Street Journal notes that Cuba's tourism industry was already in free fall before the strikes.",
+      "file": "04-story-03.mp3",
+      "duration": 32.33,
+      "voice": "en-gb-tutor-4"
+    },
+    {
+      "num": 5,
+      "id": "story-04",
+      "section": "United States",
+      "title": "Trump Raises Tariffs on Canadian Cars to Thirty-Five Percent",
+      "text": "President Trump has raised tariffs on cars imported from Canada to thirty-five percent. The Wall Street Journal reports that the move is a step back from earlier threats, but still risks major disruption for the auto industry and higher prices for consumers. Democrats are preparing to challenge his trade policies in the new Congress.",
+      "file": "05-story-04.mp3",
+      "duration": 23.26,
+      "voice": "Iapetus"
+    },
+    {
+      "num": 6,
+      "id": "story-05",
+      "section": "United States",
+      "title": "New Laws Take Effect With the New Year",
+      "text": "Hundreds of new state and federal laws took effect today. The Washington Post reports that January first brings lower drug costs, higher minimum wages in many states, and new rules on artificial intelligence. Medicaid recipients now face work requirements, and documented immigrants will get less help under the Affordable Care Act. The New York Times notes new state laws covering everything from diet pills to pets to jet skis.",
+      "file": "06-story-05.mp3",
+      "duration": 29.81,
+      "voice": "en-gb-tutor-4"
+    },
+    {
+      "num": 7,
+      "id": "story-06",
+      "section": "United States",
+      "title": "California Supreme Court Rejects Newsom's Bid to Clear Death Row",
+      "text": "California's Supreme Court has dealt a major setback to Governor Gavin Newsom, rejecting his request to commute the death sentences of hundreds of condemned prisoners, The New York Times reports. Separately, Mister Newsom announced that California will join President Trump's new federal school choice program, opening the door to more than a billion dollars in scholarship money for families.",
+      "file": "07-story-06.mp3",
+      "duration": 25.54,
+      "voice": "Iapetus"
+    },
+    {
+      "num": 8,
+      "id": "story-07",
+      "section": "United States",
+      "title": "Storms Delay the Rose Parade for the First Time",
+      "text": "Severe storms in Southern California have forced the Rose Parade to be postponed for the first time in its history. It will now be held on Saturday, though the Rose Bowl game is going ahead today as scheduled. The New York Times reports that during the storm, a tornado in Altadena flipped over a trailer with its owner still inside.",
+      "file": "08-story-07.mp3",
+      "duration": 22.92,
+      "voice": "en-gb-tutor-4"
+    },
+    {
+      "num": 9,
+      "id": "story-08",
+      "section": "United States",
+      "title": "U.S. Combat Deaths in Twenty Twenty-Six Doubled the Previous Four Years",
+      "text": "Eleven American service members were killed in hostile action this past year in connection with the Iran war, according to Pentagon data reported by The Washington Post. That is more than twice as many as in the previous four years combined, a sobering measure of the war's cost as the White House weighs whether to resume major operations.",
+      "file": "09-story-08.mp3",
+      "duration": 23.14,
+      "voice": "Iapetus"
+    },
+    {
+      "num": 10,
+      "id": "story-09",
+      "section": "Israel",
+      "title": "Israeli Strikes in Gaza Kill Fourteen",
+      "text": "Israeli strikes killed fourteen people in Gaza, according to local health officials, one of the highest death tolls since Prime Minister Gadi Eisenkot took office last month. The Israeli military said it was targeting terrorists, The New York Times reports. Separately, The Jerusalem Post reports that the I D F recorded one hundred and thirteen military deaths in twenty twenty-six.",
+      "file": "10-story-09.mp3",
+      "duration": 25.66,
+      "voice": "en-gb-tutor-4"
+    },
+    {
+      "num": 11,
+      "id": "story-10",
+      "section": "Israel",
+      "title": "Israel Unveils Economic Plan to Cut Reserve Duty and Living Costs",
+      "text": "Israel's finance minister, Liran Avisar Ben-Horin, presented a sweeping economic plan on Friday for the next two years, The Jerusalem Post reports. The draft Arrangements Law aims to cut the burden of reserve duty and lower the cost of living, and includes wide-ranging government reforms ahead of the cabinet vote on the state budget.",
+      "file": "11-story-10.mp3",
+      "duration": 24.34,
+      "voice": "Iapetus"
+    },
+    {
+      "num": 12,
+      "id": "story-11",
+      "section": "Khareidi World",
+      "title": "Twenty-Four B'nei Torah to Spend Shabbos in Military Prison",
+      "text": "Israeli authorities arrested three more yeshiva bokhurim overnight for not reporting for military service. That brings the number of b'nei Torah expected to spend this Shabbos in military prison to twenty-four, as the struggle over the khareidi draft goes on under the new government.",
+      "file": "12-story-11.mp3",
+      "duration": 19.32,
+      "voice": "en-gb-tutor-4"
+    },
+    {
+      "num": 13,
+      "id": "story-12",
+      "section": "Khareidi World",
+      "title": "Ponevezh Breakthrough; McDonald's Israel Goes Mehadrin",
+      "text": "In a major step in the decades-long dispute at Yeshivas Ponevezh in B'nei Brak, Rav Shmuel Markowitz, head of Mosdos Mesores HaTorah, signed a formal written undertaking Thursday evening setting the conditions for vacating the yeshiva complex. And McDonald's Israel says its new owners plan to upgrade all eighty of its kosher restaurants to mehadrin certification.",
+      "file": "13-story-12.mp3",
+      "duration": 25.34,
+      "voice": "Iapetus"
+    },
+    {
+      "num": 14,
+      "id": "story-13",
+      "section": "Technology",
+      "title": "Judge Lets California's Child Social-Media Law Stand; States Brace for A.I. Cyberattacks",
+      "text": "A federal judge has refused requests from Meta, Google and TikTok to block parts of a California law that bars social-media platforms from showing so-called addictive features to users under sixteen, The Wall Street Journal reports. Meanwhile, Virginia has become the fifth state to declare an emergency over A I driven cyberattacks, and American security officials are urging businesses to replace common encryption systems after A I researchers found possible weaknesses.",
+      "file": "14-story-13.mp3",
+      "duration": 32.59,
+      "voice": "en-gb-tutor-4"
+    },
+    {
+      "num": 15,
+      "id": "weather",
+      "section": "Weather",
+      "title": "South Bend, IN Forecast & 5-Day Outlook",
+      "text": "Now, your South Bend, Indiana weather forecast from the National Weather Service. New Year's Day: Partly sunny, with a high near forty-six. West wind around five miles per hour. Tonight: Mostly cloudy, with a low around twenty-seven. North wind zero to five miles per hour. On Saturday, sunny, high near forty-three. Saturday Night, partly cloudy, low around twenty-seven. On Sunday, mostly sunny, high near forty-four. Sunday Night, mostly cloudy, low around thirty-three. On Monday, light rain, high near forty-nine. Monday Night, light rain likely then mostly cloudy, low around forty-two. On Tuesday, mostly cloudy then a slight chance of light rain, high near fifty-four. Tuesday Night, a slight chance of light rain, low around thirty-eight. On Wednesday, a slight chance of light rain, high near fifty-two.",
+      "periods": [
+        {
+          "name": "New Year's Day",
+          "temp": "46F",
+          "short": "Partly Sunny"
+        },
+        {
+          "name": "Tonight",
+          "temp": "27F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Saturday",
+          "temp": "43F",
+          "short": "Sunny"
+        },
+        {
+          "name": "Saturday Night",
+          "temp": "27F",
+          "short": "Partly Cloudy"
+        },
+        {
+          "name": "Sunday",
+          "temp": "44F",
+          "short": "Mostly Sunny"
+        },
+        {
+          "name": "Sunday Night",
+          "temp": "33F",
+          "short": "Mostly Cloudy"
+        },
+        {
+          "name": "Monday",
+          "temp": "49F",
+          "short": "Light Rain"
+        },
+        {
+          "name": "Monday Night",
+          "temp": "42F",
+          "short": "Light Rain Likely then Mostly Cloudy"
+        },
+        {
+          "name": "Tuesday",
+          "temp": "54F",
+          "short": "Mostly Cloudy then Slight Chance Light Rain"
+        },
+        {
+          "name": "Tuesday Night",
+          "temp": "38F",
+          "short": "Slight Chance Light Rain"
+        },
+        {
+          "name": "Wednesday",
+          "temp": "52F",
+          "short": "Slight Chance Light Rain"
+        }
+      ],
+      "file": "15-weather.mp3",
+      "duration": 65.52,
+      "voice": "Iapetus"
+    },
+    {
+      "num": 16,
+      "id": "signoff",
+      "section": "SBR News",
+      "title": "That's the latest from SBR News",
+      "text": "That's the latest from S B R News. Have a good day, a good Shabbos, and thank you for listening.",
+      "file": "16-signoff.mp3",
+      "duration": 7.03,
+      "voice": "en-gb-tutor-4"
+    }
+  ]
+}
